@@ -38,7 +38,7 @@ export interface Venue {
   region?: string;
   timeZone?: string;
   coverageStatus?: 'maintained-programme' | 'known-place' | 'candidate' | 'outside-coverage' | string;
-  coordinatePrecision?: 'exact' | 'building' | 'locality';
+  coordinatePrecision?: 'exact' | 'building' | 'address' | 'locality';
   coordinateSourceName?: string;
 }
 
@@ -241,7 +241,7 @@ export interface CoordinateOverlay {
   venueId: string;
   lat: number;
   lng: number;
-  precision: 'exact' | 'building';
+  precision: 'exact' | 'building' | 'address';
   method: string;
   sourceName: string;
   sourceUrl: string;

@@ -70,6 +70,17 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await expect(shows).not.toContainText('Birthday blues');
   await expect(galleries).toContainText('Linton & Kay Galleries');
   await expect(galleries.getByRole('link', { name: /299 Railway Road/ })).toBeVisible();
+  const subiacoPin = page.locator('#map [title="Linton & Kay Galleries — Subiaco"]');
+  await expect(subiacoPin.locator('.venue-pin--address')).toBeVisible();
+  await subiacoPin.click();
+  await expect(page.locator('#map .leaflet-popup')).toContainText('Street address pin');
+  await expect(page.locator('#mappedCount')).toContainText('1 address pin');
+
+  await area.selectOption('ACT');
+  const graingerPin = page.locator('#map [title="Grainger Gallery"]');
+  await expect(graingerPin).toBeVisible();
+  await expect(graingerPin.locator('.venue-pin--address')).toHaveCount(0);
+  await expect(page.locator('#mappedCount')).toContainText('1 building pin');
 
   await area.selectOption('NT');
   await expect(shows).toContainText('Holding Country');
@@ -102,7 +113,7 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
   await expect(page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]')).toBeVisible();
 });
 
-test('a state without verified pins moves the map and keeps gallery addresses usable', async ({ page }) => {
+test('an unpinned gallery search moves to its state and keeps the address usable', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   const webSearches: string[] = [];
   await page.exposeFunction('recordWebSearch', (url: string) => webSearches.push(url));
@@ -115,6 +126,7 @@ test('a state without verified pins moves the map and keeps gallery addresses us
   await page.goto('/');
 
   await expect(page.locator('#map .known-place-marker').first()).toBeAttached();
+  await page.getByRole('searchbox', { name: 'search exhibitions and galleries' }).fill('Bunbury');
   await page.getByLabel('state or territory').selectOption('WA');
   await expect.poll(() => page.evaluate(() => window.hangaboutSeeMap!.center()[1])).toBeLessThan(130);
   await expect(page.locator('#map .known-place-marker')).toHaveCount(0);

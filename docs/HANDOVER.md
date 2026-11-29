@@ -2,9 +2,15 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Verified national gallery pins, 29 November 2026
+
+National Address Points matched eleven published visitor addresses. Grainger Gallery's unit has a building centroid. Ten other records use property centroids or frontage setbacks and are shown as street address pins. With this batch, all eight states and territories have a gallery pin. Jan Murphy Gallery's street-level location, Bunbury Regional Art Gallery's interpolated location and the Cairns Court House precinct's ambiguous parcel matches remain outside the overlay. [Source and review rules](LOCAL_DEVELOPMENT.md#regional-gallery-coverage)
+
 ## National map navigation, 29 November 2026
 
 The selected state or territory controls the map's fallback view when matching galleries lack verified pins. The gallery directory retains address links, and the map's additional web searches use the selected jurisdiction until a user moves the map. Cached gallery pins respect the selected state. The map extents are bundled from ABS data. [Source and licence](LOCAL_DEVELOPMENT.md#regional-gallery-coverage)
+
+[PR #58](https://github.com/MusicOfScience/hangabout/pull/58) merged at `ddcba50`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46256856287) passed. The public bundle includes the state fallback extents and the area reset used by the map and web search controls.
 
 ## Regional gallery programmes, 29 November 2026
 

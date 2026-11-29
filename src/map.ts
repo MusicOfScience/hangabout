@@ -1,7 +1,7 @@
 import L, { Map as LeafletMap, LayerGroup, Marker } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Dataset, Event, KnownArtPlace, MakeResource, Venue } from './types';
-import { exactVenuePoint, venuePoint, haversine, MELBOURNE, resourcePoint, type Point } from './geo';
+import { mappedVenuePoint, venuePoint, haversine, MELBOURNE, resourcePoint, type Point } from './geo';
 
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
@@ -39,6 +39,9 @@ export class SeeMap {
       maxZoom: 19,
       attribution: '&copy; OpenStreetMap contributors',
     }).addTo(this.map);
+    this.map.attributionControl.addAttribution(
+      '<a href="https://www.arcgis.com/home/item.html?id=41473f0c760842a38cb3bcf6a3f91935">Geoscience Australia / G-NAF</a>',
+    );
     this.knownLayer = L.layerGroup().addTo(this.map);
     this.layer = L.layerGroup().addTo(this.map);
     this.discoveryLayer = L.layerGroup().addTo(this.map);
@@ -70,7 +73,7 @@ export class SeeMap {
     }
 
     this.canonicalVenues = allVenues
-      .map(venue => ({ venue, point: exactVenuePoint(venue) }))
+      .map(venue => ({ venue, point: mappedVenuePoint(venue) }))
       .filter((item): item is { venue: Venue; point: Point } => Boolean(item.point))
       .map(item => ({ name: item.venue.name, point: item.point }));
 
@@ -78,12 +81,13 @@ export class SeeMap {
 
     const points: Point[] = [];
     for (const venue of venues.values()) {
-      const point = exactVenuePoint(venue);
+      const point = mappedVenuePoint(venue);
       if (!point) continue;
       const venueEvents = eventsByVenue.get(venue.id) ?? [];
       const count = venueEvents.length;
+      const addressPin = venue.coordinatePrecision === 'address';
       const marker = L.marker(point, {
-        icon: divIcon(String(count), 'venue-pin'),
+        icon: divIcon(String(count), addressPin ? 'venue-pin venue-pin--address' : 'venue-pin'),
         title: venue.name,
       }).addTo(this.layer);
       const listings = venueEvents.map(event => {
@@ -101,8 +105,9 @@ export class SeeMap {
       marker.bindPopup([
         `<strong>${escapeHtml(venue.name)}</strong>`,
         `<span>${escapeHtml(venue.suburb)} · ${count} ${count === 1 ? 'show' : 'shows'}</span>`,
+        addressPin ? '<small>Street address pin · location within the property may vary</small>' : '',
         `<ul class="popup-listings">${listings}</ul>`,
-      ].join('<br>'), { maxWidth: 330, minWidth: 240 });
+      ].filter(Boolean).join('<br>'), { maxWidth: 330, minWidth: 240 });
       points.push(point);
     }
 
@@ -110,11 +115,13 @@ export class SeeMap {
       const point = venuePoint(venue);
       if (!point) continue;
       points.push(point);
-      if (venues.has(venue.id) || !exactVenuePoint(venue)) continue;
+      if (venues.has(venue.id) || !mappedVenuePoint(venue)) continue;
       const url = safeExternalUrl(venue.programmeUrl ?? venue.website);
-      L.circleMarker(point, { radius: 5, weight: 2, color: '#5f5d57', fillOpacity: .3 })
+      const addressPin = venue.coordinatePrecision === 'address';
+      L.circleMarker(point, { radius: 5, weight: 2, color: '#5f5d57', fillOpacity: .3, dashArray: addressPin ? '3 2' : undefined })
         .addTo(this.layer)
         .bindPopup(`<strong>${escapeHtml(venue.name)}</strong><br>${escapeHtml(venue.suburb)}<br>` +
+          (addressPin ? '<small>Street address pin</small><br>' : '') +
           (url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${venue.programmeUrl ? 'exhibition programme' : 'gallery website'} ↗</a>` : ''));
     }
 
@@ -208,7 +215,7 @@ export class SeeMap {
 
   fitAll(dataset: Dataset) {
     const points = [
-      ...dataset.venues.map(exactVenuePoint).filter((p): p is Point => Boolean(p)),
+      ...dataset.venues.map(mappedVenuePoint).filter((p): p is Point => Boolean(p)),
       ...dataset.knownPlaces.map(place => [place.lat, place.lng] as Point),
     ];
     if (!points.length) return;

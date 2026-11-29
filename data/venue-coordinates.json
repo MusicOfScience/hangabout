@@ -178,5 +178,115 @@
     "sourceName": "Cairns Regional Council",
     "sourceUrl": "https://www.cairns.qld.gov.au/__data/assets/pdf_file/0004/492646/CLAUSE-NO-7_Ordinary-Meeting-24-November-2021.pdf",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "linton-kay-galleries-subiaco",
+    "lat": -31.95610661,
+    "lng": 115.80848071,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27WA%27+AND+LOCALITY_NAME%3D%27SUBIACO%27+AND+STREET_NAME%3D%27RAILWAY%27+AND+NUMBER_FIRST%3D299+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAWA_146897408%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "hugo-michell-gallery",
+    "lat": -34.91881488,
+    "lng": 138.64117003,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27SA%27+AND+LOCALITY_NAME%3D%27BEULAH+PARK%27+AND+STREET_NAME%3D%27PORTRUSH%27+AND+NUMBER_FIRST%3D260+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GASA_414958753%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "bett-gallery",
+    "lat": -42.88256474,
+    "lng": 147.32624637,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27TAS%27+AND+LOCALITY_NAME%3D%27HOBART%27+AND+STREET_NAME%3D%27MURRAY%27+AND+NUMBER_FIRST%3D65+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GATAS702629043%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "grainger-gallery",
+    "lat": -35.33083878,
+    "lng": 149.17187841,
+    "precision": "building",
+    "method": "building centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27ACT%27+AND+LOCALITY_NAME%3D%27FYSHWICK%27+AND+STREET_NAME%3D%27GEELONG%27+AND+NUMBER_FIRST%3D34+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAACT715698768%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "outstation-gallery-darwin",
+    "lat": -12.46918663,
+    "lng": 130.84643538,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27DARWIN+CITY%27+AND+STREET_NAME%3D%27ANCHORAGE%27+AND+NUMBER_FIRST%3D7+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_718834788%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "jennings-kerr",
+    "lat": -34.5890046,
+    "lng": 150.59778831,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NSW%27+AND+LOCALITY_NAME%3D%27ROBERTSON%27+AND+STREET_NAME%3D%27HODDLE%27+AND+NUMBER_FIRST%3D74+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANSW717163849%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "the-riddoch",
+    "lat": -37.82976748,
+    "lng": 140.78035497,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27SA%27+AND+LOCALITY_NAME%3D%27MOUNT+GAMBIER%27+AND+STREET_NAME%3D%27BAY%27+AND+NUMBER_FIRST%3D1+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GASA_417033548%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "araluen-arts-centre",
+    "lat": -23.7021158,
+    "lng": 133.86270226,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27ARALUEN%27+AND+STREET_NAME%3D%27LARAPINTA%27+AND+NUMBER_FIRST%3D61+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_717247397%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "iltja-ntjarra-many-hands-art-centre",
+    "lat": -23.69898334,
+    "lng": 133.86821137,
+    "precision": "address",
+    "method": "property centroid matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27CICCONE%27+AND+STREET_NAME%3D%27WILKINSON%27+AND+NUMBER_FIRST%3D29+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_717252212%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "tolarno-galleries",
+    "lat": -37.81311948,
+    "lng": 144.97133918,
+    "precision": "address",
+    "method": "frontage centre setback matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27EXHIBITION%27+AND+NUMBER_FIRST%3D104+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC423631029%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "tarquinio-davison-gallery",
+    "lat": -36.75449337,
+    "lng": 144.27375973,
+    "precision": "address",
+    "method": "frontage centre setback matched to the gallery's published address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BENDIGO%27+AND+STREET_NAME%3D%27VIEW%27+AND+NUMBER_FIRST%3D236+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414398817%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-29"
   }
 ]
