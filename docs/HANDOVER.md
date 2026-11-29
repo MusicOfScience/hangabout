@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## National programme source review, 30 November 2026
+
+The Cairns Art Gallery and QVMAG Royal Park indexes now supply candidate exhibition links to the discovery queue. Cairns uses one shared programme for its buildings, so confirm the specific building before promoting a show. The discovery parser resolves relative links against the page's HTML base while enforcing the registered host.
+
+MUMA's *Long time coming, not finished yet* and the Australian Tapestry Workshop's Kate Derum and Irene Davies Awards are back in See Art after first-party date checks. The ATW exhibition page and current index agree on 28 October 2026 to 23 January 2027. The September finalists announcement and catalogue carried the earlier dates. The stable exhibition IDs are preserved. The robots-aware check verified ATW and skipped MUMA's dedicated page. Canberra Museum and Gallery, Contemporary Art Tasmania and Bunbury remain manual for discovery. Bunbury's host is also excluded from automatic reverification under the city's published terms.
+
 ## Tasmania and ACT public programmes, 29 November 2026
 
 The catalogue adds QVMAG's Royal Park gallery in Launceston, Contemporary Art Tasmania in North Hobart and Canberra Museum and Gallery. Six dated shows were checked against official pages. Launceston's shows link to Royal Park, and its National Address Points match is labelled as an address pin. Contemporary Art Tasmania has a building pin from its visitor map. Canberra Museum and Gallery has an official address link while a building pin awaits verification.
 
 The coverage census now reports three Tasmanian venues and two ACT venues, each with at least one recently verified current or upcoming show. Programme links were reviewed manually.
+
+[PR #61](https://github.com/MusicOfScience/hangabout/pull/61) merged at `fde6813`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46259246421) passed. The public bundle includes the Royal Park and Contemporary Art Tasmania listings and the Canberra Museum and Gallery exhibitions. The [hosted census](https://github.com/MusicOfScience/hangabout/actions/runs/46258795895) confirmed 74 venues.
 
 ## Gallery visitor-map verification, 29 November 2026
 

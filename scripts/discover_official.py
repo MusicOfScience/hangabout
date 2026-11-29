@@ -26,13 +26,19 @@ class LinkParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.base_href = None
         self._href = None
         self._text = []
 
     def handle_starttag(self, tag, attrs):
-        if tag.lower() != "a":
+        tag = tag.lower()
+        if tag not in {"a", "base"}:
             return
         values = dict(attrs)
+        if tag == "base":
+            if self.base_href is None:
+                self.base_href = values.get("href")
+            return
         self._href = values.get("href")
         self._text = []
 
@@ -105,10 +111,11 @@ def discover(source: dict) -> dict:
     parser.feed(html)
 
     index_host = normal_host(index_url)
+    base_url = urljoin(index_url, parser.base_href) if parser.base_href else index_url
     patterns = source.get("includePathPatterns", [])
     found = {}
     for href, label in parser.links:
-        absolute = urldefrag(urljoin(index_url, href))[0]
+        absolute = urldefrag(urljoin(base_url, href))[0]
         parsed = urlparse(absolute)
         if parsed.scheme not in {"http", "https"}:
             continue

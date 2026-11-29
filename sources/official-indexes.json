@@ -130,5 +130,21 @@
     "includePathPatterns": [
       "/event/"
     ]
+  },
+  {
+    "venueId": "cairns-art-gallery-mulgrave",
+    "name": "Cairns Art Gallery",
+    "indexUrl": "https://www.cairnsartgallery.com.au/whats-on/exhibitions",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/whats-on/exhibitions/"]
+  },
+  {
+    "venueId": "qvmag-art-gallery-royal-park",
+    "name": "QVMAG — Art Gallery at Royal Park",
+    "indexUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/Whats-on/Art-Gallery-at-Royal-Park/"]
   }
 ]

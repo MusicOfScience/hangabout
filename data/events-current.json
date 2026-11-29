@@ -267,12 +267,12 @@
   {
     "id": "australian-tapestry-workshop-kate-derum-irene-davies-2026",
     "venueId": "australian-tapestry-workshop",
-    "title": "2026 Kate Derum & Irene Davies Awards exhibition",
+    "title": "2026 Kate Derum + Irene Davies Awards",
     "artists": [
       "2026 award finalists"
     ],
-    "startDate": "2026-10-29",
-    "endDate": "2027-01-16",
+    "startDate": "2026-10-28",
+    "endDate": "2027-01-23",
     "eventType": "award exhibition",
     "tags": [
       "tapestry",
@@ -283,8 +283,9 @@
     "admission": "unknown",
     "sourceName": "Australian Tapestry Workshop",
     "sourceType": "official",
-    "sourceUrl": "https://www.austapestry.com.au/content/2026-kate-derum-irene-davies-awards-finalists-announced",
-    "lastVerified": "2026-10-28"
+    "sourceUrl": "https://www.austapestry.com.au/content/2026-kate-derum-irene-davies-awards-0",
+    "sourceDateText": "28 October 2026 – 23 January 2027",
+    "lastVerified": "2026-11-30"
   },
   {
     "id": "gallery-unbound-alena-landers-wildflowers-2026",
@@ -591,8 +592,9 @@
     "admission": "unknown",
     "sourceName": "Monash University Museum of Art",
     "sourceType": "official",
-    "sourceUrl": "https://www.monash.edu/muma/exhibitions",
-    "lastVerified": "2026-10-28"
+    "sourceUrl": "https://www.monash.edu/muma/exhibitions/current/c/pitcha-makin-fellas",
+    "sourceDateText": "10 October – 5 December 2026",
+    "lastVerified": "2026-11-30"
   },
   {
     "id": "charles-nodrum-jan-murray-rapt-2026",
