@@ -2,11 +2,17 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Reviewed exhibition candidates, 30 November 2026
+
+The hosted discovery report from PR #68 led to eight verified additions, four at HOTA Gallery and four at Bett Gallery. Ten Boom Gallery links led to past exhibitions and its two upcoming shows were already listed. The existing STRAITJACKET Summer Salon now links directly to its exhibition page. Two Bett Gallery entries for April appeared on the live index without dedicated details and await further review.
+
 ## First-party programme monitoring batch, 30 November 2026
 
 Boom Gallery, STRAITJACKET, HOTA Gallery and Bett Gallery now contribute candidate links to scheduled programme discovery. Bett uses its upcoming index. Boom puts newer shows first, so the review keeps its first 12 distinct exhibition links and reports how many additional links were omitted. HOTA's ticket and quiet-hour links and Bett's navigation pages are excluded. Candidate links still require an editorial check of dates and location before publication.
 
 Belco Arts returned HTTP 403. Jan Murphy Gallery, Roslyn Oxley9, Outstation Gallery and The Riddoch did not pass the robots check. Art Collective WA's terms restrict reuse of site content. These programmes remain available via their existing manual links.
+
+[PR #68](https://github.com/MusicOfScience/hangabout/pull/68) merged at `2fe73a5`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46293691943) passed, and the public bundle contains the new Bett Gallery forthcoming index.
 
 ## National gallery address-pin batch, 30 November 2026
 

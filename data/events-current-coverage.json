@@ -890,8 +890,8 @@
     "admission": "unknown",
     "sourceName": "STRAITJACKET",
     "sourceType": "official",
-    "sourceUrl": "https://straitjacket.com.au/",
-    "sourceDateText": "21 November 2026 – 20 December",
+    "sourceUrl": "https://straitjacket.com.au/art/21-november-2026-20-december-2026-summer-salon-2026/",
+    "sourceDateText": "21 November - 20 December 2026",
     "lastVerified": "2026-11-30"
   },
   {
@@ -972,6 +972,136 @@
     "sourceType": "official",
     "sourceUrl": "https://www.belcoarts.com.au/heartscapes/",
     "sourceDateText": "4 December 2026 – 31 January 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "hota-collects-alchemy-2026",
+    "venueId": "hota-gallery",
+    "title": "HOTA Collects: Alchemy",
+    "artists": [],
+    "startDate": "2026-10-24",
+    "endDate": "2027-04-04",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "sourceName": "HOTA Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hota.com.au/events/hota-collects-alchemy",
+    "sourceDateText": "24 October 2026 - 4 April 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "hota-minna-gilligan-true-colours-2026",
+    "venueId": "hota-gallery",
+    "title": "Minna Gilligan: True Colours",
+    "artists": [
+      "Minna Gilligan"
+    ],
+    "startDate": "2026-11-20",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "sourceName": "HOTA Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hota.com.au/events/minna-gilligan",
+    "sourceDateText": "20 November 2026 - 28 February 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "hota-energies-26",
+    "venueId": "hota-gallery",
+    "title": "Energies 26",
+    "artists": [],
+    "startDate": "2026-11-24",
+    "endDate": "2027-04-11",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "HOTA Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hota.com.au/events/energies-2026",
+    "sourceDateText": "24 November 2026 - 11 April 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "hota-brickman-wonders-world-2026",
+    "venueId": "hota-gallery",
+    "title": "Brickman® Wonders of the World",
+    "artists": [],
+    "startDate": "2026-12-05",
+    "endDate": "2027-05-02",
+    "eventType": "exhibition",
+    "admission": "paid",
+    "sourceName": "HOTA Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hota.com.au/events/brickman-wonders-of-the-world",
+    "sourceDateText": "5 December 2026 - 2 May 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "bett-britt-fazey-distill-2027",
+    "venueId": "bett-gallery",
+    "title": "Britt Fazey: Distill",
+    "artists": [
+      "Britt Fazey"
+    ],
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-27",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/396-britt-fazey-distill/",
+    "sourceDateText": "5 - 27 February 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "bett-patrick-grieve-home-2027",
+    "venueId": "bett-gallery",
+    "title": "Patrick Grieve: Home",
+    "artists": [
+      "Patrick Grieve"
+    ],
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-27",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/397-patrick-grieve-home/",
+    "sourceDateText": "5 - 27 February 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "bett-tim-georgeson-nocturne-2027",
+    "venueId": "bett-gallery",
+    "title": "Tim Georgeson: Nocturne",
+    "artists": [
+      "Tim Georgeson"
+    ],
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-27",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/398-tim-georgeson-nocturne/",
+    "sourceDateText": "5 - 27 March 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "bett-neil-haddon-2027",
+    "venueId": "bett-gallery",
+    "title": "Neil Haddon",
+    "artists": [
+      "Neil Haddon"
+    ],
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-27",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/399-neil-haddon/",
+    "sourceDateText": "5 - 27 March 2027",
     "lastVerified": "2026-11-30"
   }
 ]
