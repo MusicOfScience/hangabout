@@ -102,6 +102,38 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
   await expect(page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]')).toBeVisible();
 });
 
+test('a state without verified pins moves the map and keeps gallery addresses usable', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
+  const webSearches: string[] = [];
+  await page.exposeFunction('recordWebSearch', (url: string) => webSearches.push(url));
+  await page.addInitScript(() => {
+    window.open = url => {
+      void (window as unknown as { recordWebSearch(url: string): Promise<void> }).recordWebSearch(String(url));
+      return null;
+    };
+  });
+  await page.goto('/');
+
+  await expect(page.locator('#map .known-place-marker').first()).toBeAttached();
+  await page.getByLabel('state or territory').selectOption('WA');
+  await expect.poll(() => page.evaluate(() => window.hangaboutSeeMap!.center()[1])).toBeLessThan(130);
+  await expect(page.locator('#map .known-place-marker')).toHaveCount(0);
+  await expect(page.locator('#map .venue-pin')).toHaveCount(0);
+  await expect(page.locator('#status')).toContainText('listed by street address');
+  await expect(page.locator('#galleryList').getByRole('link', { name: /64 Wittenoom Street/ })).toBeVisible();
+  await expect(page.locator('#resultsList')).toContainText('Earth Matters');
+
+  await page.getByRole('button', { name: 'search this area' }).click();
+  await expect(page.locator('#webSuburb')).toHaveText('Western Australia');
+  await page.getByRole('button', { name: 'show all areas' }).click();
+  await expect(page.locator('#resultsList')).toContainText('Earth Matters');
+  await expect(page.locator('#webSuburb')).toHaveText('Western Australia');
+
+  await page.locator('[data-web="galleries"]').click();
+  await expect.poll(() => webSearches.map(url => new URL(url).searchParams.get('q')))
+    .toEqual([expect.stringContaining('"Western Australia"')]);
+});
+
 test('a manually reviewed programme link works without a current exhibition', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2027-02-20T00:00:00Z'));
   await page.goto('/');

@@ -35,8 +35,6 @@ let lastNominatimRequest = 0;
 function boot(attempt = 0) {
   const map = window.hangaboutSeeMap;
   const searchArea = document.querySelector<HTMLButtonElement>('#searchArea');
-  const clearArea = document.querySelector<HTMLButtonElement>('#clearArea');
-  const fitMap = document.querySelector<HTMLButtonElement>('#fitMap');
   const webLinks = document.querySelector<HTMLElement>('.web-links');
   const webArea = document.querySelector<HTMLElement>('#webSuburb');
   const mappedCount = document.querySelector<HTMLElement>('#mappedCount');
@@ -45,7 +43,7 @@ function boot(attempt = 0) {
   const areaDiscovery = document.querySelector<HTMLElement>('#areaDiscovery');
   const liveAreaResults = document.querySelector<HTMLElement>('#liveAreaResults');
 
-  if (!map || !searchArea || !clearArea || !fitMap || !webLinks || !webArea || !mappedCount || !status || !webDiscovery || !areaDiscovery || !liveAreaResults) {
+  if (!map || !searchArea || !webLinks || !webArea || !mappedCount || !status || !webDiscovery || !areaDiscovery || !liveAreaResults) {
     if (attempt < 90) window.setTimeout(() => boot(attempt + 1), 50);
     return;
   }
@@ -94,19 +92,10 @@ function boot(attempt = 0) {
     clearLive('map moved · tap “search this area” to discover art places here');
   });
 
-  clearArea.addEventListener('click', () => {
+  window.addEventListener('hangabout:see-area-reset', event => {
     lastSearchBoundsKey = null;
     searchSequence += 1;
-    currentAreaLabel = 'Melbourne';
-    webArea.textContent = 'Melbourne';
-    clearLive();
-  });
-
-  fitMap.addEventListener('click', () => {
-    lastSearchBoundsKey = null;
-    searchSequence += 1;
-    currentAreaLabel = 'Melbourne';
-    webArea.textContent = 'Melbourne';
+    currentAreaLabel = (event as CustomEvent<string | null>).detail;
     clearLive();
   });
 
@@ -118,7 +107,7 @@ function boot(attempt = 0) {
     const span = viewportSpan(bounds);
 
     if (span.lat > 1.25 || span.lon > 1.7) {
-      const label = regionalAreaLabel(center);
+      const label = currentAreaLabel ?? regionalAreaLabel(center);
       currentAreaLabel = label;
       webArea.textContent = label;
       areaDiscovery.hidden = false;
@@ -164,9 +153,11 @@ function boot(attempt = 0) {
     event.preventDefault();
     event.stopImmediatePropagation();
 
+    const sequence = searchSequence;
     const bounds = map.bounds();
     const center = map.center();
     const area = currentAreaLabel ?? await resolveAreaLabel(center, bounds).catch(() => regionalAreaLabel(center));
+    if (sequence !== searchSequence) return;
     currentAreaLabel = area;
     webArea.textContent = area;
     window.open(googleSearchUrl(target.dataset.web as WebDiscoveryKind, area), '_blank', 'noopener');

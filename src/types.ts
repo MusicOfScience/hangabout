@@ -252,6 +252,7 @@ export interface KnownArtPlace {
   id: string;
   name: string;
   locality: string;
+  stateCode?: string;
   lat: number;
   lng: number;
   placeType: string;

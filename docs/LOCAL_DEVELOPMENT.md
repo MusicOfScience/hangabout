@@ -130,6 +130,8 @@ The report command exits zero while printing warnings; `--strict` exits nonzero 
 
 ### Regional gallery coverage
 
+See Art fits the map to matching venue locations. When a selected state or territory has no matching locations, the map shows that jurisdiction and the gallery directory keeps its verified address links. The extents in `data/australian-regions.json` are rounded outwards from EPSG:4326 envelopes of the ABS ASGS Edition 3 generalised state and territory layer. © Commonwealth of Australia, Australian Bureau of Statistics. [Geographic layer](https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/STE/FeatureServer/1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 Run the coverage census offline. The report counts distinct canonical venues in each pilot area, venues with a recorded official programme page (manual or monitored), and venues with an official current or upcoming exhibition checked in the preceding 14 days. Use a fixed date to reproduce a snapshot.
 
 ```sh
