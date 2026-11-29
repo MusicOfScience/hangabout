@@ -141,7 +141,7 @@ test('commercial gallery search finds regional shows and venues between exhibiti
     .toHaveAttribute('href', 'https://www.bmgart.com.au/');
 });
 
-test('national coverage finds a regional exhibition and distinguishes nearby gallery addresses', async ({ page }) => {
+test('national coverage maps verified gallery addresses and keeps unpinned galleries searchable', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-30T02:00:00Z'));
   await page.goto('/');
   const area = page.getByLabel('state or territory');
@@ -152,11 +152,19 @@ test('national coverage finds a regional exhibition and distinguishes nearby gal
   await search.fill('Seppeltsfield');
   await expect(page.locator('#event-jamfactory-barossa-nyuyuntja-2026')).toContainText('Nyuyuntja');
   await expect(galleries.getByRole('link', { name: /730 Seppeltsfield Road/ })).toBeVisible();
+  await expect(page.locator('#map [title="JamFactory Barossa"] .venue-pin--address')).toBeVisible();
 
   await area.selectOption('WA');
   await search.fill('Yallingup');
   await expect(galleries.getByRole('link', { name: /3057 Caves Road/ })).toBeVisible();
   await expect(galleries.getByRole('link', { name: /Gunyulgup Valley Drive/ })).toBeVisible();
+  const addressPin = page.locator('#map .leaflet-overlay-pane path.leaflet-interactive');
+  await expect(addressPin).toHaveAttribute('stroke-dasharray', '3 2');
+  await expect(page.locator('#map [title="Yallingup Galleries"]')).toHaveCount(0);
+  await addressPin.click();
+  const popup = page.locator('#map .leaflet-popup');
+  await expect(popup).toContainText('Yallingup Aboriginal Art');
+  await expect(popup).toContainText('Street address pin');
 });
 
 test('Tasmania and the ACT surface new public programmes at the right galleries', async ({ page }) => {

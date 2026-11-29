@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## National gallery address-pin batch, 30 November 2026
+
+Eleven of the 14 galleries added in PRs #65 and #66 now have street-address pins supported by Geoscience Australia National Address Points. These coordinates represent property centroids or setbacks. The coordinate records preserve the registered address ranges and locality variants for Despard Gallery and Mbantua Gallery, and the published shop number for Mason Gallery.
+
+Yallingup Galleries has a published corner address. HOTA Gallery's address point represents the larger precinct. Art Collective WA has two different property points for its street address and no matching unit point. All three stay searchable with visitor address links. The catalogue now has 68 mapped venues, including 22 street-address pins.
+
 ## National gallery coverage batch, 30 November 2026
 
 One review adds 11 first-party-verified venues across all eight jurisdictions and 10 dated exhibitions. The additions include six commercial galleries, an artist-run gallery and four public or independent arts organisations. Mason Gallery, Mbantua Gallery and Yallingup Aboriginal Art have visitor listings while their next dated programmes await evidence. Yallingup Aboriginal Art and Yallingup Galleries have distinct visitor addresses. Beaver Galleries was excluded after its own site confirmed permanent closure.
 
 The strict census reports 89 galleries and 39 venues with recently verified current or upcoming exhibitions. The new venues have sourced visitor address links. Gallery pins await coordinate verification.
+
+[PR #66](https://github.com/MusicOfScience/hangabout/pull/66) merged at `6647660`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46292149102) passed, and the public bundle contains all 11 gallery additions and 10 exhibitions.
 
 ## Commercial galleries in WA, SA and Queensland, 30 November 2026
 
