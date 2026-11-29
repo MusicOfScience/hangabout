@@ -1,10 +1,10 @@
 [
-  {"stateCode":"ACT","name":"Australian Capital Territory","timeZones":["Australia/Sydney"]},
-  {"stateCode":"NSW","name":"New South Wales","timeZones":["Australia/Sydney"]},
-  {"stateCode":"NT","name":"Northern Territory","timeZones":["Australia/Darwin"]},
-  {"stateCode":"QLD","name":"Queensland","timeZones":["Australia/Brisbane"]},
-  {"stateCode":"SA","name":"South Australia","timeZones":["Australia/Adelaide"]},
-  {"stateCode":"TAS","name":"Tasmania","timeZones":["Australia/Hobart"]},
-  {"stateCode":"VIC","name":"Victoria","timeZones":["Australia/Melbourne"]},
-  {"stateCode":"WA","name":"Western Australia","timeZones":["Australia/Perth"]}
+  {"stateCode":"ACT","name":"Australian Capital Territory","timeZones":["Australia/Sydney"],"mapBounds":{"south":-35.921,"west":148.762,"north":-35.124,"east":149.4}},
+  {"stateCode":"NSW","name":"New South Wales","timeZones":["Australia/Sydney"],"mapBounds":{"south":-37.506,"west":140.999,"north":-28.156,"east":159.11}},
+  {"stateCode":"NT","name":"Northern Territory","timeZones":["Australia/Darwin"],"mapBounds":{"south":-25.999,"west":129.0,"north":-10.905,"east":138.0}},
+  {"stateCode":"QLD","name":"Queensland","timeZones":["Australia/Brisbane"],"mapBounds":{"south":-29.18,"west":137.994,"north":-9.142,"east":153.553}},
+  {"stateCode":"SA","name":"South Australia","timeZones":["Australia/Adelaide"],"mapBounds":{"south":-38.063,"west":129.001,"north":-25.996,"east":141.003}},
+  {"stateCode":"TAS","name":"Tasmania","timeZones":["Australia/Hobart"],"mapBounds":{"south":-43.741,"west":143.818,"north":-39.203,"east":148.499}},
+  {"stateCode":"VIC","name":"Victoria","timeZones":["Australia/Melbourne"],"mapBounds":{"south":-39.16,"west":140.961,"north":-33.98,"east":149.977}},
+  {"stateCode":"WA","name":"Western Australia","timeZones":["Australia/Perth"],"mapBounds":{"south":-35.193,"west":112.921,"north":-13.688,"east":129.002}}
 ]

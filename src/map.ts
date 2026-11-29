@@ -51,10 +51,13 @@ export class SeeMap {
     window.hangaboutSeeMap = this;
   }
 
-  render(events: Event[], dataset: Dataset, directoryVenues: Venue[], focus = false) {
+  render(
+    events: Event[], allVenues: Venue[], directoryVenues: Venue[], knownPlaces: KnownArtPlace[],
+    options: { focus: boolean; fallbackBounds?: { south: number; west: number; north: number; east: number } },
+  ) {
     this.layer.clearLayers();
     this.knownLayer.clearLayers();
-    const venueById = new Map(dataset.venues.map(v => [v.id, v]));
+    const venueById = new Map(allVenues.map(v => [v.id, v]));
     const venues = new Map<string, Venue>();
     const eventsByVenue = new Map<string, Event[]>();
     for (const event of events) {
@@ -66,12 +69,12 @@ export class SeeMap {
       else eventsByVenue.set(venue.id, [event]);
     }
 
-    this.canonicalVenues = dataset.venues
+    this.canonicalVenues = allVenues
       .map(venue => ({ venue, point: exactVenuePoint(venue) }))
       .filter((item): item is { venue: Venue; point: Point } => Boolean(item.point))
       .map(item => ({ name: item.venue.name, point: item.point }));
 
-    this.renderKnownPlaces(dataset.knownPlaces, venueById);
+    this.renderKnownPlaces(knownPlaces, venueById);
 
     const points: Point[] = [];
     for (const venue of venues.values()) {
@@ -115,9 +118,13 @@ export class SeeMap {
           (url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${venue.programmeUrl ? 'exhibition programme' : 'gallery website'} ↗</a>` : ''));
     }
 
-    if (focus && points.length) {
+    if (!options.focus) return;
+    if (points.length) {
       const bounds = L.latLngBounds(points);
-      if (bounds.isValid()) this.map.fitBounds(bounds.pad(.12), { maxZoom: 15 });
+      if (bounds.isValid()) this.map.fitBounds(bounds.pad(.12), { maxZoom: 15, animate: false });
+    } else if (options.fallbackBounds) {
+      const { south, west, north, east } = options.fallbackBounds;
+      this.map.fitBounds([[south, west], [north, east]], { padding: [16, 16], animate: false });
     }
   }
 
@@ -205,7 +212,7 @@ export class SeeMap {
       ...dataset.knownPlaces.map(place => [place.lat, place.lng] as Point),
     ];
     if (!points.length) return;
-    this.map.fitBounds(L.latLngBounds(points), { padding: [20, 20], maxZoom: 13 });
+    this.map.fitBounds(L.latLngBounds(points), { padding: [20, 20], maxZoom: 13, animate: false });
   }
 
   setUserLocation(point: Point) {

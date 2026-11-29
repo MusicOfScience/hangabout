@@ -2,11 +2,17 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## National map navigation, 29 November 2026
+
+The selected state or territory controls the map's fallback view when matching galleries lack verified pins. The gallery directory retains address links, and the map's additional web searches use the selected jurisdiction until a user moves the map. Cached gallery pins respect the selected state. The map extents are bundled from ABS data. [Source and licence](LOCAL_DEVELOPMENT.md#regional-gallery-coverage)
+
 ## Regional gallery programmes, 29 November 2026
 
 The follow-up adds six regional venues in QLD, WA, SA and the NT and seven exhibitions verified on official pages. Cairns Art Gallery's Court House and Mulgrave records keep each show with its own building and address. The council's documented Mulgrave coordinates support a building pin. Iltja Ntjarra Many Hands Art Centre, an Aboriginal-owned gallery in Alice Springs, has a visitor link and an official events page. Its regional venue record can be found independently of the exhibition list.
 
 The catalogue now has 71 galleries. The coverage census counts at least one recently verified exhibition in every state and territory as of 29 November. This batch uses manually reviewed programme links.
+
+[PR #57](https://github.com/MusicOfScience/hangabout/pull/57) merged at `65f5068`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46256254631) passed and the public bundle included both Cairns venues and the Alice Springs gallery and exhibition records. The [hosted coverage census](https://github.com/MusicOfScience/hangabout/actions/runs/46256039842) confirmed 71 venues.
 
 ## First national commercial gallery batch, 29 November 2026
 

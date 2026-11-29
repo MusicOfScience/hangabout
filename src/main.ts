@@ -19,6 +19,7 @@ import { groupEventsByVenue, type VenueEventGroup } from './venue-cards';
 
 const dataset = loadDataset();
 const venueById = new Map(dataset.venues.map(venue => [venue.id, venue]));
+const regionByCode = new Map(regions.map(region => [region.stateCode, region]));
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = shell(dataset);
 
@@ -287,9 +288,8 @@ function wire() {
   els.kind.addEventListener('change', () => { state.venueKind = els.kind.value; renderSee(); });
   q<HTMLSelectElement>('#venueState').addEventListener('change', event => {
     state.venueState = (event.currentTarget as HTMLSelectElement).value;
-    clearSeeArea();
     q<HTMLDetailsElement>('#galleryDirectory').open = Boolean(state.venueState || state.query.trim());
-    renderSee(true);
+    resetSeeArea(!state.venueState);
   });
   els.sort.addEventListener('change', () => {
     state.sort = els.sort.value as typeof state.sort;
@@ -324,20 +324,8 @@ function wire() {
     renderSee();
   });
 
-  els.clearArea.addEventListener('click', () => {
-    clearSeeArea();
-    renderSee(true);
-  });
-
-  els.fitMap.addEventListener('click', () => {
-    clearSeeArea();
-    if (state.venueState) {
-      renderSee(true);
-      return;
-    }
-    seeMap.fitAll(dataset);
-    renderSee();
-  });
+  els.clearArea.addEventListener('click', () => resetSeeArea());
+  els.fitMap.addEventListener('click', () => resetSeeArea(!state.venueState));
 
   els.locate.addEventListener('click', locate);
   els.locationUse.addEventListener('click', locate);
@@ -346,8 +334,8 @@ function wire() {
   document.querySelector('.web-links')?.addEventListener('click', event => {
     const target = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-web]');
     if (!target) return;
-    const suburb = nearestSuburb(seeMap.center(), dataset);
-    window.open(googleSearchUrl(target.dataset.web as WebDiscoveryKind, suburb), '_blank', 'noopener');
+    const area = regionByCode.get(state.venueState)?.name ?? nearestSuburb(seeMap.center(), dataset);
+    window.open(googleSearchUrl(target.dataset.web as WebDiscoveryKind, area), '_blank', 'noopener');
   });
 
   els.results.addEventListener('click', event => {
@@ -513,11 +501,22 @@ function renderLinkedExhibition() {
   panel.innerHTML = `${content}<a class="text-link" href="#resultsList">Browse exhibition listings ↓</a>`;
 }
 
-function clearSeeArea() {
+function resetSeeArea(fitNational = false) {
   state.areaBounds = null;
   els.clearArea.hidden = true;
   els.searchArea.hidden = true;
   clearAreaDiscovery();
+  if (fitNational) seeMap.fitAll(dataset);
+  renderSee(!fitNational);
+
+  const area = regionByCode.get(state.venueState)?.name ?? (fitNational ? 'Australia' : null);
+  els.webSuburb.textContent = area ?? 'this map area';
+  window.dispatchEvent(new CustomEvent('hangabout:see-area-reset', { detail: area }));
+}
+
+function knownPlacesForState() {
+  // The original known-place layer is a Victorian directory snapshot.
+  return dataset.knownPlaces.filter(place => !state.venueState || (place.stateCode ?? 'VIC') === state.venueState);
 }
 
 function venueMatchesFilters(venue: Venue): boolean {
@@ -613,7 +612,9 @@ function renderSee(focusMap = false) {
   if (state.quick === 'nearby' && !state.userLocation) {
     els.status.textContent = 'location needed for within 5 km';
   } else if (state.areaBounds) {
-    els.status.textContent = 'showing the visible map area; unpinned venues participate by suburb';
+    els.status.textContent = 'showing venues with a map location in this area';
+  } else if (state.venueState && directoryVenues.some(venue => !venuePoint(venue))) {
+    els.status.textContent = 'some galleries are listed by street address while their map pins are being verified';
   } else {
     els.status.textContent = '';
   }
@@ -622,13 +623,15 @@ function renderSee(focusMap = false) {
     `<div class="empty"><strong>No matching exhibition listings.</strong><span>Try another search or filter.</span></div>`;
 
   renderLinkedExhibition();
-  seeMap.render(rows, dataset, directoryVenues, focusMap);
+  seeMap.render(rows, dataset.venues, directoryVenues, knownPlacesForState(), {
+    focus: focusMap, fallbackBounds: regionByCode.get(state.venueState)?.mapBounds,
+  });
 }
 
 function renderAreaDiscovery() {
   if (!state.areaBounds) return clearAreaDiscovery();
   const areaEvents = filteredEvents();
-  const places = dataset.knownPlaces.filter(place =>
+  const places = knownPlacesForState().filter(place =>
     pointInsideBounds([place.lat, place.lng], state.areaBounds!)
   );
 

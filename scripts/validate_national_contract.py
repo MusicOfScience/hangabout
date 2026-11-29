@@ -14,6 +14,10 @@ def main() -> None:
     regions = json.loads((ROOT / "data/australian-regions.json").read_text())
     assert {row["stateCode"] for row in regions} == {"ACT", "NSW", "NT", "QLD", "SA", "TAS", "VIC", "WA"}
     assert all(set(row["timeZones"]).issubset(ZONES) for row in regions)
+    for region in regions:
+        bounds = region["mapBounds"]
+        assert -90 <= bounds["south"] < bounds["north"] <= 0, region["stateCode"]
+        assert 90 <= bounds["west"] < bounds["east"] <= 180, region["stateCode"]
     venues = json.loads((ROOT / "tests/fixtures/national/venues.json").read_text())
     ids = [row["id"] for row in venues]
     assert len(ids) == len(set(ids))
