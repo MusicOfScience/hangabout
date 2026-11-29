@@ -21,6 +21,17 @@ test('APW and Firestation surface first-party current or imminent exhibitions', 
   await expect(firestation).toContainText('Lindesay Dresdon');
 });
 
+test('reverified MUMA and Australian Tapestry Workshop shows return to See Art', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-30T00:00:00Z'));
+  await page.goto('/');
+
+  const muma = page.locator('#event-muma-pitcha-makin-fellas-long-time-coming-2026');
+  const tapestry = page.locator('#event-australian-tapestry-workshop-kate-derum-irene-davies-2026');
+  await expect(muma).toContainText('Long time coming, not finished yet');
+  await expect(tapestry).toContainText('2026 Kate Derum + Irene Davies Awards');
+  await expect(tapestry).toContainText(/23 (Jan|January) 2027/);
+});
+
 test('Firestation artist studios appear in the default studio surface', async ({ page }) => {
   await page.goto('/?mode=make');
   await expect(page.locator('#resource-firestation-artist-studios')).toBeVisible();

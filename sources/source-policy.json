@@ -10,6 +10,14 @@
   ],
   "referenceSources": [
     {
+      "id": "bunbury-regional-art-gallery-manual",
+      "name": "Bunbury Regional Art Gallery",
+      "url": "https://www.bunbury.wa.gov.au/brag/exhibitions",
+      "automationAllowed": false,
+      "reason": "City website terms restrict non-personal reuse and automated access to the City Community Portal. Keep the gallery programme review manual.",
+      "use": "manual first-party programme checks"
+    },
+    {
       "id": "castlemaine-manual",
       "name": "Castlemaine Art Museum",
       "url": "https://castlemaineartmuseum.org.au/exhibitions",
