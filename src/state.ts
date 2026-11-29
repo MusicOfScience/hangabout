@@ -7,6 +7,7 @@ export interface AppState {
   query: string;
   quick: QuickFilter;
   venueKind: string;
+  venueState: string;
   sort: SortMode;
   userLocation: Point | null;
   areaBounds: { north: number; south: number; east: number; west: number } | null;
@@ -23,6 +24,7 @@ export const state: AppState = {
   query: '',
   quick: 'all',
   venueKind: 'all',
+  venueState: '',
   sort: 'closing',
   userLocation: null,
   areaBounds: null,

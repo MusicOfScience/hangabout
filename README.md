@@ -2,7 +2,7 @@
 
 **art around you**
 
-A Melbourne-first art discovery service for people who see art and people who make it.
+An Australian art discovery service with exhibitions and galleries across Australia and long-term artist studio rentals in Melbourne.
 
 `hangabout` answers practical questions that art listings often leave fragmented: **what can I see, what is happening soon, where is it, what else is nearby, and how do I get there?** It treats artist-run initiatives, First Nations-led spaces, public institutions, commercial galleries, university galleries, specialist organisations and independents as parts of one ecology.
 
@@ -14,8 +14,9 @@ v1.0 includes:
 - a separate timed programme for openings, talks, tours, workshops, performances and other independently attendable art events
 - source-backed event details including participant roles, admission, booking state, audience/material notes and exact times where published
 - search by artist, venue, suburb, medium, event type and space type
+- state and territory browsing for exhibitions and the gallery directory
 - filters for **open now**, **open today**, **this weekend**, opening events, closing soon, free entry and within 5 km
-- Melbourne-time opening logic using only hours checked against a first-party source
+- venue-local opening logic using only hours checked against a first-party source
 - stale programme records retained in the archive/data but excluded from the live discovery catalogue once they pass the stale threshold
 - saved shows stored locally in the browser
 - a multi-stop **your crawl** proximity route handed off to Google Maps for walking, cycling and driving; public transport remains a single-destination navigation choice rather than a falsely supported multi-stop optimiser
@@ -24,7 +25,7 @@ v1.0 includes:
 - explicit provenance: source type, source name, source URL and verification date
 - progressive map enhancement: if map tiles or discovery services fail, the listing and navigation surfaces continue to work
 
-The maintained programme is deliberately finite. It is **not** a claim of exhaustive Melbourne coverage; incomplete coverage is stated rather than concealed.
+The reviewed catalogue covers all eight states and territories. Venue and programme coverage varies by area.
 
 ## product principles
 
@@ -33,7 +34,7 @@ The maintained programme is deliberately finite. It is **not** a claim of exhaus
 3. **Provenance is part of the UX.** Canonical programme records retain source and verification evidence.
 4. **First-party data wins.** Official venue/institution pages are preferred for dates, times, hours, access and booking facts. Directories and public calendars are discovery/cross-check sources unless reuse is explicitly permitted.
 5. **Discovery is not publication.** External observations pass through review/entity resolution before canonical promotion.
-6. **Melbourne is a scope, not the architecture.** Geographic fields and venue-local time zones are already explicit so later expansion does not require a product rewrite.
+6. **Use local geography and time.** National discovery uses explicit geographic fields and venue-local time zones.
 7. **No account required.** Saves and crawl choices remain local-first until a backend solves a real problem.
 8. **No maturity theatre.** No recommendation AI, social layer, native app, PWA/offline claim or backend simply to look more like a startup.
 9. **Low-volume maps stay policy-compliant.** v1 uses OpenStreetMap standard raster tiles for ordinary interactive viewing with visible attribution and no bulk/offline prefetch. The provider is an operational dependency to revisit if traffic or use patterns materially grow.
@@ -100,7 +101,7 @@ Useful project documents:
 - [v1 release contract](docs/V1_RELEASE_CONTRACT.md)
 - [v1 release notes](docs/V1_RELEASE_NOTES.md)
 - [Coverage and freshness](docs/coverage-and-freshness.md)
-- [National discovery plan](docs/NATIONAL_DISCOVERY_PLAN.md) — post-v1 expansion planning, not the current release milestone
+- [National discovery plan](docs/NATIONAL_DISCOVERY_PLAN.md)
 
 The offline ingestion pilot produces review artifacts only; it does not promote candidates into the catalogue.
 
@@ -130,4 +131,4 @@ Charles Art Openings is currently registered as a **reference-only discovery sou
 
 ## after v1
 
-Once the Melbourne product is trustworthy in real use, likely next questions include broader automated programme refresh, better venue/entity resolution, and staged geographic expansion. The existing national plan remains useful, but **national coverage is no longer the v1 release gate**.
+The national rollout uses the existing static catalogue and reviewed source updates. The coverage census tracks venues, programme links and recently verified shows by state and territory.

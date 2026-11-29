@@ -2,6 +2,12 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## First national commercial gallery batch, 29 November 2026
+
+See Art can filter the exhibition list and gallery directory by state or territory. The directory links to gallery programmes and verified street addresses. Ten reviewed commercial galleries bring the directory to 65 venues across all eight jurisdictions, including new regional listings in Robertson and Bendigo. Nine dated exhibitions were checked on first-party pages.
+
+Roslyn Oxley9 has a building pin from the gallery’s visitor map link. Other new galleries appear with their address links while building pins await verification. The new programme links are manually reviewed. The coverage census now reports venues, programme links and recently verified shows for each state and territory. Use that report to prioritise gaps in regional, First Nations-led, artist-run and public gallery coverage as well as commercial coverage.
+
 ## Artist Opportunities, 25 November 2026
 
 [PR #46](https://github.com/MusicOfScience/hangabout/pull/46) merged at `aeceb9f`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/45409943782) passed and the public Opportunities view and a detail deep link were verified. A [check-only run on main](https://github.com/MusicOfScience/hangabout/actions/runs/45410119513) confirmed eight records from all five launch sources with an empty patch.
