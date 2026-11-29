@@ -348,5 +348,115 @@
     "sourceName": "Cairns Regional Council",
     "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "bmg-art-mezzanine-55",
+    "lat": -34.92003802,
+    "lng": 138.61853588,
+    "precision": "address",
+    "method": "property centroid for the published Mezzanine 55 street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27SA%27+AND+LOCALITY_NAME%3D%27KENT+TOWN%27+AND+STREET_NAME%3D%27RUNDLE%27+AND+NUMBER_FIRST%3D55+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GASA_416684702%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "mitchell-fine-art",
+    "lat": -27.4591003,
+    "lng": 153.03929513,
+    "precision": "address",
+    "method": "property centroid matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27QLD%27+AND+LOCALITY_NAME%3D%27FORTITUDE+VALLEY%27+AND+STREET_NAME%3D%27ARTHUR%27+AND+NUMBER_FIRST%3D86+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAQLD155319977%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "despard-gallery",
+    "lat": -42.88661523,
+    "lng": 147.33631855,
+    "precision": "address",
+    "method": "property centroid for the 13–17 Castray Esplanade address range containing the published number 15",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27TAS%27+AND+LOCALITY_NAME%3D%27BATTERY+POINT%27+AND+STREET_NAME%3D%27CASTRAY%27+AND+NUMBER_FIRST%3D13+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GATAS702210353%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "mason-gallery-darwin",
+    "lat": -12.46306475,
+    "lng": 130.84314564,
+    "precision": "address",
+    "method": "property centroid for the address record matching the published shop 7 at number 21",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27DARWIN+CITY%27+AND+STREET_NAME%3D%27CAVENAGH%27+AND+NUMBER_FIRST%3D21+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_703027396%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "mbantua-gallery-alice-springs",
+    "lat": -23.69723738,
+    "lng": 133.86946139,
+    "precision": "address",
+    "method": "property centroid for the published 24 Elder Street and postcode 0870, registered in Ciccone",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27CICCONE%27+AND+STREET_NAME%3D%27ELDER%27+AND+NUMBER_FIRST%3D24+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_717244266%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "boom-gallery-geelong",
+    "lat": -38.1342277,
+    "lng": 144.34934346,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27GEELONG+WEST%27+AND+STREET_NAME%3D%27PAKINGTON%27+AND+NUMBER_FIRST%3D41+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC424363870%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "straitjacket-newcastle",
+    "lat": -32.92479514,
+    "lng": 151.73776595,
+    "precision": "address",
+    "method": "property centroid matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NSW%27+AND+LOCALITY_NAME%3D%27BROADMEADOW%27+AND+STREET_NAME%3D%27DENISON%27+AND+NUMBER_FIRST%3D222+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANSW704231703%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "jamfactory-barossa",
+    "lat": -34.48972411,
+    "lng": 138.91904013,
+    "precision": "address",
+    "method": "property access point setback matched to the published Seppeltsfield address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27SA%27+AND+LOCALITY_NAME%3D%27SEPPELTSFIELD%27+AND+STREET_NAME%3D%27SEPPELTSFIELD%27+AND+NUMBER_FIRST%3D730+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GASA_424814539%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "cooroy-butter-factory-arts-centre",
+    "lat": -26.41612875,
+    "lng": 152.91085922,
+    "precision": "address",
+    "method": "property centroid for the named Butter Factory address at number 11",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27QLD%27+AND+LOCALITY_NAME%3D%27COOROY%27+AND+STREET_NAME%3D%27MAPLE%27+AND+NUMBER_FIRST%3D11+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAQLD157802490%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "yallingup-aboriginal-art",
+    "lat": -33.70973517,
+    "lng": 115.03180938,
+    "precision": "address",
+    "method": "property centroid matched to the published Caves Road street number",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27WA%27+AND+LOCALITY_NAME%3D%27YALLINGUP%27+AND+STREET_NAME%3D%27CAVES%27+AND+NUMBER_FIRST%3D3057+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAWA_162260670%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "belconnen-arts-centre",
+    "lat": -35.23604966,
+    "lng": 149.06809745,
+    "precision": "address",
+    "method": "frontage centre setback for the named Belconnen Arts Centre address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27ACT%27+AND+LOCALITY_NAME%3D%27BELCONNEN%27+AND+STREET_NAME%3D%27EMU%27+AND+NUMBER_FIRST%3D118+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAACT717055267%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
   }
 ]
