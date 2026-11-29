@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Cairns and Royal Park discovery review, 30 November 2026
+
+Reviewed the [hosted candidate links](https://github.com/MusicOfScience/hangabout/actions/runs/46286026796) from PR #62. Six exhibitions have published dates and a confirmed venue. Three Cairns shows are at the newly indexed Public Curators Building, whose coordinates come from the council visitor map. Three exhibitions belong to QVMAG's existing Royal Park gallery in Launceston.
+
+*re/JOY* and *Awakening Histories* were deferred because the current exhibition pages did not identify one of the three Cairns buildings for the show. Undated permanent displays at Royal Park remain available through its programme link.
+
 ## National programme source review, 30 November 2026
 
 The Cairns Art Gallery and QVMAG Royal Park indexes now supply candidate exhibition links to the discovery queue. Cairns uses one shared programme for its buildings, so confirm the specific building before promoting a show. The discovery parser resolves relative links against the page's HTML base while enforcing the registered host.
 
 MUMA's *Long time coming, not finished yet* and the Australian Tapestry Workshop's Kate Derum and Irene Davies Awards are back in See Art after first-party date checks. The ATW exhibition page and current index agree on 28 October 2026 to 23 January 2027. The September finalists announcement and catalogue carried the earlier dates. The stable exhibition IDs are preserved. The robots-aware check verified ATW and skipped MUMA's dedicated page. Canberra Museum and Gallery, Contemporary Art Tasmania and Bunbury remain manual for discovery. Bunbury's host is also excluded from automatic reverification under the city's published terms.
+
+[PR #62](https://github.com/MusicOfScience/hangabout/pull/62) merged at `6e3afe9`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46286369796) passed and the public bundle includes the restored exhibitions and corrected ATW closing date.
 
 ## Tasmania and ACT public programmes, 29 November 2026
 
