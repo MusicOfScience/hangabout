@@ -23,7 +23,20 @@ class ProgrammeReverifyTests(unittest.TestCase):
         self.assertFalse(needs_verification("2026-10-24", "2026-10-29"))
         self.assertTrue(needs_verification("2026-10-22", "2026-10-29"))
 
-    def test_only_verified_title_advances_date(self):
+    def test_missing_source_dates_preserve_previous_verification_without_fetching(self):
+        event = {"id": "show", "title": "The Blue Highway", "sourceType": "official",
+                 "sourceUrl": "https://example.test/show", "endDate": "2027-01-30",
+                 "lastVerified": "2026-11-22"}
+
+        def unexpected_request(url):
+            self.fail(f"Unexpected source request: {url}")
+
+        result, = reverify([event], "2026-12-01", fetcher=unexpected_request, robots=unexpected_request)
+        self.assertEqual(result["status"], "missing-date-evidence")
+        self.assertFalse(result["changed"])
+        self.assertEqual(event["lastVerified"], "2026-11-22")
+
+    def test_verified_title_and_dates_advance_verification(self):
         events = [
             {
                 "id": "one",
@@ -31,6 +44,7 @@ class ProgrammeReverifyTests(unittest.TestCase):
                 "sourceType": "official",
                 "sourceUrl": "https://example.test/current",
                 "endDate": "2026-11-08",
+                "sourceDateText": "1 Oct – 8 Nov 2026",
                 "lastVerified": "2026-10-20",
             },
             {
@@ -39,6 +53,7 @@ class ProgrammeReverifyTests(unittest.TestCase):
                 "sourceType": "official",
                 "sourceUrl": "https://example.test/current",
                 "endDate": "2026-11-08",
+                "sourceDateText": "1 Oct – 8 Nov 2026",
                 "lastVerified": "2026-10-20",
             },
         ]
@@ -46,7 +61,7 @@ class ProgrammeReverifyTests(unittest.TestCase):
         results = reverify(
             events,
             "2026-10-29",
-            fetcher=lambda _url: "Where the Wildflowers Bloom — current exhibition",
+            fetcher=lambda _url: "Where the Wildflowers Bloom — 1 Oct - 8 Nov 2026",
             robots=lambda _url: (True, "robots-test"),
         )
 

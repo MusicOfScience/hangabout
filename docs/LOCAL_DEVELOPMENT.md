@@ -159,7 +159,7 @@ python3.13 scripts/audit_gallery_directory.py \
 
 The audit reports unavailable inputs explicitly. Treat website and name matches as leads and confirm the specific premises on its first-party site before changing the directory. Art Guide Australia and Art Almanac remain manual references under the source policy.
 
-The separate daily **scheduled source refresh** checks and publishes supported exhibition and studio fields through the existing validation and Pages pipeline. For the regional pilot, Goulburn and NERAM allow scheduled link checks. Ararat and Castlemaine have manual programme links. The seven pilot exhibitions record the published date text alongside the normalised dates. The exhibition recheck job requires the title and that date text before advancing their verification dates, subject to each source's access policy.
+The separate daily **scheduled source refresh** checks and publishes supported exhibition and studio fields through the existing validation and Pages pipeline. For the regional pilot, Goulburn and NERAM allow scheduled link checks. Ararat and Castlemaine have manual programme links. The canonical exhibition recheck requires the published title and date text on the source page before advancing verification, subject to each source's access policy. Its report records `missing-date-evidence` when a listing lacks that text and `dates-need-review` when the saved text no longer matches. Both preserve the previous verification date.
 
 ### Verified venue changes
 
