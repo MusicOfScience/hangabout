@@ -132,6 +132,8 @@ The report command exits zero while printing warnings; `--strict` exits nonzero 
 
 See Art fits the map to matching venue locations. When a selected state or territory has no matching locations, the map shows that jurisdiction and the gallery directory keeps its verified address links. The extents in `data/australian-regions.json` are rounded outwards from EPSG:4326 envelopes of the ABS ASGS Edition 3 generalised state and territory layer. © Commonwealth of Australia, Australian Bureau of Statistics. [Geographic layer](https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/STE/FeatureServer/1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+The coordinate overlay links each National Address Points pin to its persistent address ID. Match the address published by the venue, including a unit or floor when available. Use building precision for building centroids and address precision for property centroids and frontage setbacks. Skip street-level, interpolated and ambiguous matches. These are manually reviewed records bundled with the app. National Address Points is provided by Geoscience Australia under CC BY 4.0 and incorporates G-NAF © Geoscape Australia, licensed by the Commonwealth of Australia under the Open Geo-coded National Address File End User Licence Agreement. [Data and licence](https://www.arcgis.com/sharing/rest/content/items/41473f0c760842a38cb3bcf6a3f91935/info/metadata/metadata.xml?format=default&output=html)
+
 Run the coverage census offline. The report counts distinct canonical venues in each pilot area, venues with a recorded official programme page (manual or monitored), and venues with an official current or upcoming exhibition checked in the preceding 14 days. Use a fixed date to reproduce a snapshot.
 
 ```sh

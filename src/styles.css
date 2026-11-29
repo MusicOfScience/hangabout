@@ -167,6 +167,7 @@ select { background: transparent; border: 0; border-bottom: 1px solid var(--ink)
   font-size: .72rem; font-weight: 900; box-shadow: 0 1px 0 rgba(0,0,0,.15);
 }
 .venue-pin { background: var(--ink); color: var(--paper); }
+.venue-pin--address { background: var(--paper); border-style: dashed; color: var(--ink); }
 .resource-pin { background: var(--paper); }
 .you-pin { background: var(--accent); color: var(--ink); font-size: 1.2rem; }
 

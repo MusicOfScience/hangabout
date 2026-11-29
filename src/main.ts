@@ -9,7 +9,7 @@ import { loadDataset } from './data/load';
 import { state } from './state';
 import type { Dataset, Event, MakeResource, Mode, Venue } from './types';
 import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isEventCurrent, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
-import { haversine, nearestSuburb, venueGeography, resourcePoint, venuePoint, type Point } from './geo';
+import { haversine, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
 import { googleCrawlUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
 import { writeIds } from './storage';
@@ -266,7 +266,7 @@ function shell(data: Dataset): string {
 
     <footer>
       <strong>hangabout</strong>
-      <span>${data.events.length} listings · ${data.venues.length} spaces · ${data.venues.filter(v => v.lat != null && v.lng != null).length} exact/building pins · ${data.resources.filter(resource => resource.resourceType === 'studio').length} artist studios</span>
+      <span>${data.events.length} listings · ${data.venues.length} spaces · ${data.venues.filter(mappedVenuePoint).length} map pins · ${data.resources.filter(resource => resource.resourceType === 'studio').length} artist studios</span>
     </footer>
   `;
 }
@@ -601,13 +601,11 @@ function renderSee(focusMap = false) {
   const directoryVenues = renderGalleryDirectory();
   els.resultCount.textContent = String(rows.length);
 
-  const exactMapped = new Set(
-    rows.map(event => venueById.get(event.venueId))
-      .filter((venue): venue is Venue => Boolean(venue?.lat != null && venue?.lng != null))
-      .map(venue => venue.id)
-  ).size;
-  const approximate = groups.filter(({ venue }) => venue.lat == null && venuePoint(venue)).length;
-  els.mappedCount.textContent = `· ${groups.length} ${groups.length === 1 ? 'venue' : 'venues'} · ${exactMapped} exact pins${approximate ? ` · ${approximate} area-matched spaces` : ''}`;
+  const mapped = groups.filter(({ venue }) => mappedVenuePoint(venue));
+  const addressPins = mapped.filter(({ venue }) => venue.coordinatePrecision === 'address').length;
+  const buildingPins = mapped.length - addressPins;
+  const approximate = groups.filter(({ venue }) => !mappedVenuePoint(venue) && venuePoint(venue)).length;
+  els.mappedCount.textContent = `· ${groups.length} ${groups.length === 1 ? 'venue' : 'venues'} · ${buildingPins} building ${buildingPins === 1 ? 'pin' : 'pins'}${addressPins ? ` · ${addressPins} address ${addressPins === 1 ? 'pin' : 'pins'}` : ''}${approximate ? ` · ${approximate} area-matched spaces` : ''}`;
 
   if (state.quick === 'nearby' && !state.userLocation) {
     els.status.textContent = 'location needed for within 5 km';

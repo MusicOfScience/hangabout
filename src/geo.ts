@@ -6,7 +6,7 @@ export type Point = [number, number];
 export const MELBOURNE: Point = [-37.8136, 144.9631];
 
 // Approximate fallback centres for make-art resources and area labels;
-// exhibition pins still require provenance-backed exact/building coordinates.
+// Exhibition pins require a sourced building or address coordinate.
 const SUBURB_CENTRES: Record<string, Point> = {
   'abbotsford': [-37.8024, 144.9982],
   'aberfeldie': [-37.7590, 144.8980],
@@ -67,8 +67,10 @@ export function venuePoint(venue: Venue): Point | null {
   return SUBURB_CENTRES[norm(venue.suburb)] ?? null;
 }
 
-export function exactVenuePoint(venue: Venue): Point | null {
-  return venue.lat != null && venue.lng != null ? [venue.lat, venue.lng] : null;
+export function mappedVenuePoint(venue: Venue): Point | null {
+  return venue.coordinatePrecision !== 'locality' && venue.lat != null && venue.lng != null
+    ? [venue.lat, venue.lng]
+    : null;
 }
 
 export function resourcePoint(resource: MakeResource): Point | null {
