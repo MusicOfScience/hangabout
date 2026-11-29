@@ -338,5 +338,15 @@
     "sourceName": "Contemporary Art Tasmania",
     "sourceUrl": "https://contemporaryarttasmania.org/visitor-information/",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "cairns-art-gallery-public-curators",
+    "lat": -16.9212907,
+    "lng": 145.7772583,
+    "precision": "building",
+    "method": "named Public Curators Building point in the council visitor map",
+    "sourceName": "Cairns Regional Council",
+    "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "lastVerified": "2026-11-30"
   }
 ]

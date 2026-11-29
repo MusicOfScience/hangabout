@@ -125,6 +125,8 @@ test('Tasmania and the ACT surface new public programmes at the right galleries'
   const royalPark = page.locator('[data-venue="qvmag-art-gallery-royal-park"]');
   await expect(royalPark).toContainText('Out of the Vault');
   await expect(royalPark).toContainText('Art in Conflict');
+  await expect(royalPark).toContainText('A Practice of Becoming');
+  await expect(royalPark).toContainText('Between the Details');
   await expect(directory.getByRole('link', { name: /2 Wellington Street/ })).toBeVisible();
   const royalParkPin = page.locator('#map [title="QVMAG — Art Gallery at Royal Park"]');
   await expect(royalParkPin.locator('.venue-pin--address')).toBeVisible();
@@ -152,14 +154,23 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
 
   const court = page.locator('[data-venue="cairns-art-gallery-court-house"]');
   const mulgrave = page.locator('[data-venue="cairns-art-gallery-mulgrave"]');
+  const curators = page.locator('[data-venue="cairns-art-gallery-public-curators"]');
   await expect(court).toContainText('Double Vision');
   await expect(mulgrave).toContainText('Coral Futures');
+  await expect(curators).toContainText('Marine Dreams');
+  await expect(curators).toContainText('Compound eyes of tropical');
   const directory = page.locator('#galleryList');
   await expect(directory.getByRole('link', { name: /38 Abbott Street/ })).toBeVisible();
   await expect(directory.getByRole('link', { name: /51 Esplanade/ })).toBeVisible();
+  await expect(directory.getByRole('link', { name: /Abbott and Shields Streets/ })).toBeVisible();
+  const curatorsPin = page.locator('#map [title="Cairns Art Gallery — Public Curators Building"]');
   const courtPin = page.locator('#map [title="Cairns Art Gallery — Court House Building"]');
   const mulgravePin = page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]');
   const popup = page.locator('#map .leaflet-popup');
+  await curatorsPin.click();
+  await expect(popup).toContainText('Marine Dreams');
+  await page.locator('#map .leaflet-popup-close-button').click();
+  await expect(popup).toHaveCount(0);
   await courtPin.click();
   await expect(popup).toContainText('Double Vision');
   await page.locator('#map .leaflet-popup-close-button').click();
