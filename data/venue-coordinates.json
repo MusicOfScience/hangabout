@@ -318,5 +318,25 @@
     "sourceName": "Cairns Regional Council",
     "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "qvmag-art-gallery-royal-park",
+    "lat": -41.43758051,
+    "lng": 147.1334875,
+    "precision": "address",
+    "method": "property centroid for the named Queen Victoria Museum & Art Gallery address range",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27TAS%27+AND+LOCALITY_NAME%3D%27LAUNCESTON%27+AND+STREET_NAME%3D%27WELLINGTON%27+AND+NUMBER_FIRST%3D2+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GATAS702370667%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&resultRecordCount=1&f=json",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "contemporary-art-tasmania",
+    "lat": -42.874663,
+    "lng": 147.3193367,
+    "precision": "building",
+    "method": "gallery destination in official visitor directions link",
+    "sourceName": "Contemporary Art Tasmania",
+    "sourceUrl": "https://contemporaryarttasmania.org/visitor-information/",
+    "lastVerified": "2026-11-29"
   }
 ]

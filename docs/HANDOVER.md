@@ -2,9 +2,17 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Tasmania and ACT public programmes, 29 November 2026
+
+The catalogue adds QVMAG's Royal Park gallery in Launceston, Contemporary Art Tasmania in North Hobart and Canberra Museum and Gallery. Six dated shows were checked against official pages. Launceston's shows link to Royal Park, and its National Address Points match is labelled as an address pin. Contemporary Art Tasmania has a building pin from its visitor map. Canberra Museum and Gallery has an official address link while a building pin awaits verification.
+
+The coverage census now reports three Tasmanian venues and two ACT venues, each with at least one recently verified current or upcoming show. Programme links were reviewed manually.
+
 ## Gallery visitor-map verification, 29 November 2026
 
 The visitor maps published by Jan Murphy Gallery, the City of Bunbury and Cairns Regional Council supplied building pins for the three open cases from the national address review. The coordinate overlay retains their first-party source pages. The two Cairns exhibition buildings are mapped separately and the map can zoom in far enough to select each pin. This batch brings the catalogue to 54 mapped venues out of 71.
+
+[PR #60](https://github.com/MusicOfScience/hangabout/pull/60) merged at `4dc1727`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46258370770) passed and the public bundle includes all three verified building pins.
 
 ## Verified national gallery pins, 29 November 2026
 

@@ -566,5 +566,107 @@
     "sourceUrl": "https://araluenartscentre.nt.gov.au/whats-on/holding-country-araluen-art-collection",
     "sourceDateText": "14 August 2026 - 31 December 2026",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "qvmag-out-of-the-vault-2026",
+    "venueId": "qvmag-art-gallery-royal-park",
+    "title": "Out of the Vault",
+    "artists": [],
+    "startDate": "2026-06-13",
+    "endDate": "2027-01-10",
+    "eventType": "collection exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "QVMAG — Art Gallery at Royal Park",
+    "sourceType": "official",
+    "sourceUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park/Out-of-the-Vault",
+    "sourceDateText": "13 June 2026 – 10 January 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "qvmag-art-in-conflict-2026",
+    "venueId": "qvmag-art-gallery-royal-park",
+    "title": "Art in Conflict: 15 Years of Art at the Australian War Memorial",
+    "artists": [],
+    "startDate": "2026-09-12",
+    "endDate": "2026-12-13",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "QVMAG — Art Gallery at Royal Park",
+    "sourceType": "official",
+    "sourceUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park/Art-in-Conflict-15-Years-of-Art-at-the-Australian-War-Memorial",
+    "sourceDateText": "12 September — 13 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cat-696-hours-2026",
+    "venueId": "contemporary-art-tasmania",
+    "title": "696 hours",
+    "artists": [],
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-12",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "Contemporary Art Tasmania",
+    "sourceType": "official",
+    "sourceUrl": "https://contemporaryarttasmania.org/whats-on/696hours/",
+    "sourceDateText": "14 November - 12 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cat-caitlin-fargher-powerlines-2026",
+    "venueId": "contemporary-art-tasmania",
+    "title": "Powerlines",
+    "artists": [
+      "Caitlin Fargher"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2027-10-01",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "Contemporary Art Tasmania",
+    "sourceType": "official",
+    "sourceUrl": "https://contemporaryarttasmania.org/whats-on/powerlines/",
+    "sourceDateText": "12 December 2026 - 01 October 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cmag-dean-cross-sidney-nolan-two-heads-2026",
+    "venueId": "canberra-museum-and-gallery",
+    "title": "Dean Cross X Sidney Nolan: Two Heads",
+    "artists": [
+      "Dean Cross"
+    ],
+    "startDate": "2026-09-27",
+    "endDate": "2027-06-27",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Canberra Museum and Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.cmag.com.au/exhibitions/dean-cross-x-sidney-nolan-two-heads",
+    "sourceDateText": "27 Sep 2026—27 Jun 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cmag-inke-falkner-round-and-round-2026",
+    "venueId": "canberra-museum-and-gallery",
+    "title": "Round and Round",
+    "artists": [
+      "Inke Falkner"
+    ],
+    "startDate": "2026-11-07",
+    "endDate": "2027-06-13",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Canberra Museum and Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.cmag.com.au/exhibitions/inke-falkner-round-and-round",
+    "sourceDateText": "7 Nov 2026—13 Jun 2027",
+    "lastVerified": "2026-11-29"
   }
 ]

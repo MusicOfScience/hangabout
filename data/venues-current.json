@@ -568,5 +568,146 @@
     },
     "hoursVerified": true,
     "hoursSourceUrl": "https://manyhandsart.com.au/contact/"
+  },
+  {
+    "id": "qvmag-art-gallery-royal-park",
+    "name": "QVMAG — Art Gallery at Royal Park",
+    "kind": "municipal",
+    "suburb": "Launceston",
+    "address": "2 Wellington Street, Launceston TAS 7250",
+    "website": "https://www.qvmag.tas.gov.au/",
+    "sourceUrl": "https://www.qvmag.tas.gov.au/Visit/Plan-your-visit",
+    "addressSourceUrl": "https://www.qvmag.tas.gov.au/Visit/Plan-your-visit",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "TAS",
+    "locality": "Launceston",
+    "region": "Regional TAS",
+    "timeZone": "Australia/Hobart",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.qvmag.tas.gov.au/Whats-on",
+    "postcode": "7250"
+  },
+  {
+    "id": "contemporary-art-tasmania",
+    "name": "Contemporary Art Tasmania",
+    "kind": "contemporary-org",
+    "suburb": "North Hobart",
+    "address": "27 Tasma Street, North Hobart TAS 7000",
+    "website": "https://contemporaryarttasmania.org/",
+    "sourceUrl": "https://contemporaryarttasmania.org/visitor-information/",
+    "addressSourceUrl": "https://contemporaryarttasmania.org/visitor-information/",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://contemporaryarttasmania.org/whats-on/",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "TAS",
+    "locality": "North Hobart",
+    "region": "Hobart",
+    "timeZone": "Australia/Hobart",
+    "hours": {
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://contemporaryarttasmania.org/visitor-information/",
+    "postcode": "7000",
+    "hoursNote": "Gallery hours apply on exhibition days. Check the visitor page before travelling."
+  },
+  {
+    "id": "canberra-museum-and-gallery",
+    "name": "Canberra Museum and Gallery",
+    "kind": "major-institution",
+    "suburb": "Canberra City",
+    "address": "Corner of London Circuit and Civic Square, Canberra City ACT",
+    "website": "https://www.cmag.com.au/",
+    "sourceUrl": "https://www.cmag.com.au/about",
+    "addressSourceUrl": "https://www.cmag.com.au/about",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://www.cmag.com.au/exhibitions",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "ACT",
+    "locality": "Canberra City",
+    "region": "Canberra",
+    "timeZone": "Australia/Sydney",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.cmag.com.au/about"
   }
 ]
