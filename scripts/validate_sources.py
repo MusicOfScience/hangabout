@@ -62,6 +62,12 @@ def main():
         patterns = source.get("includePathPatterns", [])
         require(isinstance(patterns, list) and patterns, f"{venue_id}: includePathPatterns must be non-empty")
         require(all(isinstance(p, str) and p.startswith("/") for p in patterns), f"{venue_id}: bad path pattern")
+        exclusions = source.get("excludePathSuffixes", [])
+        require(isinstance(exclusions, list) and all(isinstance(p, str) and p.startswith("/") and p.strip("/") for p in exclusions),
+                f"{venue_id}: bad excludePathSuffixes")
+        if "candidateLimit" in source:
+            limit = source["candidateLimit"]
+            require(type(limit) is int and limit > 0, f"{venue_id}: candidateLimit must be a positive integer")
 
     for source in reference:
         require(source.get("automationAllowed") is False, f"reference source must be automation-disabled: {source.get('id')}")

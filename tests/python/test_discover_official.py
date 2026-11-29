@@ -39,3 +39,24 @@ class OfficialProgrammeDiscoveryTests(unittest.TestCase):
         with patch("scripts.discover_official.robots_allows", return_value=(True, "test")), \
              patch("scripts.discover_official.fetch_html", return_value=html):
             self.assertEqual(discover(source)["links"], [])
+
+    def test_exclusions_and_limits_keep_the_first_eligible_links_in_page_order(self):
+        source = {
+            "venueId": "gallery",
+            "name": "Gallery",
+            "indexUrl": "https://example.test/programme",
+            "includePathPatterns": ["/events/"],
+            "excludePathSuffixes": ["/tickets"],
+            "candidateLimit": 1,
+        }
+        html = (
+            '<a href="/events/z-new/tickets/">Tickets</a>'
+            f'<a href="/events/z-new">New show {"description " * 16}</a>'
+            '<a href="/events/z-new#details">Details</a>'
+            '<a href="/events/a-old">Archived show</a>'
+        )
+        with patch("scripts.discover_official.robots_allows", return_value=(True, "test")), \
+             patch("scripts.discover_official.fetch_html", return_value=html):
+            result = discover(source)
+        self.assertEqual(result["links"], [{"url": "https://example.test/events/z-new", "label": ""}])
+        self.assertEqual(result["omittedCandidateCount"], 1)

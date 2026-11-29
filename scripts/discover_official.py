@@ -113,6 +113,7 @@ def discover(source: dict) -> dict:
     index_host = normal_host(index_url)
     base_url = urljoin(index_url, parser.base_href) if parser.base_href else index_url
     patterns = source.get("includePathPatterns", [])
+    path_suffixes = tuple(pattern.rstrip("/") for pattern in source.get("excludePathSuffixes", []))
     found = {}
     for href, label in parser.links:
         absolute = urldefrag(urljoin(base_url, href))[0]
@@ -123,13 +124,19 @@ def discover(source: dict) -> dict:
             continue
         if patterns and not any(parsed.path.startswith(pattern) or pattern in parsed.path for pattern in patterns):
             continue
+        if parsed.path.rstrip("/").endswith(path_suffixes):
+            continue
         if absolute.rstrip("/") == index_url.rstrip("/"):
             continue
-        found.setdefault(absolute, label)
+        found.setdefault(absolute, label if len(label) <= 160 else "")
 
+    candidate_limit = source.get("candidateLimit")
+    candidates = list(found.items())[:candidate_limit]
+    if len(candidates) < len(found):
+        result["omittedCandidateCount"] = len(found) - len(candidates)
     result["links"] = [
         {"url": url, "label": label}
-        for url, label in sorted(found.items())
+        for url, label in sorted(candidates)
     ]
     result["status"] = "ok"
     result["count"] = len(result["links"])
