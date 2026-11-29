@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## National gallery coverage batch, 30 November 2026
+
+One review adds 11 first-party-verified venues across all eight jurisdictions and 10 dated exhibitions. The additions include six commercial galleries, an artist-run gallery and four public or independent arts organisations. Mason Gallery, Mbantua Gallery and Yallingup Aboriginal Art have visitor listings while their next dated programmes await evidence. Yallingup Aboriginal Art and Yallingup Galleries have distinct visitor addresses. Beaver Galleries was excluded after its own site confirmed permanent closure.
+
+The strict census reports 89 galleries and 39 venues with recently verified current or upcoming exhibitions. The new venues have sourced visitor address links. Gallery pins await coordinate verification.
+
 ## Commercial galleries in WA, SA and Queensland, 30 November 2026
 
 See Art adds Yallingup Galleries in regional WA, BMG Art's exhibition venue at Mezzanine 55 in Kent Town and Mitchell Fine Art in Fortitude Valley. Yallingup's Hamdorf and Salmon exhibition and Mitchell's Matthew Cheyne exhibition have published dates. BMG Art's latest published show had ended, so it appears in the gallery directory with its programme link. All three have sourced address links.
 
 The two dated shows were reviewed against first-party pages. Both automated exhibition-page requests returned HTTP 429 on the initial check. The programme links remain manually reviewed, and the scheduled recheck preserves the manual verification dates on fetch failures.
+
+[PR #65](https://github.com/MusicOfScience/hangabout/pull/65) merged at `0dd509d`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46291159428) passed, and the public bundle includes all three galleries and both exhibitions.
 
 ## Exhibition date verification, 30 November 2026
 
