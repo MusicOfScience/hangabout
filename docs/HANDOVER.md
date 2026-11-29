@@ -2,9 +2,17 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Commercial galleries in WA, SA and Queensland, 30 November 2026
+
+See Art adds Yallingup Galleries in regional WA, BMG Art's exhibition venue at Mezzanine 55 in Kent Town and Mitchell Fine Art in Fortitude Valley. Yallingup's Hamdorf and Salmon exhibition and Mitchell's Matthew Cheyne exhibition have published dates. BMG Art's latest published show had ended, so it appears in the gallery directory with its programme link. All three have sourced address links.
+
+The two dated shows were reviewed against first-party pages. Both automated exhibition-page requests returned HTTP 429 on the initial check. The programme links remain manually reviewed, and the scheduled recheck preserves the manual verification dates on fetch failures.
+
 ## Exhibition date verification, 30 November 2026
 
 The canonical exhibition recheck now requires published date text as well as the title. Of eight current or upcoming listings without saved date evidence, seven were verified against their official pages. Two Linden New Art listings now link directly to the exhibitions. The [Australian Print Workshop project page](https://www.australianprintworkshop.com/projects/special-projects/impressions-45-years-print) confirms the start of *IMPRESSIONS: 45 Years in Print*. Its existing February 2027 closing month remains pending confirmation and the previous verification date is preserved.
+
+[PR #64](https://github.com/MusicOfScience/hangabout/pull/64) merged at `8b17485`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46288166423) passed, and both dedicated Linden exhibition links are present in the public bundle.
 
 ## Cairns and Royal Park discovery review, 30 November 2026
 
