@@ -104,6 +104,32 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await expect(shows).toContainText('Birthday blues');
 });
 
+test('Tasmania and the ACT surface new public programmes at the right galleries', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
+  await page.goto('/');
+  const area = page.getByLabel('state or territory');
+  const directory = page.locator('#galleryList');
+
+  await area.selectOption('TAS');
+  const royalPark = page.locator('[data-venue="qvmag-art-gallery-royal-park"]');
+  await expect(royalPark).toContainText('Out of the Vault');
+  await expect(royalPark).toContainText('Art in Conflict');
+  await expect(directory.getByRole('link', { name: /2 Wellington Street/ })).toBeVisible();
+  const royalParkPin = page.locator('#map [title="QVMAG — Art Gallery at Royal Park"]');
+  await expect(royalParkPin.locator('.venue-pin--address')).toBeVisible();
+  await expect(page.locator('[data-venue="contemporary-art-tasmania"]')).toContainText('696 hours');
+  const catPin = page.locator('#map [title="Contemporary Art Tasmania"]');
+  await expect(catPin.locator('.venue-pin')).toBeVisible();
+  await expect(catPin.locator('.venue-pin--address')).toHaveCount(0);
+
+  await area.selectOption('ACT');
+  const cmag = page.locator('[data-venue="canberra-museum-and-gallery"]');
+  await expect(cmag).toContainText('Two Heads');
+  await expect(cmag).toContainText('Round and Round');
+  await expect(directory.getByRole('link', { name: /London Circuit and Civic Square/ })).toBeVisible();
+  await expect(royalPark).toHaveCount(0);
+});
+
 test('Cairns exhibitions link to the building that hosts each show', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
