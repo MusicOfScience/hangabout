@@ -439,5 +439,132 @@
     "sourceUrl": "https://graingergallery.com.au/exhibition/miranda-joy-summers-mist/",
     "sourceDateText": "21 November 2026 – 20 December 2026",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cairns-craig-and-karl-double-vision-2026",
+    "venueId": "cairns-art-gallery-court-house",
+    "title": "Double Vision",
+    "artists": [
+      "Craig & Karl"
+    ],
+    "startDate": "2026-09-04",
+    "endDate": "2027-01-16",
+    "eventType": "duo exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "Cairns Art Gallery — Court House Building",
+    "sourceType": "official",
+    "sourceUrl": "https://www.cairnsartgallery.com.au/whats-on/exhibitions/craigandkarl",
+    "sourceDateText": "4 Sep 2026 – 16 Jan 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "cairns-coral-futures-2026",
+    "venueId": "cairns-art-gallery-mulgrave",
+    "title": "Coral Futures",
+    "artists": [
+      "Erub Arts",
+      "Helga Groves",
+      "Laresa Kosloff",
+      "Nicholas Mangan",
+      "Rachel O’Reilly",
+      "Marian Tubbs"
+    ],
+    "startDate": "2026-12-04",
+    "endDate": "2027-02-28",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "Cairns Art Gallery — Mulgrave Building",
+    "sourceType": "official",
+    "sourceUrl": "https://www.cairnsartgallery.com.au/whats-on/exhibitions/coral-futures",
+    "sourceDateText": "4 Dec 2026 – 28 Feb 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "brag-earth-matters-2026",
+    "venueId": "bunbury-regional-art-gallery",
+    "title": "Earth Matters: Rocks in Contemporary Art",
+    "artists": [],
+    "startDate": "2026-11-14",
+    "endDate": "2027-02-14",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Bunbury Regional Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bunbury.wa.gov.au/brag/exhibitions/current-exhibitions/earth-matters",
+    "sourceDateText": "From Saturday 14 November 2026 To Sunday 14 February 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "brag-howard-taylor-material-practice-2026",
+    "venueId": "bunbury-regional-art-gallery",
+    "title": "Howard Taylor: Material Practice",
+    "artists": [
+      "Howard Taylor"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Bunbury Regional Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bunbury.wa.gov.au/brag/exhibitions/upcoming-exhibitions/howard-taylor-material-practice",
+    "sourceDateText": "From Saturday 5 December 2026 - Sunday 28 February 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "riddoch-frida-las-vegas-coast-with-the-most-2026",
+    "venueId": "the-riddoch",
+    "title": "Coast with The Most",
+    "artists": [
+      "Frida Las Vegas"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2027-06-06",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "The Riddoch Arts and Cultural Centre",
+    "sourceType": "official",
+    "sourceUrl": "https://theriddoch.com.au/exhibition/coast-with-the-most/",
+    "sourceDateText": "21 November - 6 June 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "riddoch-henry-jock-walker-salt-fruit-2026",
+    "venueId": "the-riddoch",
+    "title": "Salt Fruit",
+    "artists": [
+      "Henry Jock Walker"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2027-02-07",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "free",
+    "sourceName": "The Riddoch Arts and Cultural Centre",
+    "sourceType": "official",
+    "sourceUrl": "https://theriddoch.com.au/exhibition/salt-fruit/",
+    "sourceDateText": "21 November - 7 February 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "araluen-holding-country-2026",
+    "venueId": "araluen-arts-centre",
+    "title": "Holding Country",
+    "artists": [],
+    "startDate": "2026-08-14",
+    "endDate": "2026-12-31",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "paid",
+    "sourceName": "Araluen Arts Centre",
+    "sourceType": "official",
+    "sourceUrl": "https://araluenartscentre.nt.gov.au/whats-on/holding-country-araluen-art-collection",
+    "sourceDateText": "14 August 2026 - 31 December 2026",
+    "lastVerified": "2026-11-29"
   }
 ]

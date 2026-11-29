@@ -168,5 +168,15 @@
     "sourceName": "Roslyn Oxley9 Gallery",
     "sourceUrl": "https://www.roslynoxley9.com.au/about/",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "cairns-art-gallery-mulgrave",
+    "lat": -16.92153,
+    "lng": 145.77831,
+    "precision": "building",
+    "method": "Council project coordinates for former Mulgrave Shire Offices at 51 Esplanade",
+    "sourceName": "Cairns Regional Council",
+    "sourceUrl": "https://www.cairns.qld.gov.au/__data/assets/pdf_file/0004/492646/CLAUSE-NO-7_Ordinary-Meeting-24-November-2021.pdf",
+    "lastVerified": "2026-11-29"
   }
 ]
