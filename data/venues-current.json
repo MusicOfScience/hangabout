@@ -320,5 +320,253 @@
     "postcode": "3550",
     "region": "Regional VIC",
     "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "cairns-art-gallery-court-house",
+    "name": "Cairns Art Gallery — Court House Building",
+    "kind": "municipal",
+    "suburb": "Cairns City",
+    "address": "38 Abbott Street, Cairns City QLD",
+    "website": "https://www.cairnsartgallery.com.au/",
+    "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "addressSourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://www.cairnsartgallery.com.au/whats-on/exhibitions",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "QLD",
+    "locality": "Cairns City",
+    "region": "Regional QLD",
+    "timeZone": "Australia/Brisbane",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.cairnsartgallery.com.au/visit"
+  },
+  {
+    "id": "cairns-art-gallery-mulgrave",
+    "name": "Cairns Art Gallery — Mulgrave Building",
+    "kind": "municipal",
+    "suburb": "Cairns City",
+    "address": "51 Esplanade, Cairns City QLD",
+    "website": "https://www.cairnsartgallery.com.au/",
+    "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "addressSourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://www.cairnsartgallery.com.au/whats-on/exhibitions",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "QLD",
+    "locality": "Cairns City",
+    "region": "Regional QLD",
+    "timeZone": "Australia/Brisbane",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.cairnsartgallery.com.au/visit"
+  },
+  {
+    "id": "bunbury-regional-art-gallery",
+    "name": "Bunbury Regional Art Gallery",
+    "kind": "municipal",
+    "suburb": "Bunbury",
+    "address": "64 Wittenoom Street, Bunbury WA 6230",
+    "website": "https://www.bunbury.wa.gov.au/brag",
+    "sourceUrl": "https://www.bunbury.wa.gov.au/brag/contact",
+    "addressSourceUrl": "https://www.bunbury.wa.gov.au/brag/contact",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://www.bunbury.wa.gov.au/brag/exhibitions",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "WA",
+    "locality": "Bunbury",
+    "region": "Regional WA",
+    "timeZone": "Australia/Perth",
+    "postcode": "6230",
+    "hours": {
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.bunbury.wa.gov.au/brag/exhibitions"
+  },
+  {
+    "id": "the-riddoch",
+    "name": "The Riddoch Arts and Cultural Centre",
+    "kind": "municipal",
+    "suburb": "Mount Gambier",
+    "address": "1 Bay Road, Mount Gambier SA 5290",
+    "website": "https://theriddoch.com.au/",
+    "sourceUrl": "https://theriddoch.com.au/visit/details-map/",
+    "addressSourceUrl": "https://theriddoch.com.au/visit/details-map/",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://theriddoch.com.au/exhibitions/current/",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "SA",
+    "locality": "Mount Gambier",
+    "region": "Regional SA",
+    "timeZone": "Australia/Adelaide",
+    "postcode": "5290",
+    "hours": {
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        840
+      ],
+      "6": [
+        600,
+        840
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://theriddoch.com.au/visit/"
+  },
+  {
+    "id": "araluen-arts-centre",
+    "name": "Araluen Arts Centre",
+    "kind": "contemporary-org",
+    "suburb": "Alice Springs",
+    "address": "61 Larapinta Drive, Alice Springs NT 0870",
+    "website": "https://araluenartscentre.nt.gov.au/",
+    "sourceUrl": "https://araluenartscentre.nt.gov.au/",
+    "addressSourceUrl": "https://araluenartscentre.nt.gov.au/",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://araluenartscentre.nt.gov.au/exhibitions",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "NT",
+    "locality": "Alice Springs",
+    "region": "Regional NT",
+    "timeZone": "Australia/Darwin",
+    "postcode": "0870"
+  },
+  {
+    "id": "iltja-ntjarra-many-hands-art-centre",
+    "name": "Iltja Ntjarra Many Hands Art Centre",
+    "kind": "first-nations-led",
+    "suburb": "Alice Springs",
+    "address": "29 Wilkinson Street, Alice Springs NT 0870",
+    "website": "https://manyhandsart.com.au/",
+    "sourceUrl": "https://manyhandsart.com.au/contact/",
+    "addressSourceUrl": "https://manyhandsart.com.au/contact/",
+    "addressLastVerified": "2026-11-29",
+    "programmeUrl": "https://manyhandsart.com.au/news/category/events/",
+    "lastVerified": "2026-11-29",
+    "countryCode": "AU",
+    "stateCode": "NT",
+    "locality": "Alice Springs",
+    "region": "Regional NT",
+    "timeZone": "Australia/Darwin",
+    "postcode": "0870",
+    "hours": {
+      "1": [
+        540,
+        1020
+      ],
+      "2": [
+        540,
+        1020
+      ],
+      "3": [
+        540,
+        1020
+      ],
+      "4": [
+        540,
+        1020
+      ],
+      "5": [
+        540,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://manyhandsart.com.au/contact/"
   }
 ]

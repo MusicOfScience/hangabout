@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Regional gallery programmes, 29 November 2026
+
+The follow-up adds six regional venues in QLD, WA, SA and the NT and seven exhibitions verified on official pages. Cairns Art Gallery's Court House and Mulgrave records keep each show with its own building and address. The council's documented Mulgrave coordinates support a building pin. Iltja Ntjarra Many Hands Art Centre, an Aboriginal-owned gallery in Alice Springs, has a visitor link and an official events page. Its regional venue record can be found independently of the exhibition list.
+
+The catalogue now has 71 galleries. The coverage census counts at least one recently verified exhibition in every state and territory as of 29 November. This batch uses manually reviewed programme links.
+
 ## First national commercial gallery batch, 29 November 2026
 
 See Art can filter the exhibition list and gallery directory by state or territory. The directory links to gallery programmes and verified street addresses. Ten reviewed commercial galleries bring the directory to 65 venues across all eight jurisdictions, including new regional listings in Robertson and Bendigo. Nine dated exhibitions were checked on first-party pages.
 
 Roslyn Oxley9 has a building pin from the gallery’s visitor map link. Other new galleries appear with their address links while building pins await verification. The new programme links are manually reviewed. The coverage census now reports venues, programme links and recently verified shows for each state and territory. Use that report to prioritise gaps in regional, First Nations-led, artist-run and public gallery coverage as well as commercial coverage.
+
+[PR #56](https://github.com/MusicOfScience/hangabout/pull/56) merged at `2b67faf`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46255621468) passed and the public bundle included the state and territory filter and new gallery and exhibition records. The [hosted census](https://github.com/MusicOfScience/hangabout/actions/runs/46255244389) reported 65 venues across all eight jurisdictions.
 
 ## Artist Opportunities, 25 November 2026
 

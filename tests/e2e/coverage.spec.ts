@@ -66,19 +66,40 @@ test('state and territory browsing finds exhibitions and galleries with a progra
 
   await area.selectOption('WA');
   await expect(shows).toContainText('Emergence');
+  await expect(shows).toContainText('Earth Matters: Rocks in Contemporary Art');
   await expect(shows).not.toContainText('Birthday blues');
   await expect(galleries).toContainText('Linton & Kay Galleries');
   await expect(galleries.getByRole('link', { name: /299 Railway Road/ })).toBeVisible();
 
   await area.selectOption('NT');
+  await expect(shows).toContainText('Holding Country');
+  await expect(galleries).toContainText('Iltja Ntjarra Many Hands Art Centre');
+  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
+  await search.fill('Outstation');
   await expect(shows).toContainText('No matching exhibition listings');
   await expect(galleries.getByRole('link', { name: 'Exhibition programme' })).toHaveAttribute(
     'href', 'https://outstationgallery.com.au/exhibitions/',
   );
   await expect(galleries).toContainText('7 Anchorage Court');
 
+  await search.clear();
   await area.selectOption('');
   await expect(shows).toContainText('Birthday blues');
+});
+
+test('Cairns exhibitions link to the building that hosts each show', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
+  await page.goto('/');
+  await page.getByLabel('state or territory').selectOption('QLD');
+
+  const court = page.locator('[data-venue="cairns-art-gallery-court-house"]');
+  const mulgrave = page.locator('[data-venue="cairns-art-gallery-mulgrave"]');
+  await expect(court).toContainText('Double Vision');
+  await expect(mulgrave).toContainText('Coral Futures');
+  const directory = page.locator('#galleryList');
+  await expect(directory.getByRole('link', { name: /38 Abbott Street/ })).toBeVisible();
+  await expect(directory.getByRole('link', { name: /51 Esplanade/ })).toBeVisible();
+  await expect(page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]')).toBeVisible();
 });
 
 test('a manually reviewed programme link works without a current exhibition', async ({ page }) => {
