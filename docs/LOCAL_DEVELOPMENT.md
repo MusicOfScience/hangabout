@@ -92,6 +92,8 @@ python3.13 scripts/discover_official.py
 
 It writes `generated/source-discovery.json`, which is a review queue, not verified live data. Do not promote or commit its contents without review. The script may return success despite source skips/errors or zero links; inspect every source status. The scheduled discovery script remains networked and emits a review queue. The offline adapter replay is intentionally separate: it validates parser behaviour and failure preservation without making a request.
 
+An index may exclude navigation or ticket URLs using `excludePathSuffixes`. Use `candidateLimit` only where the first links in page order are the intended review priority. The discovery report records the number of distinct links omitted by the limit.
+
 The scheduled studio refresh can be inspected locally in report-only mode (network required):
 
 ```bash

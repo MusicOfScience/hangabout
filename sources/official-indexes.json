@@ -146,5 +146,40 @@
     "automationAllowed": true,
     "sameDomainOnly": true,
     "includePathPatterns": ["/Whats-on/Art-Gallery-at-Royal-Park/"]
+  },
+  {
+    "venueId": "boom-gallery-geelong",
+    "name": "Boom Gallery",
+    "indexUrl": "https://boomgallery.com.au/pages/exhibitions",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/blogs/exhibition/"],
+    "candidateLimit": 12
+  },
+  {
+    "venueId": "straitjacket-newcastle",
+    "name": "STRAITJACKET",
+    "indexUrl": "https://straitjacket.com.au/",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/art/"]
+  },
+  {
+    "venueId": "hota-gallery",
+    "name": "HOTA Gallery",
+    "indexUrl": "https://hota.com.au/events?category=exhibitions",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/events/"],
+    "excludePathSuffixes": ["/tickets", "/quiet-hour"]
+  },
+  {
+    "venueId": "bett-gallery",
+    "name": "Bett Gallery",
+    "indexUrl": "https://www.bettgallery.com.au/exhibitions/forthcoming/",
+    "automationAllowed": true,
+    "sameDomainOnly": true,
+    "includePathPatterns": ["/exhibitions/"],
+    "excludePathSuffixes": ["/exhibitions", "/current", "/forthcoming", "/past", "/archive"]
   }
 ]

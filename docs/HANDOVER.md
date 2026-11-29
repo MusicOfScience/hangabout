@@ -2,11 +2,19 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## First-party programme monitoring batch, 30 November 2026
+
+Boom Gallery, STRAITJACKET, HOTA Gallery and Bett Gallery now contribute candidate links to scheduled programme discovery. Bett uses its upcoming index. Boom puts newer shows first, so the review keeps its first 12 distinct exhibition links and reports how many additional links were omitted. HOTA's ticket and quiet-hour links and Bett's navigation pages are excluded. Candidate links still require an editorial check of dates and location before publication.
+
+Belco Arts returned HTTP 403. Jan Murphy Gallery, Roslyn Oxley9, Outstation Gallery and The Riddoch did not pass the robots check. Art Collective WA's terms restrict reuse of site content. These programmes remain available via their existing manual links.
+
 ## National gallery address-pin batch, 30 November 2026
 
 Eleven of the 14 galleries added in PRs #65 and #66 now have street-address pins supported by Geoscience Australia National Address Points. These coordinates represent property centroids or setbacks. The coordinate records preserve the registered address ranges and locality variants for Despard Gallery and Mbantua Gallery, and the published shop number for Mason Gallery.
 
 Yallingup Galleries has a published corner address. HOTA Gallery's address point represents the larger precinct. Art Collective WA has two different property points for its street address and no matching unit point. All three stay searchable with visitor address links. The catalogue now has 68 mapped venues, including 22 street-address pins.
+
+[PR #67](https://github.com/MusicOfScience/hangabout/pull/67) merged at `e4998bc`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46292912461) passed, and the public bundle includes the 11 address pins.
 
 ## National gallery coverage batch, 30 November 2026
 
