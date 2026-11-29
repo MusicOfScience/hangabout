@@ -288,5 +288,35 @@
     "sourceName": "Geoscience Australia National Address Points (G-NAF)",
     "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BENDIGO%27+AND+STREET_NAME%3D%27VIEW%27+AND+NUMBER_FIRST%3D236+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414398817%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "jan-murphy-gallery",
+    "lat": -27.4606019,
+    "lng": 153.0379188,
+    "precision": "building",
+    "method": "gallery destination in official visitor directions link",
+    "sourceName": "Jan Murphy Gallery",
+    "sourceUrl": "https://www.janmurphygallery.com.au/contact/",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "bunbury-regional-art-gallery",
+    "lat": -33.3249509,
+    "lng": 115.6353141,
+    "precision": "building",
+    "method": "gallery pin in City of Bunbury visitor map",
+    "sourceName": "City of Bunbury",
+    "sourceUrl": "https://www.bunbury.wa.gov.au/brag/contact",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "venueId": "cairns-art-gallery-court-house",
+    "lat": -16.921484,
+    "lng": 145.7776847,
+    "precision": "building",
+    "method": "named Court House Building point in the council visitor map",
+    "sourceName": "Cairns Regional Council",
+    "sourceUrl": "https://www.cairns.qld.gov.au/experience-cairns/arts-and-culture/cairns-art-gallery-precinct",
+    "lastVerified": "2026-11-29"
   }
 ]
