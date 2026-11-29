@@ -140,6 +140,8 @@ Run the coverage census offline. The report counts distinct canonical venues in 
 python3.13 scripts/audit_programme_coverage.py --as-of 2026-11-22 --strict --report generated/programme-coverage.json
 ```
 
+For a national coverage batch, use the latest coverage census and gallery directory review to choose the highest-priority gaps for one PR. Compare candidates against the existing IDs, names, addresses and websites. Verify venue identity and visitor addresses on first-party pages before adding them. Add dated exhibitions where first-party sources confirm the range and location. Run the strict census and regression suite once for the assembled batch.
+
 The daily source-discovery job also makes one bounded CC0 Wikidata query. To run that part independently, use the following command with internet access.
 
 ```sh

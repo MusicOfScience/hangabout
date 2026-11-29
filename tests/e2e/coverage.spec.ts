@@ -141,6 +141,24 @@ test('commercial gallery search finds regional shows and venues between exhibiti
     .toHaveAttribute('href', 'https://www.bmgart.com.au/');
 });
 
+test('national coverage finds a regional exhibition and distinguishes nearby gallery addresses', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-30T02:00:00Z'));
+  await page.goto('/');
+  const area = page.getByLabel('state or territory');
+  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
+  const galleries = page.locator('#galleryList');
+
+  await area.selectOption('SA');
+  await search.fill('Seppeltsfield');
+  await expect(page.locator('#event-jamfactory-barossa-nyuyuntja-2026')).toContainText('Nyuyuntja');
+  await expect(galleries.getByRole('link', { name: /730 Seppeltsfield Road/ })).toBeVisible();
+
+  await area.selectOption('WA');
+  await search.fill('Yallingup');
+  await expect(galleries.getByRole('link', { name: /3057 Caves Road/ })).toBeVisible();
+  await expect(galleries.getByRole('link', { name: /Gunyulgup Valley Drive/ })).toBeVisible();
+});
+
 test('Tasmania and the ACT surface new public programmes at the right galleries', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
