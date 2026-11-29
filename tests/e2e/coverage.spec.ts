@@ -57,6 +57,7 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
   const area = page.getByLabel('state or territory');
+  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
   const galleries = page.locator('#galleryList');
   const shows = page.locator('#resultsList');
 
@@ -72,9 +73,15 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await expect(galleries.getByRole('link', { name: /299 Railway Road/ })).toBeVisible();
   const subiacoPin = page.locator('#map [title="Linton & Kay Galleries — Subiaco"]');
   await expect(subiacoPin.locator('.venue-pin--address')).toBeVisible();
+  await search.fill('Subiaco');
   await subiacoPin.click();
   await expect(page.locator('#map .leaflet-popup')).toContainText('Street address pin');
   await expect(page.locator('#mappedCount')).toContainText('1 address pin');
+  await search.clear();
+  await page.getByRole('button', { name: 'show all pins' }).click();
+  const bunburyPin = page.locator('#map [title="Bunbury Regional Art Gallery"]');
+  await expect(bunburyPin).toBeVisible();
+  await expect(bunburyPin.locator('.venue-pin--address')).toHaveCount(0);
 
   await area.selectOption('ACT');
   const graingerPin = page.locator('#map [title="Grainger Gallery"]');
@@ -85,7 +92,6 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await area.selectOption('NT');
   await expect(shows).toContainText('Holding Country');
   await expect(galleries).toContainText('Iltja Ntjarra Many Hands Art Centre');
-  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
   await search.fill('Outstation');
   await expect(shows).toContainText('No matching exhibition listings');
   await expect(galleries.getByRole('link', { name: 'Exhibition programme' })).toHaveAttribute(
@@ -102,6 +108,10 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
   await page.getByLabel('state or territory').selectOption('QLD');
+  const janMurphyPin = page.locator('#map [title="Jan Murphy Gallery"]');
+  await expect(janMurphyPin).toBeVisible();
+  await expect(janMurphyPin.locator('.venue-pin--address')).toHaveCount(0);
+  await page.getByRole('searchbox', { name: 'search exhibitions and galleries' }).fill('Cairns');
 
   const court = page.locator('[data-venue="cairns-art-gallery-court-house"]');
   const mulgrave = page.locator('[data-venue="cairns-art-gallery-mulgrave"]');
@@ -110,7 +120,15 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
   const directory = page.locator('#galleryList');
   await expect(directory.getByRole('link', { name: /38 Abbott Street/ })).toBeVisible();
   await expect(directory.getByRole('link', { name: /51 Esplanade/ })).toBeVisible();
-  await expect(page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]')).toBeVisible();
+  const courtPin = page.locator('#map [title="Cairns Art Gallery — Court House Building"]');
+  const mulgravePin = page.locator('#map [title="Cairns Art Gallery — Mulgrave Building"]');
+  const popup = page.locator('#map .leaflet-popup');
+  await courtPin.click();
+  await expect(popup).toContainText('Double Vision');
+  await page.locator('#map .leaflet-popup-close-button').click();
+  await expect(popup).toHaveCount(0);
+  await mulgravePin.click();
+  await expect(popup).toContainText('Coral Futures');
 });
 
 test('an unpinned gallery search moves to its state and keeps the address usable', async ({ page }) => {
@@ -126,24 +144,28 @@ test('an unpinned gallery search moves to its state and keeps the address usable
   await page.goto('/');
 
   await expect(page.locator('#map .known-place-marker').first()).toBeAttached();
-  await page.getByRole('searchbox', { name: 'search exhibitions and galleries' }).fill('Bunbury');
   await page.getByLabel('state or territory').selectOption('WA');
-  await expect.poll(() => page.evaluate(() => window.hangaboutSeeMap!.center()[1])).toBeLessThan(130);
   await expect(page.locator('#map .known-place-marker')).toHaveCount(0);
+  await page.getByRole('searchbox', { name: 'search exhibitions and galleries' }).fill('Australian Print Workshop');
+  await page.getByLabel('state or territory').selectOption('VIC');
+  await expect.poll(() => page.evaluate(() => {
+    const { west, east } = window.hangaboutSeeMap!.bounds();
+    return east - west;
+  })).toBeGreaterThan(9);
   await expect(page.locator('#map .venue-pin')).toHaveCount(0);
   await expect(page.locator('#status')).toContainText('listed by street address');
-  await expect(page.locator('#galleryList').getByRole('link', { name: /64 Wittenoom Street/ })).toBeVisible();
-  await expect(page.locator('#resultsList')).toContainText('Earth Matters');
+  await expect(page.locator('#galleryList').getByRole('link', { name: /210 Gertrude Street/ })).toBeVisible();
+  await expect(page.locator('#resultsList')).toContainText('45 Years in Print');
 
   await page.getByRole('button', { name: 'search this area' }).click();
-  await expect(page.locator('#webSuburb')).toHaveText('Western Australia');
+  await expect(page.locator('#webSuburb')).toHaveText('Victoria');
   await page.getByRole('button', { name: 'show all areas' }).click();
-  await expect(page.locator('#resultsList')).toContainText('Earth Matters');
-  await expect(page.locator('#webSuburb')).toHaveText('Western Australia');
+  await expect(page.locator('#resultsList')).toContainText('45 Years in Print');
+  await expect(page.locator('#webSuburb')).toHaveText('Victoria');
 
   await page.locator('[data-web="galleries"]').click();
   await expect.poll(() => webSearches.map(url => new URL(url).searchParams.get('q')))
-    .toEqual([expect.stringContaining('"Western Australia"')]);
+    .toEqual([expect.stringContaining('"Victoria"')]);
 });
 
 test('a manually reviewed programme link works without a current exhibition', async ({ page }) => {

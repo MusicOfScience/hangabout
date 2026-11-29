@@ -2,9 +2,15 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Gallery visitor-map verification, 29 November 2026
+
+The visitor maps published by Jan Murphy Gallery, the City of Bunbury and Cairns Regional Council supplied building pins for the three open cases from the national address review. The coordinate overlay retains their first-party source pages. The two Cairns exhibition buildings are mapped separately and the map can zoom in far enough to select each pin. This batch brings the catalogue to 54 mapped venues out of 71.
+
 ## Verified national gallery pins, 29 November 2026
 
-National Address Points matched eleven published visitor addresses. Grainger Gallery's unit has a building centroid. Ten other records use property centroids or frontage setbacks and are shown as street address pins. With this batch, all eight states and territories have a gallery pin. Jan Murphy Gallery's street-level location, Bunbury Regional Art Gallery's interpolated location and the Cairns Court House precinct's ambiguous parcel matches remain outside the overlay. [Source and review rules](LOCAL_DEVELOPMENT.md#regional-gallery-coverage)
+National Address Points matched eleven published visitor addresses. Grainger Gallery's unit has a building centroid. Ten other records use property centroids or frontage setbacks and are shown as street address pins. With this batch, all eight states and territories gained a gallery pin. The address review deferred Jan Murphy Gallery, Bunbury Regional Art Gallery and Cairns Court House for first-party map review. [Source and review rules](LOCAL_DEVELOPMENT.md#regional-gallery-coverage)
+
+[PR #59](https://github.com/MusicOfScience/hangabout/pull/59) merged at `e59bfb1`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46257758740) passed, and the public bundle includes the address pin label and the verified Grainger Gallery and Linton & Kay coordinates.
 
 ## National map navigation, 29 November 2026
 

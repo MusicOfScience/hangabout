@@ -128,7 +128,11 @@ export class SeeMap {
     if (!options.focus) return;
     if (points.length) {
       const bounds = L.latLngBounds(points);
-      if (bounds.isValid()) this.map.fitBounds(bounds.pad(.12), { maxZoom: 15, animate: false });
+      if (bounds.isValid()) {
+        // Nearby precinct buildings need more room to keep their separate pins tappable.
+        const maxZoom = bounds.getSouthWest().equals(bounds.getNorthEast()) ? 15 : 17;
+        this.map.fitBounds(bounds.pad(.12), { maxZoom, animate: false });
+      }
     } else if (options.fallbackBounds) {
       const { south, west, north, east } = options.fallbackBounds;
       this.map.fitBounds([[south, west], [north, east]], { padding: [16, 16], animate: false });
