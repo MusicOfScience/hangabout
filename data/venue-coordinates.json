@@ -158,5 +158,15 @@
     "sourceName": "Goulburn Regional Art Gallery",
     "sourceUrl": "https://goulburnregionalartgallery.com.au/visit",
     "lastVerified": "2026-11-22"
+  },
+  {
+    "venueId": "roslyn-oxley9-gallery",
+    "lat": -33.8826431,
+    "lng": 151.2340562,
+    "precision": "building",
+    "method": "gallery destination in official visitor directions link",
+    "sourceName": "Roslyn Oxley9 Gallery",
+    "sourceUrl": "https://www.roslynoxley9.com.au/about/",
+    "lastVerified": "2026-11-29"
   }
 ]

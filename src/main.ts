@@ -1,6 +1,7 @@
 import './styles.css';
 import './opportunities.css';
 
+import regions from '../data/australian-regions.json';
 import { esc } from './html';
 import { initialiseOpportunities, opportunitiesPanel } from './opportunity-view';
 
@@ -104,7 +105,7 @@ function shell(data: Dataset): string {
     <main>
       <section id="seeHero" class="hero">
         <div class="hero-title">
-          <p class="eyebrow">Melbourne · regional Victoria &amp; NSW</p>
+          <p class="eyebrow">Across Australia</p>
           <h1>what's hanging,<br>where.</h1>
         </div>
         <p class="lede">Find exhibitions and openings at artist-run spaces, public galleries and commercial galleries.</p>
@@ -139,6 +140,9 @@ function shell(data: Dataset): string {
             ].map(([value,label]) => `<button class="chip${value === 'all' ? ' is-active' : ''}" data-quick="${value}" aria-pressed="${value === 'all'}">${label}</button>`).join('')}
           </div>
           <div class="select-row">
+            <label>state or territory
+              <select id="venueState"><option value="">all Australia</option>${regions.map(region => `<option value="${esc(region.stateCode)}">${esc(region.name)}</option>`).join('')}</select>
+            </label>
             <label>space
               <select id="venueKind"><option value="all">all spaces</option>${kinds.map(kind => `<option value="${esc(kind)}">${esc(kind.replaceAll('-', ' '))}</option>`).join('')}</select>
             </label>
@@ -277,10 +281,16 @@ function wire() {
   els.search.addEventListener('input', () => {
     state.query = els.search.value;
     const searching = Boolean(state.query.trim());
-    q<HTMLDetailsElement>('#galleryDirectory').open = searching;
+    q<HTMLDetailsElement>('#galleryDirectory').open = Boolean(state.venueState) || searching;
     renderSee(searching && !state.areaBounds);
   });
   els.kind.addEventListener('change', () => { state.venueKind = els.kind.value; renderSee(); });
+  q<HTMLSelectElement>('#venueState').addEventListener('change', event => {
+    state.venueState = (event.currentTarget as HTMLSelectElement).value;
+    clearSeeArea();
+    q<HTMLDetailsElement>('#galleryDirectory').open = Boolean(state.venueState || state.query.trim());
+    renderSee(true);
+  });
   els.sort.addEventListener('change', () => {
     state.sort = els.sort.value as typeof state.sort;
     if (state.sort === 'distance' && !state.userLocation) {
@@ -315,18 +325,16 @@ function wire() {
   });
 
   els.clearArea.addEventListener('click', () => {
-    state.areaBounds = null;
-    els.clearArea.hidden = true;
-    els.searchArea.hidden = true;
-    clearAreaDiscovery();
+    clearSeeArea();
     renderSee(true);
   });
 
   els.fitMap.addEventListener('click', () => {
-    state.areaBounds = null;
-    els.clearArea.hidden = true;
-    els.searchArea.hidden = true;
-    clearAreaDiscovery();
+    clearSeeArea();
+    if (state.venueState) {
+      renderSee(true);
+      return;
+    }
     seeMap.fitAll(dataset);
     renderSee();
   });
@@ -505,6 +513,18 @@ function renderLinkedExhibition() {
   panel.innerHTML = `${content}<a class="text-link" href="#resultsList">Browse exhibition listings ↓</a>`;
 }
 
+function clearSeeArea() {
+  state.areaBounds = null;
+  els.clearArea.hidden = true;
+  els.searchArea.hidden = true;
+  clearAreaDiscovery();
+}
+
+function venueMatchesFilters(venue: Venue): boolean {
+  return (state.venueKind === 'all' || venue.kind === state.venueKind)
+    && (!state.venueState || (venue.stateCode ?? 'VIC') === state.venueState);
+}
+
 function filteredEvents(): Event[] {
   const query = norm(state.query);
   let rows = dataset.events.filter(event => {
@@ -515,7 +535,7 @@ function filteredEvents(): Event[] {
   rows = rows.filter(event => {
     const venue = venueById.get(event.venueId);
     if (!venue) return false;
-    if (state.venueKind !== 'all' && venue.kind !== state.venueKind) return false;
+    if (!venueMatchesFilters(venue)) return false;
     if (query && !norm([
       event.title, event.artists.join(' '), event.tags?.join(' ') ?? '',
       venue.name, venueGeography(venue), venue.kind,
@@ -559,7 +579,7 @@ function renderGalleryDirectory() {
   const directory = q<HTMLDetailsElement>('#galleryDirectory');
   const query = norm(state.query);
   const galleries = dataset.venues.filter(venue => {
-    if (state.venueKind !== 'all' && venue.kind !== state.venueKind) return false;
+    if (!venueMatchesFilters(venue)) return false;
     const point = venuePoint(venue);
     if (state.areaBounds && (!point || !pointInsideBounds(point, state.areaBounds))) return false;
     return norm([venue.name, venueGeography(venue), venue.kind].join(' ')).includes(query);
@@ -568,8 +588,9 @@ function renderGalleryDirectory() {
   if (directory.hidden) return [];
   q<HTMLElement>('#galleryCount').textContent = `(${galleries.length})`;
   q<HTMLElement>('#galleryList').innerHTML = galleries.map(venue => `
-    <li><strong>${esc(venue.name)}</strong> · ${esc(venue.suburb)} ${esc(venue.stateCode ?? 'VIC')}
+    <li><strong>${esc(venue.name)}</strong>
       <a href="${safeUrl(venue.programmeUrl ?? venue.website)}" target="_blank" rel="noopener">${venue.programmeUrl ? 'Exhibition programme' : 'Gallery website'} ↗</a>
+      <a href="${mapsUrl(venue.address, 'google')}" target="_blank" rel="noopener">${esc(venue.address)} ↗</a>
       ${venue.lastVerified ? `<small>Venue checked ${esc(venue.lastVerified)}</small>` : ''}
     </li>`).join('');
   return galleries;

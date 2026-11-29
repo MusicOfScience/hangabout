@@ -68,12 +68,18 @@ def main() -> int:
     indexes = load(SOURCES / "official-indexes.json")
     exhibitions = exhibitions_from_catalogue()
     known_places = load(DATA / "known-art-places.json")
+    state_codes = [region["stateCode"] for region in load(DATA / "australian-regions.json")]
 
     monitored = {item["venueId"] for item in indexes if item.get("automationAllowed") is True}
     live_programme = {item["venueId"] for item in exhibitions
                       if item["sourceType"] == "official" and end_boundary(item["endDate"]) >= args.as_of.isoformat()
                       and 0 <= (args.as_of - date.fromisoformat(item["lastVerified"])).days <= 14}
     programme_pages = monitored | {key for key, venue in venues.items() if venue.get("programmeUrl")}
+
+    def coverage(ids: set[str]) -> dict[str, int]:
+        return {"identified": len(ids), "officialProgrammePages": len(ids & programme_pages),
+                "withRecentlyVerifiedShow": len(ids & live_programme)}
+
     areas = {
         "Regional VIC": {key for key, venue in venues.items() if venue.get("region") == "Regional VIC"},
         "Regional NSW": {key for key, venue in venues.items() if venue.get("region") == "Regional NSW"},
@@ -94,9 +100,11 @@ def main() -> int:
 
     report = {
         "asOf": args.as_of.isoformat(),
-        "coverageByArea": {area: {"identified": len(ids), "officialProgrammePages": len(ids & programme_pages),
-                                  "withRecentlyVerifiedShow": len(ids & live_programme)}
-                           for area, ids in areas.items()},
+        "coverageByArea": {area: coverage(ids) for area, ids in areas.items()},
+        "coverageByState": {
+            code: coverage({key for key, venue in venues.items() if venue.get("stateCode", "VIC") == code})
+            for code in state_codes
+        },
         "canonicalVenueCount": len(venues),
         "knownArtPlaceCount": len(known_places),
         "monitoredProgrammeVenueCount": len(monitored),

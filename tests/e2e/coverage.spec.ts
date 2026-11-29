@@ -49,7 +49,36 @@ test('regional search separates the gallery from its changing programme', async 
   await page.reload();
   await page.locator('#searchInput').fill('Goulburn');
   await expect(page.locator('#resultCount')).toHaveText('0');
-  await expect(page.locator('#galleryList a')).toHaveAttribute('href', 'https://goulburnregionalartgallery.com.au/exhibitions/');
+  await expect(page.locator('#galleryList').getByRole('link', { name: 'Exhibition programme' }))
+    .toHaveAttribute('href', 'https://goulburnregionalartgallery.com.au/exhibitions/');
+});
+
+test('state and territory browsing finds exhibitions and galleries with a programme link', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
+  await page.goto('/');
+  const area = page.getByLabel('state or territory');
+  const galleries = page.locator('#galleryList');
+  const shows = page.locator('#resultsList');
+
+  await area.selectOption('NSW');
+  await expect(shows).toContainText('Coat of Many Colours');
+  await expect(page.locator('#map [title="Roslyn Oxley9 Gallery"]')).toBeVisible();
+
+  await area.selectOption('WA');
+  await expect(shows).toContainText('Emergence');
+  await expect(shows).not.toContainText('Birthday blues');
+  await expect(galleries).toContainText('Linton & Kay Galleries');
+  await expect(galleries.getByRole('link', { name: /299 Railway Road/ })).toBeVisible();
+
+  await area.selectOption('NT');
+  await expect(shows).toContainText('No matching exhibition listings');
+  await expect(galleries.getByRole('link', { name: 'Exhibition programme' })).toHaveAttribute(
+    'href', 'https://outstationgallery.com.au/exhibitions/',
+  );
+  await expect(galleries).toContainText('7 Anchorage Court');
+
+  await area.selectOption('');
+  await expect(shows).toContainText('Birthday blues');
 });
 
 test('a manually reviewed programme link works without a current exhibition', async ({ page }) => {

@@ -278,5 +278,166 @@
     "sourceUrl": "https://blindside.org.au/program/footsteps-in-the-miasma/",
     "sourceDateText": "25 Nov–19 Dec 2026",
     "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "tolarno-tim-maguire-dice-blocks-alphabets-2026",
+    "venueId": "tolarno-galleries",
+    "title": "Dice Blocks & Alphabets",
+    "artists": [
+      "Tim Maguire"
+    ],
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-05",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Tolarno Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://tolarnogalleries.com/exhibitions/dice-blocks-alphabets/",
+    "sourceDateText": "November 14, 2026 - December 5, 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "roslyn-oxley9-kaylene-whiskey-coat-of-many-colours-2026",
+    "venueId": "roslyn-oxley9-gallery",
+    "title": "Coat of Many Colours",
+    "artists": [
+      "Kaylene Whiskey"
+    ],
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-18",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Roslyn Oxley9 Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.roslynoxley9.com.au/exhibition/coat-of-many-colours/gqk1e",
+    "sourceDateText": "27 November – 18 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "jan-murphy-mark-tweedie-birthday-blues-2026",
+    "venueId": "jan-murphy-gallery",
+    "title": "Birthday blues",
+    "artists": [
+      "Mark Tweedie"
+    ],
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-12",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Jan Murphy Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.janmurphygallery.com.au/exhibition/mark_tweedie_birthday_blues/",
+    "sourceDateText": "18 November – 12 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "linton-kay-emergence-2026",
+    "venueId": "linton-kay-galleries-subiaco",
+    "title": "Emergence",
+    "artists": [
+      "Ingrid Windram",
+      "Josh Windram"
+    ],
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-14",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Linton & Kay Galleries — Subiaco",
+    "sourceType": "official",
+    "sourceUrl": "https://www.lintonandkay.com.au/exhibitions",
+    "sourceDateText": "26 November - 14 December, 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "hugo-michell-william-mackinnon-night-games-2026",
+    "venueId": "hugo-michell-gallery",
+    "title": "Night Games",
+    "artists": [
+      "William Mackinnon"
+    ],
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-12",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Hugo Michell Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hugomichellgallery.com/collections/exhibitions-2026/products/night-games",
+    "sourceDateText": "12 November - 12 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "hugo-michell-carol-puruntatameri-purrukupali-2026",
+    "venueId": "hugo-michell-gallery",
+    "title": "Purrukupali, Jinani Kapi Yipali Ngima (My Feeling About the Story of Purrukupali and Jinani)",
+    "artists": [
+      "Carol Puruntatameri"
+    ],
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-12",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Hugo Michell Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://hugomichellgallery.com/collections/exhibitions-2026/products/carol-puruntatameri-purrukupali",
+    "sourceDateText": "12 November - 12 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "bett-clifford-how-southwest-solitude-2026",
+    "venueId": "bett-gallery",
+    "title": "Southwest Solitude",
+    "artists": [
+      "Clifford How"
+    ],
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-05",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/391-clifford-how-southwest-solitude/",
+    "sourceDateText": "13 November - 5 December 2026",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "bett-sunroom-2026",
+    "venueId": "bett-gallery",
+    "title": "Sunroom",
+    "artists": [],
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-30",
+    "eventType": "group exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Bett Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bettgallery.com.au/exhibitions/395-sunroom-a-summer-exhibition/",
+    "sourceDateText": "11 December 2026 - 30 January 2027",
+    "lastVerified": "2026-11-29"
+  },
+  {
+    "id": "grainger-miranda-joy-summers-mist-2026",
+    "venueId": "grainger-gallery",
+    "title": "MIST",
+    "artists": [
+      "Miranda Joy Summers"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2026-12-20",
+    "eventType": "solo exhibition",
+    "tags": [],
+    "admission": "unknown",
+    "sourceName": "Grainger Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://graingergallery.com.au/exhibition/miranda-joy-summers-mist/",
+    "sourceDateText": "21 November 2026 – 20 December 2026",
+    "lastVerified": "2026-11-29"
   }
 ]
