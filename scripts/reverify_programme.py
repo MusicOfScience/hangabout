@@ -150,6 +150,12 @@ def reverify(
             results.append(result)
             continue
 
+        source_date_text = event.get("sourceDateText")
+        if not isinstance(source_date_text, str) or not source_date_text.strip():
+            result["status"] = "missing-date-evidence"
+            results.append(result)
+            continue
+
         if url not in robots_cache:
             robots_cache[url] = robots(url)
         allowed, robots_note = robots_cache[url]
@@ -179,7 +185,7 @@ def reverify(
             results.append(result)
             continue
 
-        if event.get("sourceDateText") and not page_contains_title(payload, event["sourceDateText"]):
+        if not page_contains_title(payload, source_date_text):
             result["status"] = "dates-need-review"
             results.append(result)
             continue
@@ -217,7 +223,7 @@ def main() -> int:
     payload = {
         "generatedAt": args.now,
         "mode": "apply" if args.apply else "report-only",
-        "policy": "canonical first-party source URLs only; reference-only hosts blocked; title-presence reverification; preserve on ambiguity",
+        "policy": "canonical first-party source URLs only; reference-only hosts blocked; published title and date text required; preserve on ambiguity",
         "summary": {
             "checked": len(results),
             "verified": sum(item["status"] == "verified" for item in results),

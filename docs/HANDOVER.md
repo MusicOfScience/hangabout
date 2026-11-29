@@ -2,11 +2,17 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Exhibition date verification, 30 November 2026
+
+The canonical exhibition recheck now requires published date text as well as the title. Of eight current or upcoming listings without saved date evidence, seven were verified against their official pages. Two Linden New Art listings now link directly to the exhibitions. The [Australian Print Workshop project page](https://www.australianprintworkshop.com/projects/special-projects/impressions-45-years-print) confirms the start of *IMPRESSIONS: 45 Years in Print*. Its existing February 2027 closing month remains pending confirmation and the previous verification date is preserved.
+
 ## Cairns and Royal Park discovery review, 30 November 2026
 
 Reviewed the [hosted candidate links](https://github.com/MusicOfScience/hangabout/actions/runs/46286026796) from PR #62. Six exhibitions have published dates and a confirmed venue. Three Cairns shows are at the newly indexed Public Curators Building, whose coordinates come from the council visitor map. Three exhibitions belong to QVMAG's existing Royal Park gallery in Launceston.
 
 *re/JOY* and *Awakening Histories* were deferred because the current exhibition pages did not identify one of the three Cairns buildings for the show. Undated permanent displays at Royal Park remain available through its programme link.
+
+[PR #63](https://github.com/MusicOfScience/hangabout/pull/63) merged at `f544bf0`. The [Pages release](https://github.com/MusicOfScience/hangabout/actions/runs/46286931757) passed. The public bundle includes *Marine Dreams: Collection in Focus*, *A Practice of Becoming* and the Public Curators Building.
 
 ## National programme source review, 30 November 2026
 

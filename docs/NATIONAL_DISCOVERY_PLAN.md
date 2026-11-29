@@ -90,8 +90,8 @@ for new records. The existing Going Back In listing keeps its public ID.
 Conflicting identities, ambiguous matches, missing tiles and malformed data
 go to the report. A source failure preserves the last good records and their
 verification dates. The app retires ended records through its existing date
-filters. Ordinary title-presence reverification skips Heide because it cannot
-verify exhibition dates.
+filters. The canonical title and date text recheck skips Heide because the
+structured feed verifies its dates directly.
 
 The pilot covers date-range exhibitions at one venue. Timed events, regional
 Victorian adapters, interstate sources and automated venue onboarding require
