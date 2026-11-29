@@ -759,5 +759,91 @@
     },
     "hoursVerified": true,
     "hoursSourceUrl": "https://www.cairnsartgallery.com.au/visit"
+  },
+  {
+    "id": "yallingup-galleries",
+    "name": "Yallingup Galleries",
+    "kind": "commercial",
+    "suburb": "Yallingup",
+    "address": "Corner of Caves Road and Gunyulgup Valley Drive, Yallingup WA 6282",
+    "website": "https://www.yallingupgalleries.com.au/",
+    "sourceUrl": "https://www.yallingupgalleries.com.au/blogs/news",
+    "addressSourceUrl": "https://www.yallingupgalleries.com.au/blogs/news",
+    "addressLastVerified": "2026-11-30",
+    "programmeUrl": "https://www.yallingupgalleries.com.au/blogs/news",
+    "lastVerified": "2026-11-30",
+    "countryCode": "AU",
+    "stateCode": "WA",
+    "locality": "Yallingup",
+    "postcode": "6282",
+    "region": "South West WA",
+    "timeZone": "Australia/Perth"
+  },
+  {
+    "id": "bmg-art-mezzanine-55",
+    "name": "BMG Art at Mezzanine 55",
+    "kind": "commercial",
+    "suburb": "Kent Town",
+    "address": "55 Rundle Street, Kent Town SA 5067",
+    "website": "https://www.bmgart.com.au/",
+    "sourceUrl": "https://www.bmgart.com.au/contact/",
+    "addressSourceUrl": "https://www.bmgart.com.au/contact/",
+    "addressLastVerified": "2026-11-30",
+    "programmeUrl": "https://www.bmgart.com.au/",
+    "lastVerified": "2026-11-30",
+    "countryCode": "AU",
+    "stateCode": "SA",
+    "locality": "Kent Town",
+    "postcode": "5067",
+    "region": "Adelaide",
+    "timeZone": "Australia/Adelaide"
+  },
+  {
+    "id": "mitchell-fine-art",
+    "name": "Mitchell Fine Art",
+    "kind": "commercial",
+    "suburb": "Fortitude Valley",
+    "address": "86 Arthur Street, Fortitude Valley QLD 4006",
+    "website": "https://mitchellfineartgallery.com/",
+    "sourceUrl": "https://mitchellfineartgallery.com/pages/contact",
+    "addressSourceUrl": "https://mitchellfineartgallery.com/pages/contact",
+    "addressLastVerified": "2026-11-30",
+    "programmeUrl": "https://mitchellfineartgallery.com/pages/2026-exhibition-calendar",
+    "lastVerified": "2026-11-30",
+    "countryCode": "AU",
+    "stateCode": "QLD",
+    "locality": "Fortitude Valley",
+    "postcode": "4006",
+    "region": "Brisbane",
+    "timeZone": "Australia/Brisbane",
+    "hours": {
+      "1": [
+        600,
+        1050
+      ],
+      "2": [
+        600,
+        1050
+      ],
+      "3": [
+        600,
+        1050
+      ],
+      "4": [
+        600,
+        1050
+      ],
+      "5": [
+        600,
+        1050
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://mitchellfineartgallery.com/pages/contact",
+    "hoursNote": "Closed on Sundays and public holidays."
   }
 ]

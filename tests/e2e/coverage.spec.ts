@@ -115,6 +115,32 @@ test('state and territory browsing finds exhibitions and galleries with a progra
   await expect(shows).toContainText('Birthday blues');
 });
 
+test('commercial gallery search finds regional shows and venues between exhibitions', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-12-12T02:00:00Z'));
+  await page.goto('/');
+  const area = page.getByLabel('state or territory');
+  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
+  const galleries = page.locator('#galleryList');
+  const shows = page.locator('#resultsList');
+
+  await area.selectOption('WA');
+  await search.fill('Yallingup');
+  await expect(shows).toContainText('Roslyn Hamdorf and Toni Salmon');
+  await expect(galleries.getByRole('link', { name: /Gunyulgup Valley Drive/ })).toBeVisible();
+
+  await area.selectOption('QLD');
+  await search.fill('Mitchell Fine Art');
+  await expect(shows).toContainText('Picnic at Black and White Mountain');
+  await expect(galleries.getByRole('link', { name: /86 Arthur Street/ })).toBeVisible();
+
+  await area.selectOption('SA');
+  await search.fill('BMG Art');
+  await expect(page.locator('#resultCount')).toHaveText('0');
+  await expect(galleries.getByRole('link', { name: /55 Rundle Street/ })).toBeVisible();
+  await expect(galleries.getByRole('link', { name: 'Exhibition programme' }))
+    .toHaveAttribute('href', 'https://www.bmgart.com.au/');
+});
+
 test('Tasmania and the ACT surface new public programmes at the right galleries', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');

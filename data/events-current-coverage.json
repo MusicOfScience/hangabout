@@ -770,5 +770,49 @@
     "sourceUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park/Between-the-Details-Video-Art-from-the-ACMI-Collection",
     "sourceDateText": "1 June – 6 December 2026",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "yallingup-galleries-hamdorf-salmon-2026",
+    "venueId": "yallingup-galleries",
+    "title": "Roslyn Hamdorf and Toni Salmon",
+    "artists": [
+      "Roslyn Hamdorf",
+      "Toni Salmon"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-20",
+    "eventType": "exhibition",
+    "tags": [
+      "painting",
+      "ceramics",
+      "jewellery"
+    ],
+    "admission": "unknown",
+    "sourceName": "Yallingup Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://www.yallingupgalleries.com.au/collections/roslyn-hamdorf-and-toni-salmon-exhibition",
+    "sourceDateText": "12–20 December 2026",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "mitchell-fine-art-matthew-cheyne-picnic-2026",
+    "venueId": "mitchell-fine-art",
+    "title": "Picnic at Black and White Mountain",
+    "artists": [
+      "Matthew Cheyne"
+    ],
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-19",
+    "eventType": "solo exhibition",
+    "tags": [
+      "painting",
+      "drawing"
+    ],
+    "admission": "unknown",
+    "sourceName": "Mitchell Fine Art",
+    "sourceType": "official",
+    "sourceUrl": "https://mitchellfineartgallery.com/collections/matthew-cheyne-exhibition-2026",
+    "sourceDateText": "17 November - 19 December 2026",
+    "lastVerified": "2026-11-30"
   }
 ]
