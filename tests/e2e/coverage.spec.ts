@@ -195,6 +195,25 @@ test('Tasmania and the ACT surface new public programmes at the right galleries'
   await expect(royalPark).toHaveCount(0);
 });
 
+test('reviewed programme candidates appear under their gallery and link to official details', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-11-30T02:00:00Z'));
+  await page.goto('/');
+  const area = page.getByLabel('state or territory');
+  const search = page.getByRole('searchbox', { name: 'search exhibitions and galleries' });
+
+  await area.selectOption('QLD');
+  await search.fill('HOTA Gallery');
+  await expect(page.locator('[data-venue="hota-gallery"]')).toContainText('Energies 26');
+
+  await area.selectOption('TAS');
+  await search.fill('Nocturne');
+  const show = page.locator('[data-venue="bett-gallery"] #event-bett-tim-georgeson-nocturne-2027');
+  await expect(show).toContainText('Tim Georgeson: Nocturne');
+  await show.getByRole('button', { name: 'details for Tim Georgeson: Nocturne' }).click();
+  await expect(page.getByRole('dialog').getByRole('link', { name: /event source/ }))
+    .toHaveAttribute('href', 'https://www.bettgallery.com.au/exhibitions/398-tim-georgeson-nocturne/');
+});
+
 test('Cairns exhibitions link to the building that hosts each show', async ({ page }) => {
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
