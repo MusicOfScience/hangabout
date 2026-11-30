@@ -1103,5 +1103,92 @@
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/399-neil-haddon/",
     "sourceDateText": "5 - 27 March 2027",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "fortyfivedownstairs-small-2026",
+    "venueId": "fortyfivedownstairs",
+    "title": "SMALL! 2026",
+    "artists": [],
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "fortyfivedownstairs",
+    "sourceType": "official",
+    "sourceUrl": "https://fortyfivedownstairs.com/event/small-2026/",
+    "sourceDateText": "Thursday 3 December – Thursday 17 December 2026",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "flg-exploration-26",
+    "venueId": "flinders-lane-gallery",
+    "title": "Exploration 26",
+    "artists": [],
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-18",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "Flinders Lane Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://flg.com.au/pages/exhibitions/exploration-26",
+    "sourceDateText": "November 24, 2026 – December 18, 2026",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "flg-sunflowers-under-starlight-2027",
+    "venueId": "flinders-lane-gallery",
+    "title": "Sunflowers Under Starlight",
+    "artists": [
+      "Meg Cowell",
+      "Jarrod Reid"
+    ],
+    "startDate": "2027-01-18",
+    "endDate": "2027-02-06",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Flinders Lane Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://flg.com.au/pages/exhibitions",
+    "sourceDateText": "18 January – 6 February 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "flg-unframed-2027",
+    "venueId": "flinders-lane-gallery",
+    "title": "Unframed",
+    "artists": [
+      "Annika Romeyn",
+      "Marise Maas",
+      "Margaret Ackland",
+      "Gina Kalabishis",
+      "Christopher Kerley",
+      "Rebecca Hastings",
+      "Elizabeth Barnett",
+      "Kim Anderson"
+    ],
+    "startDate": "2027-01-19",
+    "endDate": "2027-02-06",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "Flinders Lane Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://flg.com.au/pages/exhibitions",
+    "sourceDateText": "19 January – 6 February 2027",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "magnt-exit-art-2027",
+    "venueId": "magnt-darwin",
+    "title": "Exit Art",
+    "artists": [],
+    "startDate": "2027-02-18",
+    "endDate": "2027-05-30",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "Museum and Art Gallery of the Northern Territory",
+    "sourceType": "official",
+    "sourceUrl": "https://www.magnt.net.au/exitart",
+    "sourceDateText": "Exhibition opens: Thursday 18 February 2027 Exhibition closes: Sunday 30 May 2027",
+    "lastVerified": "2026-11-30"
   }
 ]

@@ -458,5 +458,15 @@
     "sourceName": "Geoscience Australia National Address Points (G-NAF)",
     "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27ACT%27+AND+LOCALITY_NAME%3D%27BELCONNEN%27+AND+STREET_NAME%3D%27EMU%27+AND+NUMBER_FIRST%3D118+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAACT717055267%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "magnt-darwin",
+    "lat": -12.43735454,
+    "lng": 130.83383955,
+    "precision": "address",
+    "method": "property centroid matched to the museum's published visitor address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27THE+GARDENS%27+AND+STREET_NAME%3D%27CONACHER%27+AND+NUMBER_FIRST%3D19+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_703849813%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-11-30"
   }
 ]

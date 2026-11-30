@@ -2,6 +2,14 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Visit planning and openings, 30 November 2026
+
+The state filter now applies to timed events as well as exhibition listings. Exhibition details open directions to the published visitor address. Timed events show venue directions when they have no separate location note. The empty programme links to Art Guide Australia and offers Charles Lai's calendar in Victoria or the national view.
+
+The reviewed batch adds MAGNT Darwin and its sourced street-address pin, five dated exhibitions, the confirmed SMALL! opening and MAGNT's Cyclone Tracy session. MAGNT's NATSIAA announcement gives a closing weekday that conflicts with the written date. Keep the show for review until a closing date can be confirmed.
+
+Flinders Lane Gallery's three date ranges passed the automated source check. The fortyfivedownstairs page did not pass the robots check, and the MAGNT date text was absent from the HTML read by the checker. Those listings retain their manual verification dates.
+
 ## Reviewed exhibition candidates, 30 November 2026
 
 The hosted discovery report from PR #68 led to eight verified additions, four at HOTA Gallery and four at Bett Gallery. Ten Boom Gallery links led to past exhibitions and its two upcoming shows were already listed. The existing STRAITJACKET Summer Salon now links directly to its exhibition page. Two Bett Gallery entries for April appeared on the live index without dedicated details and await further review.

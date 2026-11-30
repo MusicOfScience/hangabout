@@ -33,6 +33,35 @@ test('tonight uses an honest incomplete-coverage empty state', async ({ page }) 
   await expect(page.locator('#programmeCount')).toHaveText('0');
   await expect(page.locator('#programmeList')).toContainText('Nothing verified for tonight yet.');
   await expect(page.locator('#programmeList')).toContainText('coverage is incomplete');
+  await expect(page.getByRole('link', { name: /Charles Lai/ })).toHaveAttribute('href', 'https://artopeningsmelbourne.blogspot.com/');
+  await expect(page.getByRole('link', { name: /Art Guide Australia/ })).toHaveAttribute('href', 'https://artguide.com.au/');
+  await page.getByLabel('state or territory').selectOption('NT');
+  await expect(page.getByRole('link', { name: /Charles Lai/ })).toHaveCount(0);
+});
+
+test('timed events follow the selected state and link to directions', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-12-03T01:00:00Z'));
+  await page.goto('/');
+  await page.getByRole('button', { name: 'all upcoming', exact: true }).click();
+  const state = page.getByLabel('state or territory');
+  const opening = page.locator('#programme-fortyfivedownstairs-small-opening-2026-12-03');
+  const tour = page.locator('#programme-magnt-cyclone-tracy-exhibition-in-focus-2026-12-10');
+
+  await state.selectOption('VIC');
+  await expect(opening).toContainText('5:00pm–7:00pm');
+  await expect(tour).toHaveCount(0);
+
+  await state.selectOption('NT');
+  await expect(opening).toHaveCount(0);
+  await expect(tour).toContainText('11:00am');
+  const directions = tour.getByRole('link', { name: 'venue directions ↗' });
+  await expect(directions).toHaveAttribute('href',
+    'https://www.google.com/maps/dir/?api=1&destination=19%20Conacher%20Street%2C%20The%20Gardens%20NT%200820');
+
+  await state.selectOption('VIC');
+  await page.getByRole('button', { name: 'details for SMALL! 2026', exact: true }).click();
+  await expect(page.getByRole('dialog').getByRole('link', { name: 'get directions ↗' })).toHaveAttribute('href',
+    'https://www.google.com/maps/dir/?api=1&destination=45%20Flinders%20Lane%2C%20Melbourne%20VIC%203000');
 });
 
 test('programme search spans event details and venue names while preserving practical workshop facts', async ({ page }) => {
@@ -68,16 +97,19 @@ test('unknown programme end time stays unknown rather than receiving an invented
 });
 
 test('timed programme leaves the live surface after its verification deadline', async ({ page }) => {
-  // The current timed records were verified on 27 Oct. By 12 Nov they are more than
-  // 14 days old, even though some source event dates are still in the future.
-  await page.clock.setFixedTime(new Date('2026-11-11T13:22:00Z')); // 12 Nov, 00:22 AEDT
   await page.goto('/');
   await page.getByRole('button', { name: 'all upcoming', exact: true }).click();
+  const search = page.locator('#searchInput');
+  await search.fill('Audio Described and Tactile Tour');
+  await expect(page.locator('#programmeCount')).toHaveText('1');
 
+  // The tour is still in the future on 12 November, but its source check is too old.
+  await page.clock.setFixedTime(new Date('2026-11-11T13:22:00Z')); // 12 Nov, 00:22 AEDT
+  await page.reload();
+  await page.getByRole('button', { name: 'all upcoming', exact: true }).click();
+  await search.fill('Audio Described');
   await expect(page.locator('#programmeCount')).toHaveText('0');
   await expect(page.locator('#programmeList .programme-card')).toHaveCount(0);
-  await expect(page.locator('#programmeList')).toContainText('No upcoming timed programme is verified yet.');
-  await expect(page.locator('#programmeList')).toContainText('coverage is incomplete');
 });
 
 test('a search with no matching timed events links to the exhibition results', async ({ page }) => {

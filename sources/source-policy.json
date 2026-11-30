@@ -37,6 +37,7 @@
       "id": "charles-art-openings",
       "name": "Art Openings Melbourne calendar",
       "url": "https://calendar.google.com/calendar/u/0/r?cid=charles.artopenings@gmail.com",
+      "publicPageUrl": "https://artopeningsmelbourne.blogspot.com/",
       "automationAllowed": false,
       "reason": "Useful public discovery calendar, but permanent automated reuse/redistribution has not been authorised for hangabout.",
       "use": "manual event discovery and corroboration against first-party venue or institution sources; seek permission before scheduled ingestion or redistribution"
@@ -69,6 +70,7 @@
       "id": "art-guide-australia",
       "name": "Art Guide Australia",
       "url": "https://artguide.com.au/",
+      "reuseGuidanceUrl": "https://artguide.com.au/faq/",
       "automationAllowed": false,
       "reason": "Reference directory; automated reuse has not been authorised for hangabout.",
       "use": "manual cross-check until permissions/terms are reviewed"

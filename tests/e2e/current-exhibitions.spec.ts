@@ -55,7 +55,7 @@ test('an ended exhibition keeps a dated destination outside live results', async
   await expect(archive).toContainText('Reflections');
   await expect(archive).toContainText(/18 Aug 2026 — 12 Sept? 2026/);
   await expect(archive.getByRole('link', { name: /Flinders Lane Gallery/ })).toHaveAttribute('href', /^https:/);
-  await expect(page.locator('#resultsList')).not.toContainText('Margaret Ackland');
+  await expect(page.locator('#resultsList #event-margaret-ackland-reflections')).toHaveCount(0);
   await page.getByRole('button', { name: 'make art', exact: true }).click();
   await expect(archive).toBeHidden();
   await page.goBack();

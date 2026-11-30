@@ -22,10 +22,14 @@ export function mapsUrl(address: string, provider: 'google' | 'apple' | 'waze'):
   return `https://www.google.com/maps/search/?api=1&query=${q}`;
 }
 
+export function googleDirectionsUrl(address: string): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(address)}`;
+}
+
 export function googleCrawlUrl(addresses: string[], mode: 'walking' | 'bicycling' | 'driving'): string | null {
   if (!addresses.length) return null;
   if (addresses.length === 1) {
-    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addresses[0]!)}&travelmode=${mode}`;
+    return `${googleDirectionsUrl(addresses[0]!)}&travelmode=${mode}`;
   }
   const origin = encodeURIComponent(addresses[0]!);
   const destination = encodeURIComponent(addresses[addresses.length - 1]!);

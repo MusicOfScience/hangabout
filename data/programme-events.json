@@ -288,5 +288,34 @@
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/auslan-tour-new26/",
     "lastVerified": "2026-10-28"
+  },
+  {
+    "id": "fortyfivedownstairs-small-opening-2026-12-03",
+    "venueId": "fortyfivedownstairs",
+    "exhibitionId": "fortyfivedownstairs-small-2026",
+    "title": "SMALL! 2026 opening night",
+    "eventType": "opening",
+    "startDate": "2026-12-03",
+    "startTime": "17:00",
+    "endDate": "2026-12-03",
+    "endTime": "19:00",
+    "status": "scheduled",
+    "sourceName": "fortyfivedownstairs",
+    "sourceType": "official",
+    "sourceUrl": "https://fortyfivedownstairs.com/event/small-2026/",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "magnt-cyclone-tracy-exhibition-in-focus-2026-12-10",
+    "venueId": "magnt-darwin",
+    "title": "Cyclone Tracy: Exhibition in Focus",
+    "eventType": "tour",
+    "startDate": "2026-12-10",
+    "startTime": "11:00",
+    "status": "scheduled",
+    "sourceName": "Museum and Art Gallery of the Northern Territory",
+    "sourceType": "official",
+    "sourceUrl": "https://www.magnt.net.au/whatsondarwin",
+    "lastVerified": "2026-11-30"
   }
 ]

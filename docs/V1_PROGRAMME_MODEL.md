@@ -69,6 +69,8 @@ Public subscription entry point used in prior Hangabout research:
 
 `https://calendar.google.com/calendar/u/0/r?cid=charles.artopenings@gmail.com`
 
+Charles Lai's [public calendar page](https://artopeningsmelbourne.blogspot.com/) embeds the same Google calendar. It carries an undated note about a summer pause. Use it to find Melbourne opening leads and confirm dates and times with the venue. [Art Guide Australia](https://artguide.com.au/) offers a national exhibition guide alongside its print journal. Its [FAQ](https://artguide.com.au/faq/) asks readers to contact the publisher before reusing its content. Both are manual discovery references.
+
 The experimental parser in `scripts/ical_observations.py` accepts a local/exported `.ics` file and emits reviewable source observations. It deliberately does not hard-code a guessed iCalendar export endpoint. A stable machine-readable feed URL should be verified explicitly before scheduled fetching is added.
 
 The parser currently preserves:
