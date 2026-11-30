@@ -117,9 +117,17 @@
   letter-spacing: .035em;
 }
 
-.programme-source {
-  display: inline-block;
-  margin-top: .9rem;
+.programme-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .9rem;
+  margin-top: .45rem;
+}
+
+.programme-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   font-size: .78rem;
   font-weight: 750;
   text-underline-offset: .2em;

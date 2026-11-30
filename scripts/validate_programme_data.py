@@ -45,7 +45,11 @@ def valid_date(value: object) -> bool:
 def validate() -> list[str]:
     errors: list[str] = []
     venues = {item["id"]: item for item in merged_records("venues.json", "venues-extra.json", "venues-major.json", "venues-current.json")}
-    exhibitions = {item["id"]: item for item in merged_records("events.json", "events-extra.json", "events-major.json", "events-current.json")}
+    exhibitions = {
+        item["id"]: item for item in merged_records(
+            "events.json", "events-extra.json", "events-major.json", "events-current.json", "events-current-coverage.json",
+        )
+    }
     programme_events = read_json(DATA / "programme-events.json")
 
     if not isinstance(programme_events, list):

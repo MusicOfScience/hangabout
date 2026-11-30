@@ -1,6 +1,7 @@
 import './programme.css';
 
 import { venueGeography } from './geo';
+import { googleDirectionsUrl } from './discovery';
 import { loadDataset } from './data/load';
 import { datePartsInTimeZone, DEFAULT_TIME_ZONE } from './time';
 import type { ProgrammeEvent } from './types';
@@ -55,6 +56,7 @@ function mountWhenReady(attempt = 0) {
 
   document.querySelector<HTMLInputElement>('#searchInput')?.addEventListener('input', render);
   document.querySelector<HTMLSelectElement>('#venueKind')?.addEventListener('change', render);
+  document.querySelector<HTMLSelectElement>('#venueState')?.addEventListener('change', render);
   render();
 }
 
@@ -66,6 +68,7 @@ function render() {
 
   const query = normalise(document.querySelector<HTMLInputElement>('#searchInput')?.value ?? '');
   const venueKind = document.querySelector<HTMLSelectElement>('#venueKind')?.value ?? 'all';
+  const venueState = document.querySelector<HTMLSelectElement>('#venueState')?.value ?? '';
   const rows = dataset.programmeEvents
     .filter(event => event.status !== 'cancelled' || eventIsUpcoming(event))
     .filter(event => eventIsUpcoming(event))
@@ -74,6 +77,7 @@ function render() {
       const venue = venueById.get(event.venueId);
       if (!venue) return false;
       if (venueKind !== 'all' && venue.kind !== venueKind) return false;
+      if (venueState && (venue.stateCode ?? 'VIC') !== venueState) return false;
       if (!query) return true;
       return normalise([
         event.title,
@@ -95,7 +99,7 @@ function render() {
 
   list.innerHTML = rows.length
     ? rows.map(programmeCard).join('')
-    : emptyMessage(selectedWindow, Boolean(query) || venueKind !== 'all');
+    : emptyMessage(selectedWindow, Boolean(query) || venueKind !== 'all', venueState);
 }
 
 function programmeCard(event: ProgrammeEvent): string {
@@ -126,7 +130,10 @@ function programmeCard(event: ProgrammeEvent): string {
       </div>
       ${event.audienceNote ? `<p class="programme-note">${escapeHtml(event.audienceNote)}</p>` : ''}
       ${event.materialsNote ? `<p class="programme-note">${escapeHtml(event.materialsNote)}</p>` : ''}
-      <a class="programme-source" href="${safeUrl(event.sourceUrl)}" target="_blank" rel="noopener">official details ↗</a>
+      <div class="programme-actions">
+        <a href="${safeUrl(event.sourceUrl)}" target="_blank" rel="noopener">official details ↗</a>
+        ${!status && !event.locationNote && venue.address ? `<a href="${safeUrl(googleDirectionsUrl(venue.address))}" target="_blank" rel="noopener">venue directions ↗</a>` : ''}
+      </div>
     </article>
   `;
 }
@@ -240,7 +247,7 @@ function escapeHtml(value: string): string {
   })[character]!);
 }
 
-function emptyMessage(window: ProgrammeWindow, filtered: boolean): string {
+function emptyMessage(window: ProgrammeWindow, filtered: boolean, venueState: string): string {
   if (filtered) {
     return '<div class="programme-empty"><strong>No timed events match these filters.</strong><span>Try another search, space or time window.</span><a href="#resultsList">View exhibition results ↓</a></div>';
   }
@@ -249,5 +256,11 @@ function emptyMessage(window: ProgrammeWindow, filtered: boolean): string {
     : window === 'week'
       ? 'Nothing verified in this window yet.'
       : 'No upcoming timed programme is verified yet.';
-  return `<div class="programme-empty"><strong>${text}</strong><span>Our timed programme coverage is incomplete. You can still explore exhibition listings.</span><a href="#resultsList">View exhibition results ↓</a></div>`;
+  return `<div class="programme-empty">
+    <strong>${text}</strong>
+    <span>Our timed programme coverage is incomplete.</span>
+    <a href="#resultsList">View exhibition results ↓</a>
+    ${!venueState || venueState === 'VIC' ? '<a href="https://artopeningsmelbourne.blogspot.com/" target="_blank" rel="noopener">Charles Lai’s Melbourne openings calendar ↗</a>' : ''}
+    <a href="https://artguide.com.au/" target="_blank" rel="noopener">Browse Art Guide Australia ↗</a>
+  </div>`;
 }

@@ -10,7 +10,7 @@ import { state } from './state';
 import type { Dataset, Event, MakeResource, Mode, Venue } from './types';
 import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isEventCurrent, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
 import { haversine, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
-import { googleCrawlUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
+import { googleCrawlUrl, googleDirectionsUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
 import { writeIds } from './storage';
 import { eventFreshness, hasCurrentAvailability, resourceFreshness } from './freshness';
@@ -714,10 +714,10 @@ function openDetail(eventId: string) {
     ${opening}
     <p><strong>source:</strong> ${esc(event.sourceName)} · checked ${esc(event.lastVerified)}</p>
     <div class="dialog-links">
+      <a href="${safeUrl(googleDirectionsUrl(venue.address))}" target="_blank" rel="noopener">get directions ↗</a>
       <a href="${safeUrl(event.sourceUrl)}" target="_blank" rel="noopener">event source ↗</a>
       <a href="${safeUrl(venue.website)}" target="_blank" rel="noopener">venue website ↗</a>
       <a href="${safeUrl(mapsUrl(venue.address,'apple'))}" target="_blank" rel="noopener">apple maps ↗</a>
-      <a href="${safeUrl(mapsUrl(venue.address,'google'))}" target="_blank" rel="noopener">google maps ↗</a>
       <a href="${safeUrl(mapsUrl(venue.address,'waze'))}" target="_blank" rel="noopener">waze ↗</a>
     </div>
   `;
