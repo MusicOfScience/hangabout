@@ -189,8 +189,8 @@
   {
     "id": "collins-street-studios-studio-9-vacancy",
     "premisesId": "collins-street-studios-studio-9",
-    "availabilityStatus": "advertised",
-    "availability": "available now",
+    "availabilityStatus": "occupied",
+    "availability": "occupied",
     "price": "from A$443/month + GST",
     "size": "7 m²",
     "priceAmount": 443.0,
@@ -198,7 +198,7 @@
     "sourceName": "Creative Spaces",
     "sourceType": "directory",
     "sourceUrl": "https://www.creativespaces.net.au/space/studio-9-collins-street-studios-1",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-08",
     "checkStatus": "ok"
   },
   {
