@@ -664,14 +664,14 @@
     "venueId": "heide-museum-modern-art",
     "title": "100 Years 100 Chairs",
     "artists": [],
-    "startDate": "2027-03-24",
+    "startDate": "2027-03-25",
     "endDate": "2027-07-11",
     "eventType": "exhibition",
     "admission": "unknown",
     "sourceName": "Heide Museum of Modern Art",
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/100-years-100-chairs/",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-09"
   },
   {
     "id": "heide-feed-8839",
@@ -686,5 +686,33 @@
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/the-antipodeans/",
     "lastVerified": "2026-12-03"
+  },
+  {
+    "id": "heide-feed-8901",
+    "venueId": "heide-museum-modern-art",
+    "title": "Anna Higgins and Albert Tucker",
+    "artists": [],
+    "startDate": "2027-03-13",
+    "endDate": "2027-08-15",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Heide Museum of Modern Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.heide.com.au/exhibitions/anna-higgins-albert-tucker/",
+    "lastVerified": "2026-12-09"
+  },
+  {
+    "id": "heide-feed-8884",
+    "venueId": "heide-museum-modern-art",
+    "title": "Patricia Piccinini Surrealist Sisters",
+    "artists": [],
+    "startDate": "2027-11-24",
+    "endDate": "2028-03-05",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Heide Museum of Modern Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.heide.com.au/exhibitions/patricia-piccinini/",
+    "lastVerified": "2026-12-09"
   }
 ]
