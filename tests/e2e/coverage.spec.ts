@@ -32,10 +32,12 @@ test('reverified MUMA and Australian Tapestry Workshop shows return to See Art',
   await expect(tapestry).toContainText(/23 (Jan|January) 2027/);
 });
 
-test('Firestation artist studios appear in the default studio surface', async ({ page }) => {
+test('Firestation appears in studio listings without claiming a vacancy', async ({ page }) => {
   await page.goto('/?mode=make');
-  await expect(page.locator('#resource-firestation-artist-studios')).toBeVisible();
-  await expect(page.locator('#resource-firestation-artist-studios')).toContainText('waiting list / register interest');
+  const firestation = page.locator('#resource-firestation-artist-studios');
+  await expect(firestation).toBeVisible();
+  await expect(firestation).toContainText('register interest; current vacancy unknown');
+  await expect(firestation).not.toContainText('waiting list');
 });
 
 test('session-only workspace and casual rates stay out of studio rentals', async ({ page }) => {
