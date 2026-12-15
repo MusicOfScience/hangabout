@@ -89,6 +89,91 @@
       "contentHash": "b3b8a088373b8e088d087862f058f43afa23b59bb5bbbf72ddab50ccf3af16ae"
     },
     {
+      "id": "arts-house-warehouse-2027-28",
+      "roundKey": "2027-28",
+      "sourceId": "arts-house-warehouse",
+      "organisation": "Arts House (City of Melbourne)",
+      "title": "Arts House Warehouse Residency 2027–28",
+      "officialUrl": "https://www.artshouse.com.au/artist-opportunities/the-warehouse-residency/",
+      "applicationUrl": "https://melbourne.smartygrants.com.au/TWR2027-28",
+      "categories": [
+        "residency",
+        "commission",
+        "disability-specific",
+        "research-experimental"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 48000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Project budget: creative fees up to A$30,000, production A$10,000, access A$6,000 and peer support A$2,000.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia-wide, with supported residency in North Melbourne.",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": null,
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Australian-based.",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Deaf or disability-led project.",
+        "accessibility": "Written, video, Auslan and audio submission pathways are advertised.",
+        "disabilitySpecific": true,
+        "criteria": "Experimental or inclusive art-making proposal."
+      },
+      "timing": {
+        "observedStatus": "unknown",
+        "openingDate": "2026-11-12",
+        "opensAt": "2026-11-12T10:00:00+11:00",
+        "closingDate": null,
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": null,
+        "duration": "Up to eight weeks of dedicated studio support.",
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "Two supported creative-development commissions, delivered through a residency at North Melbourne Town Hall.",
+      "applicationRequirements": "Expression of interest with project, budget, access and work samples.",
+      "selectionCriteria": "Artistic concept, disability-led decision-making, experimentation and feasibility.",
+      "restrictions": null,
+      "uncertainties": "Organiser and its access guide publish 18 January 2027 at 15:00 AEDT; SmartyGrants lists 21 January at 15:00 AEDT. Use the earlier date for planning. Structured deadline and status held rather than promoting a contested cutoff.",
+      "discoverySources": [
+        {
+          "sourceId": "arts-house-warehouse",
+          "url": "https://www.artshouse.com.au/artist-opportunities/the-warehouse-residency/"
+        }
+      ],
+      "verificationUrl": "https://www.artshouse.com.au/artist-opportunities/the-warehouse-residency/",
+      "firstDiscoveredAt": "2026-12-15T01:28:21+00:00",
+      "lastCheckedAt": "2026-12-15T01:28:21+00:00",
+      "lastVerifiedAt": "2026-12-15T01:28:21+00:00",
+      "staleAfterDays": 14,
+      "verificationStatus": "partially-verified",
+      "evidenceHash": "0b2f3c55910f9317cb043036a6f79c1ca50529e30c9b4436978b6a3f649914b3",
+      "contentHash": "dd87c74d96a1f83513862376ea77c1a528c7bae8b3a2344273453d2585bff53e"
+    },
+    {
       "roundKey": "2027-round-1",
       "title": "Regional Arts Fund Project Grants · South Australia · Round 1, 2027",
       "officialUrl": "https://www.countryarts.org.au/available-grants/project-grants/",

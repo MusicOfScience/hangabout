@@ -79,7 +79,8 @@ test('saved exhibitions and studio feature filters remain functional', async ({ 
   const filtered = await page.locator('.resource-card').count();
   expect(filtered).toBeGreaterThan(0);
   expect(filtered).toBeLessThan(baseline);
-  await expect(page.locator('#resource-firestation-artist-studios')).toBeVisible();
+  await expect(page.locator('#resource-pea-green-boat-studios')).toBeVisible();
+  await expect(page.locator('#resource-firestation-artist-studios')).toHaveCount(0);
 
   await page.getByRole('button', { name: '24/7 access', exact: true }).click();
   await expect(page.locator('.resource-card')).toHaveCount(baseline);

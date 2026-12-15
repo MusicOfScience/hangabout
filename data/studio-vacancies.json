@@ -259,5 +259,20 @@
     "checkStatus": "ok",
     "priceAmount": 150.0,
     "pricePeriod": "month"
+  },
+  {
+    "id": "abbotsford-convent-sacred-heart-studio-vacancy",
+    "premisesId": "abbotsford-convent-sacred-heart-studio",
+    "availabilityStatus": "advertised",
+    "availability": "advertised as available immediately; confirm with operator",
+    "price": "A$2,711.63 per calendar month including GST and utilities (negotiable)",
+    "size": "76 m²",
+    "priceAmount": 2711.63,
+    "pricePeriod": "month",
+    "sourceName": "Abbotsford Convent",
+    "sourceType": "official",
+    "sourceUrl": "https://abbotsfordconvent.com.au/about/opportunities/join-our-tenant-community/current-vacancies/",
+    "lastVerified": "2026-12-15",
+    "checkStatus": "ok"
   }
 ]

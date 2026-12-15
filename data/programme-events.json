@@ -317,5 +317,140 @@
     "sourceType": "official",
     "sourceUrl": "https://www.magnt.net.au/whatsondarwin",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "acca-kent-monkman-quiet-2026-12-19",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "Quiet Session: Kent Monkman: Miss Chief’s Picture Show",
+    "eventType": "other",
+    "startDate": "2026-12-19",
+    "startTime": "11:00",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show/",
+    "lastVerified": "2026-12-15",
+    "endDate": "2026-12-19",
+    "endTime": "12:00",
+    "audienceNote": "Reduced-stimulus gallery viewing; earmuffs on request."
+  },
+  {
+    "id": "acca-kent-monkman-quiet-2027-01-13",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "Quiet Session: Kent Monkman: Miss Chief’s Picture Show",
+    "eventType": "other",
+    "startDate": "2027-01-13",
+    "startTime": "11:00",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-3/",
+    "lastVerified": "2026-12-15",
+    "endDate": "2027-01-13",
+    "endTime": "12:00",
+    "audienceNote": "Reduced-stimulus gallery viewing; earmuffs on request."
+  },
+  {
+    "id": "acca-werk-serve-2027-01-29",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "WERK | SERVE",
+    "eventType": "performance",
+    "startDate": "2027-01-29",
+    "startTime": "18:30",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "url": "https://acca.melbourne/program/werk-serve/",
+      "status": "unknown"
+    },
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/werk-serve/",
+    "lastVerified": "2026-12-15",
+    "endDate": "2027-01-29",
+    "endTime": "22:00"
+  },
+  {
+    "id": "ngv-triennial-tour-2026-12-17",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-triennial-2026",
+    "title": "Triennial 2026 Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-17",
+    "startTime": "12:00",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "NGV",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/triennial-2026-exhibition-tour/",
+    "lastVerified": "2026-12-15"
+  },
+  {
+    "id": "ngv-triennial-tour-2026-12-18",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-triennial-2026",
+    "title": "Triennial 2026 Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-18",
+    "startTime": "14:30",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "NGV",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/triennial-2026-exhibition-tour/",
+    "lastVerified": "2026-12-15"
+  },
+  {
+    "id": "ngv-triennial-tour-2026-12-20",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-triennial-2026",
+    "title": "Triennial 2026 Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-20",
+    "startTime": "12:00",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "NGV",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/triennial-2026-exhibition-tour/",
+    "lastVerified": "2026-12-15"
+  },
+  {
+    "id": "ngv-triennial-tour-2026-12-21",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-triennial-2026",
+    "title": "Triennial 2026 Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-21",
+    "startTime": "14:30",
+    "admission": "free",
+    "status": "scheduled",
+    "registration": {
+      "required": false
+    },
+    "sourceName": "NGV",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/triennial-2026-exhibition-tour/",
+    "lastVerified": "2026-12-15"
   }
 ]
