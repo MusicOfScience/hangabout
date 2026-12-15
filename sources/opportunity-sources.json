@@ -486,6 +486,16 @@
       "group": "internationalFunding",
       "role": "funder",
       "state": "seed"
+    },
+    {
+      "id": "arts-house-warehouse",
+      "name": "Arts House (City of Melbourne)",
+      "url": "https://www.artshouse.com.au/artist-opportunities/the-warehouse-residency/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-15",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
     }
   ]
 }
