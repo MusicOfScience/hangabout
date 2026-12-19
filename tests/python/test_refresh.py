@@ -85,6 +85,24 @@ class RefreshSourceTests(unittest.TestCase):
         }])
         self.assertEqual(vacancies[0]["lastVerified"], "2026-09-23")
 
+    def test_undated_observation_clears_a_previous_start_date(self):
+        vacancies = [{
+            "premisesId": "premises-1",
+            "availabilityStatus": "advertised",
+            "availability": "available from 1 Sep 2026",
+            "availableFrom": "2026-09-01",
+            "lastVerified": "2026-08-26",
+        }]
+        apply_results(vacancies, [{
+            "premisesId": "premises-1",
+            "status": "ok",
+            "checkedAt": "2026-12-17",
+            "changed": True,
+            "observed": {"availability": "available now", "availabilityStatus": "advertised"},
+        }])
+        self.assertNotIn("availableFrom", vacancies[0])
+        self.assertEqual(vacancies[0]["availability"], "available now")
+
 
 if __name__ == "__main__":
     unittest.main()
