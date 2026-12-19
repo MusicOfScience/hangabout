@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { matchesStudioQuery, studioMonthlyAmount } from '../../src/studio-search';
-import { datePartsInTimeZone, formatDateRange, isAustralianPublicHoliday, isVenueOpenNow, isVenueOpenToday } from '../../src/time';
+import { datePartsInTimeZone, formatDateRange, isAustralianPublicHoliday, isVenueClosedForBreak, isVenueOpenNow, isVenueOpenToday } from '../../src/time';
 import { venuePoint } from '../../src/geo';
 import type { MakeResource, Venue } from '../../src/types';
 
@@ -36,6 +36,25 @@ test.describe('national and studio data contracts', () => {
     };
     expect(isVenueOpenNow(venue, new Date('2026-01-02T00:30:00Z'))).toBe(true);
     expect(venuePoint(venue)).toEqual([-34.9285, 138.6007]);
+  });
+
+  test('a published summer closure overrides weekly hours on both edges', () => {
+    const venue: Venue = {
+      id: 'fixture-break', name: 'Fixture Break', kind: 'independent', suburb: 'Melbourne', address: '1 Test Street',
+      stateCode: 'VIC', countryCode: 'AU', timeZone: 'Australia/Melbourne', hoursVerified: true,
+      hours: { '2': [600, 1020], '3': [600, 1020] },
+      website: 'https://fixture.example.org',
+      closures: [{ start: '2026-12-23', end: '2027-01-12', sourceUrl: 'https://fixture.example.org/hours', quote: 'Closed 23 December to 12 January' }],
+    };
+    expect(isVenueClosedForBreak(venue, '2026-12-22')).toBe(false);
+    expect(isVenueClosedForBreak(venue, '2026-12-23')).toBe(true);
+    expect(isVenueClosedForBreak(venue, '2027-01-12')).toBe(true);
+    expect(isVenueClosedForBreak(venue, '2027-01-13')).toBe(false);
+    // Wednesday 23 December 2026 at 11:00 is inside the break.
+    expect(isVenueOpenNow(venue, new Date('2026-12-23T00:00:00Z'))).toBe(false);
+    expect(isVenueOpenToday(venue, new Date('2026-12-23T00:00:00Z'))).toBe(false);
+    // Wednesday 13 January 2027 at 11:00 is the first day back.
+    expect(isVenueOpenNow(venue, new Date('2027-01-13T00:00:00Z'))).toBe(true);
   });
 
   test('weekly hours never claim a venue is open on a public holiday', () => {

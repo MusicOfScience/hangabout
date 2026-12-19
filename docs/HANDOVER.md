@@ -2,6 +2,15 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Victorian hours recheck and regional ingestion, 19 December 2026
+
+- Rechecked opening hours for 42 Melbourne and regional venues against first-party pages; each record now carries `hoursSourceUrl` and `lastVerified: 2026-12-19`. Whitehorse Art Gallery and The Substation are set to `hoursVerified: false` with a `hoursNote`, because their published hours could not be confirmed.
+- New optional `closures` field on venues: a list of `{start, end, sourceUrl, quote}` for published summer or other breaks. `validate_data_v2.py` checks its shape and that start is not after end. `isVenueClosedForBreak()` gates open now and open today, the status note counts shows hidden by a break, and venue cards show "closed for a break · reopens D Mon" during a break or within 14 days of one. A contract test covers both edges of a closure.
+- Promoted 17 PGAV regional and outer-metro galleries from known places into `venues-current.json` (Ballarat via its Backspace Gallery at 43 Mair Street with hours unverified, Swan Hill, Benalla pop-up, Bendigo with no hours while it is closed, Geelong, Hamilton, Horsham, Hyphen Wodonga, Mildura, Shepparton, Wangaratta, Warrnambool, WAMA, Walker Street, Bunjil Place, Burrinja, Berninneit). None has exact coordinates yet, so they stay on the map as locality-level known-place markers.
+- Appended 121 official-source exhibitions to `events-current-coverage.json`, each with `sourceDateText`. Corrected the Flinders Lane Gallery "Sunflowers Under Starlight" start date to 2027-01-19.
+- Left out on purpose: Sullivan+Strumpf and Charles Nodrum (pages did not load); Bayside (only a stale cache was readable); Bus Projects (second address ambiguous); Blindside and Kings (closed with no reopening date, hours left stale); Australian Galleries shows whose space was not stated; shows whose titles, artists, location or dates could not be confirmed on the first-party page (several Ballarat, Benalla, Geelong, SAM, Gallery Unbound, Mildura and West Space items).
+- Freshness audit after this change: 48 records overdue, down from 87. The remainder is mostly studio and opportunity records and venues whose pages could not be read.
+
 ## Opening-hours claims, dates and counts, 19 December 2026
 
 **Open now** and **open today** no longer answer from weekly hours on Australian public holidays. Weekly hours never describe holiday trading, so Christmas Day, Boxing Day, New Year's Day, Australia Day, the Easter weekend, Anzac Day and weekend substitute days now count as unknown. The set is deliberately broad: an extra day degrades a claim to unknown, while a missing day would invent one. State-only holidays such as the King's Birthday are not yet modelled.
