@@ -7,8 +7,8 @@ import { initialiseOpportunities, opportunitiesPanel } from './opportunity-view'
 
 import { loadDataset } from './data/load';
 import { state } from './state';
-import type { Dataset, Event, MakeResource, Mode, Venue } from './types';
-import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isEventCurrent, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
+import type { Dataset, Event, MakeResource, Mode, QuickFilter, Venue } from './types';
+import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isAustralianPublicHoliday, isEventCurrent, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
 import { haversine, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
 import { googleCrawlUrl, googleDirectionsUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
@@ -266,7 +266,7 @@ function shell(data: Dataset): string {
 
     <footer>
       <strong>hangabout</strong>
-      <span>${data.events.length} listings · ${data.venues.length} spaces · ${data.venues.filter(mappedVenuePoint).length} map pins · ${data.resources.filter(resource => resource.resourceType === 'studio').length} artist studios</span>
+      <span>${data.events.filter(isListingLive).length} listings · ${data.venues.length} spaces · ${data.venues.filter(mappedVenuePoint).length} map pins · ${data.resources.filter(resource => resource.resourceType === 'studio').length} artist studios</span>
     </footer>
   `;
 }
@@ -524,12 +524,41 @@ function venueMatchesFilters(venue: Venue): boolean {
     && (!state.venueState || (venue.stateCode ?? 'VIC') === state.venueState);
 }
 
-function filteredEvents(): Event[] {
-  const query = norm(state.query);
-  let rows = dataset.events.filter(event => {
+/** A listing counts as live while it is current or upcoming in its venue's time zone. */
+function isListingLive(event: Event): boolean {
+  const venue = venueById.get(event.venueId);
+  return Boolean(venue && isEventUpcoming(event, todayInTimeZone(venue.timeZone ?? DEFAULT_TIME_ZONE)));
+}
+
+/**
+ * Explain why "open now/today" left current shows out, so an empty or short list
+ * reads as unconfirmed hours rather than as closed galleries.
+ */
+function openHoursNote(): string {
+  if (state.quick !== 'open' && state.quick !== 'today') return '';
+  let holiday = 0;
+  let staleHours = 0;
+  let unknownHours = 0;
+  // Same search, state, space and area filters as the list, without the hours test.
+  for (const event of filteredEvents('all')) {
     const venue = venueById.get(event.venueId);
-    return Boolean(venue && isEventUpcoming(event, todayInTimeZone(venue.timeZone ?? DEFAULT_TIME_ZONE)));
-  });
+    if (!venue) continue;
+    const localToday = todayInTimeZone(venue.timeZone ?? DEFAULT_TIME_ZONE);
+    if (!isEventCurrent(event, localToday)) continue;
+    if (venue.hoursStale) staleHours += 1;
+    else if (!venue.hoursVerified || !venue.hours) unknownHours += 1;
+    else if (isAustralianPublicHoliday(localToday)) holiday += 1;
+  }
+  const parts: string[] = [];
+  if (holiday) parts.push('public holiday: regular hours may not apply, so check with the venue');
+  if (staleHours) parts.push(`${staleHours} current ${staleHours === 1 ? 'show is' : 'shows are'} left out until ${staleHours === 1 ? 'its venue’s' : 'their venues’'} hours are rechecked`);
+  if (unknownHours) parts.push(`${unknownHours} more ${unknownHours === 1 ? 'has' : 'have'} no published hours on record`);
+  return parts.join(' · ');
+}
+
+function filteredEvents(quick: QuickFilter = state.quick): Event[] {
+  const query = norm(state.query);
+  let rows = dataset.events.filter(isListingLive);
 
   rows = rows.filter(event => {
     const venue = venueById.get(event.venueId);
@@ -542,16 +571,16 @@ function filteredEvents(): Event[] {
 
     const timeZone = venue.timeZone ?? DEFAULT_TIME_ZONE;
     const localToday = todayInTimeZone(timeZone);
-    if (state.quick === 'open' && (!isEventCurrent(event, localToday) || !isVenueOpenNow(venue))) return false;
-    if (state.quick === 'today' && (!isEventCurrent(event, localToday) || !isVenueOpenToday(venue))) return false;
-    if (state.quick === 'weekend' && !intersectsThisWeekend(event, timeZone)) return false;
-    if (state.quick === 'openings' && !openingWithin(event, 7, timeZone)) return false;
-    if (state.quick === 'closing' && !closesWithin(event, 7, timeZone)) return false;
-    if (state.quick === 'free' && event.admission !== 'free') return false;
-    if (state.quick === 'saved' && !state.saved.has(event.id)) return false;
+    if (quick === 'open' && (!isEventCurrent(event, localToday) || !isVenueOpenNow(venue))) return false;
+    if (quick === 'today' && (!isEventCurrent(event, localToday) || !isVenueOpenToday(venue))) return false;
+    if (quick === 'weekend' && !intersectsThisWeekend(event, timeZone)) return false;
+    if (quick === 'openings' && !openingWithin(event, 7, timeZone)) return false;
+    if (quick === 'closing' && !closesWithin(event, 7, timeZone)) return false;
+    if (quick === 'free' && event.admission !== 'free') return false;
+    if (quick === 'saved' && !state.saved.has(event.id)) return false;
 
     const point = venuePoint(venue);
-    if (state.quick === 'nearby') {
+    if (quick === 'nearby') {
       if (!state.userLocation || !point || haversine(state.userLocation, point) > 5) return false;
     }
     if (state.areaBounds && (!point || !pointInsideBounds(point, state.areaBounds))) return false;
@@ -607,8 +636,11 @@ function renderSee(focusMap = false) {
   const approximate = groups.filter(({ venue }) => !mappedVenuePoint(venue) && venuePoint(venue)).length;
   els.mappedCount.textContent = `· ${groups.length} ${groups.length === 1 ? 'venue' : 'venues'} · ${buildingPins} building ${buildingPins === 1 ? 'pin' : 'pins'}${addressPins ? ` · ${addressPins} address ${addressPins === 1 ? 'pin' : 'pins'}` : ''}${approximate ? ` · ${approximate} area-matched spaces` : ''}`;
 
+  const hoursNote = openHoursNote();
   if (state.quick === 'nearby' && !state.userLocation) {
     els.status.textContent = 'location needed for within 5 km';
+  } else if (hoursNote) {
+    els.status.textContent = hoursNote;
   } else if (state.areaBounds) {
     els.status.textContent = 'showing venues with a map location in this area';
   } else if (state.venueState && directoryVenues.some(venue => !venuePoint(venue))) {

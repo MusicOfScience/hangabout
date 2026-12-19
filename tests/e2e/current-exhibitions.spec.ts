@@ -70,3 +70,16 @@ test('an unrecognised exhibition link gives a way back to listings', async ({ pa
   await expect(panel).toBeHidden();
   await expect(page.locator('#resultsList')).toBeInViewport();
 });
+
+test('open today explains a public holiday instead of claiming weekly hours', async ({ page }) => {
+  // Christmas Day 2026 is a Friday; weekly hours say nothing about holiday trading.
+  await page.clock.setSystemTime(new Date('2026-12-25T11:00:00+11:00'));
+  await page.goto('/');
+
+  await page.getByRole('button', { name: 'open today', exact: true }).click();
+  await expect(page.locator('#status')).toContainText('public holiday');
+  await expect(page.locator('#event-australian-tapestry-workshop-kate-derum-irene-davies-2026')).toHaveCount(0);
+
+  await page.getByRole('button', { name: 'everything', exact: true }).click();
+  await expect(page.locator('#event-australian-tapestry-workshop-kate-derum-irene-davies-2026')).toBeVisible();
+});

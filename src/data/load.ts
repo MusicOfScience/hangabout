@@ -70,7 +70,7 @@ export function loadDataset(): Dataset {
     // Keep historical hours as evidence, but stop using them for live open/closed
     // claims once the venue's verification deadline has passed.
     if (withCoordinates.hoursVerified && !venueHoursAreFresh(withCoordinates)) {
-      return { ...withCoordinates, hoursVerified: false } satisfies Venue;
+      return { ...withCoordinates, hoursVerified: false, hoursStale: true } satisfies Venue;
     }
     return withCoordinates;
   });
