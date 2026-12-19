@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { matchesStudioQuery, studioMonthlyAmount } from '../../src/studio-search';
-import { datePartsInTimeZone, isVenueOpenNow } from '../../src/time';
+import { datePartsInTimeZone, formatDateRange, isAustralianPublicHoliday, isVenueOpenNow, isVenueOpenToday } from '../../src/time';
 import { venuePoint } from '../../src/geo';
 import type { MakeResource, Venue } from '../../src/types';
 
@@ -36,5 +36,31 @@ test.describe('national and studio data contracts', () => {
     };
     expect(isVenueOpenNow(venue, new Date('2026-01-02T00:30:00Z'))).toBe(true);
     expect(venuePoint(venue)).toEqual([-34.9285, 138.6007]);
+  });
+
+  test('weekly hours never claim a venue is open on a public holiday', () => {
+    const venue: Venue = {
+      id: 'fixture-melbourne', name: 'Fixture Melbourne', kind: 'independent', suburb: 'Melbourne', address: '1 Test Street',
+      stateCode: 'VIC', countryCode: 'AU', timeZone: 'Australia/Melbourne', hoursVerified: true,
+      hours: { '0': [600, 1020], '1': [600, 1020], '2': [600, 1020], '3': [600, 1020], '4': [600, 1020], '5': [600, 1020], '6': [600, 1020] },
+      website: 'https://fixture.example.org',
+    };
+    // Friday 25 December 2026, 11:00 in Melbourne.
+    expect(isVenueOpenNow(venue, new Date('2026-12-25T00:00:00Z'))).toBe(false);
+    expect(isVenueOpenToday(venue, new Date('2026-12-25T00:00:00Z'))).toBe(false);
+    // Boxing Day falls on Saturday, so Monday 28 December is a substitute holiday.
+    expect(isAustralianPublicHoliday('2026-12-28')).toBe(true);
+    // Good Friday 2027 is 26 March.
+    expect(isAustralianPublicHoliday('2027-03-26')).toBe(true);
+    expect(isAustralianPublicHoliday('2027-03-29')).toBe(true);
+    // An ordinary Tuesday keeps answering from verified weekly hours.
+    expect(isAustralianPublicHoliday('2026-12-22')).toBe(false);
+    expect(isVenueOpenNow(venue, new Date('2026-12-22T00:00:00Z'))).toBe(true);
+  });
+
+  test('date ranges outside the current year name their year', () => {
+    expect(formatDateRange('2027-02-05', '2027-02-27', false, '2026-12-19')).toBe('5 Feb 2027 — 27 Feb 2027');
+    expect(formatDateRange('2026-12-03', '2026-12-19', false, '2026-12-19')).toBe('3 Dec — 19 Dec');
+    expect(formatDateRange('2026-11-06', '2027-02', false, '2026-12-19')).toBe('6 Nov 2026 — Feb 2027');
   });
 });

@@ -67,9 +67,73 @@ export function isEventUpcoming(event: Event, iso = todayMelbourne()): boolean {
   return exhibitionEndBoundary(event.endDate) >= iso;
 }
 
+function weekdayOfIso(iso: string): number {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y!, m! - 1, d!)).getUTCDay();
+}
+
+/** Gregorian Easter Sunday (anonymous Gregorian algorithm). */
+function easterSunday(year: number): string {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = ((h + l - 7 * m + 114) % 31) + 1;
+  return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+const holidayCache = new Map<number, Set<string>>();
+
+/**
+ * Days on which regular weekly hours cannot answer "open now/today".
+ *
+ * Weekly hours in the catalogue never describe public-holiday trading, so on these
+ * days an open claim would be inferred rather than sourced. The set is deliberately
+ * broad: holidays observed nationally or in most jurisdictions, the Easter weekend and
+ * the Monday/Tuesday substitute days some jurisdictions add when a fixed holiday falls
+ * on a weekend. Over-inclusion degrades a claim to unknown; under-inclusion would
+ * invent one, so the asymmetry is intentional.
+ */
+export function australianHolidayDates(year: number): Set<string> {
+  const cached = holidayCache.get(year);
+  if (cached) return cached;
+  const days = new Set<string>();
+  const fixed = [`${year}-01-01`, `${year}-01-26`, `${year}-04-25`, `${year}-12-25`, `${year}-12-26`];
+  for (const iso of fixed) days.add(iso);
+  for (const iso of [`${year}-01-01`, `${year}-01-26`]) {
+    const weekday = weekdayOfIso(iso);
+    if (weekday === 6) days.add(addDays(iso, 2));
+    if (weekday === 0) days.add(addDays(iso, 1));
+  }
+  // Christmas and Boxing Day substitutes: whichever of the two lands on a weekend
+  // moves to the next free weekday (Mon and/or Tue).
+  const christmasWeekday = weekdayOfIso(`${year}-12-25`);
+  if (christmasWeekday === 5) days.add(`${year}-12-28`); // Boxing Day on Saturday
+  if (christmasWeekday === 6) { days.add(`${year}-12-27`); days.add(`${year}-12-28`); }
+  if (christmasWeekday === 0) days.add(`${year}-12-27`);
+  const easter = easterSunday(year);
+  for (const offset of [-2, -1, 0, 1]) days.add(addDays(easter, offset));
+  holidayCache.set(year, days);
+  return days;
+}
+
+export function isAustralianPublicHoliday(iso: string): boolean {
+  return australianHolidayDates(Number(iso.slice(0, 4))).has(iso);
+}
+
 export function isVenueOpenNow(venue: Venue, nowDate = new Date()): boolean {
   if (!venue.hoursVerified || !venue.hours) return false;
   const now = datePartsInTimeZone(nowDate, venue.timeZone ?? DEFAULT_TIME_ZONE);
+  if (isAustralianPublicHoliday(now.iso)) return false;
   const day = weekdayIndex[now.weekday];
   if (day == null) return false;
   const hours = venue.hours[String(day)];
@@ -80,7 +144,9 @@ export function isVenueOpenNow(venue: Venue, nowDate = new Date()): boolean {
 
 export function isVenueOpenToday(venue: Venue, nowDate = new Date()): boolean {
   if (!venue.hoursVerified || !venue.hours) return false;
-  const day = weekdayIndex[datePartsInTimeZone(nowDate, venue.timeZone ?? DEFAULT_TIME_ZONE).weekday];
+  const local = datePartsInTimeZone(nowDate, venue.timeZone ?? DEFAULT_TIME_ZONE);
+  if (isAustralianPublicHoliday(local.iso)) return false;
+  const day = weekdayIndex[local.weekday];
   return day != null && Boolean(venue.hours[String(day)]);
 }
 
@@ -114,16 +180,24 @@ export function intersectsThisWeekend(event: Event, timeZone = DEFAULT_TIME_ZONE
   return event.startDate <= sunday && exhibitionEndBoundary(event.endDate) >= saturday;
 }
 
-export function formatDateRange(start: string, end: string, includeYear = false): string {
+export function formatDateRange(
+  start: string,
+  end: string,
+  includeYear = false,
+  today = todayMelbourne(),
+): string {
   const parse = (iso: string) => {
     const [year, month, day = 1] = iso.split('-').map(Number);
     return new Date(Date.UTC(year!, month! - 1, day!));
   };
   const crossesYear = start.slice(0, 4) !== end.slice(0, 4);
+  // "5 Feb — 27 Feb" read in December is ambiguous; name the year whenever the
+  // range is not wholly in the reader's current year.
+  const outsideCurrentYear = start.slice(0, 4) !== today.slice(0, 4);
   const fmt = new Intl.DateTimeFormat('en-AU', {
     day: 'numeric',
     month: 'short',
-    year: includeYear || crossesYear ? 'numeric' : undefined,
+    year: includeYear || crossesYear || outsideCurrentYear ? 'numeric' : undefined,
     timeZone: 'UTC',
   });
   if (isMonthPrecision(end)) {

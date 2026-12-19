@@ -2,6 +2,16 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Opening-hours claims, dates and counts, 19 December 2026
+
+**Open now** and **open today** no longer answer from weekly hours on Australian public holidays. Weekly hours never describe holiday trading, so Christmas Day, Boxing Day, New Year's Day, Australia Day, the Easter weekend, Anzac Day and weekend substitute days now count as unknown. The set is deliberately broad: an extra day degrades a claim to unknown, while a missing day would invent one. State-only holidays such as the King's Birthday are not yet modelled.
+
+When either filter leaves current shows out, the status line now says why: a public holiday, venue hours past their 90-day recheck, or no published hours. On 19 December 2026 only 13 of the 43 venues with verified hours were inside the 90-day window, so these filters left most current shows out without explanation.
+
+Date ranges that are not wholly in the reader's current year now name the year, so a February show read in December no longer appears as "5 Feb — 27 Feb". The footer's listing count now excludes ended shows that are still within the verification window (it read 83 when 60 were current or upcoming). The development dependencies are pinned to the locked major versions instead of `latest`, so a fresh `npm install` cannot move TypeScript or Vite to a new major release.
+
+The venue-hours recheck queue itself is unchanged: 49 venue records were past the 90-day review on 19 December. Reverifying them against first-party pages is the data task that restores these filters.
+
 ## Visit planning and openings, 30 November 2026
 
 The state filter now applies to timed events as well as exhibition listings. Exhibition details open directions to the published visitor address. Timed events show venue directions when they have no separate location note. The empty programme links to Art Guide Australia and offers Charles Lai's calendar in Victoria or the national view.

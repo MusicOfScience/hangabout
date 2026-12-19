@@ -24,6 +24,8 @@ export interface Venue {
   localityPoint?: [number, number];
   hours?: Hours;
   hoursVerified?: boolean;
+  /** Set at load time when verified hours have passed their review deadline. */
+  hoursStale?: boolean;
   hoursSourceUrl?: string;
   hoursNote?: string;
   focus?: string[];
