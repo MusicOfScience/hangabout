@@ -8,7 +8,7 @@ import { initialiseOpportunities, opportunitiesPanel } from './opportunity-view'
 import { loadDataset } from './data/load';
 import { state } from './state';
 import type { Dataset, Event, MakeResource, Mode, QuickFilter, Venue } from './types';
-import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isAustralianPublicHoliday, isEventCurrent, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
+import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isAustralianPublicHoliday, isEventCurrent, isVenueClosedForBreak, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
 import { haversine, MELBOURNE, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
 import { googleCrawlUrl, googleDirectionsUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
@@ -549,6 +549,7 @@ function isListingLive(event: Event): boolean {
 function openHoursNote(): string {
   if (state.quick !== 'open' && state.quick !== 'today') return '';
   let holiday = 0;
+  let onBreak = 0;
   let staleHours = 0;
   let unknownHours = 0;
   // Same search, state, space and area filters as the list, without the hours test.
@@ -559,9 +560,11 @@ function openHoursNote(): string {
     if (!isEventCurrent(event, localToday)) continue;
     if (venue.hoursStale) staleHours += 1;
     else if (!venue.hoursVerified || !venue.hours) unknownHours += 1;
+    else if (isVenueClosedForBreak(venue, localToday)) onBreak += 1;
     else if (isAustralianPublicHoliday(localToday)) holiday += 1;
   }
   const parts: string[] = [];
+  if (onBreak) parts.push(`${onBreak} current ${onBreak === 1 ? 'show is' : 'shows are'} at venues closed for a published break`);
   if (holiday) parts.push('public holiday: regular hours may not apply, so check with the venue');
   if (staleHours) parts.push(`${staleHours} current ${staleHours === 1 ? 'show is' : 'shows are'} left out until ${staleHours === 1 ? 'its venue’s' : 'their venues’'} hours are rechecked`);
   if (unknownHours) parts.push(`${unknownHours} more ${unknownHours === 1 ? 'has' : 'have'} no published hours on record`);
@@ -698,6 +701,23 @@ function clearAreaDiscovery() {
   els.liveAreaResults.innerHTML = '';
 }
 
+/** A published break that is on now or starts within a fortnight, as one plain line. */
+function closureLine(venue: Venue, today: string): string {
+  const soon = new Date(`${today}T00:00:00Z`);
+  soon.setUTCDate(soon.getUTCDate() + 14);
+  const horizon = soon.toISOString().slice(0, 10);
+  const closure = venue.closures?.find(item => item.end >= today && item.start <= horizon);
+  if (!closure) return '';
+  const fmt = (iso: string) => new Intl.DateTimeFormat('en-AU', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+    .format(new Date(`${iso}T00:00:00Z`));
+  const reopen = new Date(`${closure.end}T00:00:00Z`);
+  reopen.setUTCDate(reopen.getUTCDate() + 1);
+  const text = closure.start <= today
+    ? `closed for a break · reopens ${fmt(reopen.toISOString().slice(0, 10))}`
+    : `closed ${fmt(closure.start)} – ${fmt(closure.end)}`;
+  return `<p class="venue-closure"><a href="${safeUrl(closure.sourceUrl)}" target="_blank" rel="noopener">${esc(text)} ↗</a></p>`;
+}
+
 function venueCard(group: VenueEventGroup): string {
   const { venue, events } = group;
   const today = todayInTimeZone(venue.timeZone ?? DEFAULT_TIME_ZONE);
@@ -710,6 +730,7 @@ function venueCard(group: VenueEventGroup): string {
         <div>
           <h3>${esc(venue.name)}</h3>
           <p class="venue-line">${esc(venue.suburb)}${distance ? ` · ${distance}` : ''}</p>
+          ${closureLine(venue, today)}
         </div>
         <span class="venue-show-count">${events.length} ${events.length === 1 ? 'exhibition' : 'exhibitions'}</span>
       </header>

@@ -130,10 +130,15 @@ export function isAustralianPublicHoliday(iso: string): boolean {
   return australianHolidayDates(Number(iso.slice(0, 4))).has(iso);
 }
 
+/** True when a published temporary closure covers this local date. */
+export function isVenueClosedForBreak(venue: Pick<Venue, 'closures'>, iso: string): boolean {
+  return Boolean(venue.closures?.some(closure => closure.start <= iso && iso <= closure.end));
+}
+
 export function isVenueOpenNow(venue: Venue, nowDate = new Date()): boolean {
   if (!venue.hoursVerified || !venue.hours) return false;
   const now = datePartsInTimeZone(nowDate, venue.timeZone ?? DEFAULT_TIME_ZONE);
-  if (isAustralianPublicHoliday(now.iso)) return false;
+  if (isAustralianPublicHoliday(now.iso) || isVenueClosedForBreak(venue, now.iso)) return false;
   const day = weekdayIndex[now.weekday];
   if (day == null) return false;
   const hours = venue.hours[String(day)];
@@ -145,7 +150,7 @@ export function isVenueOpenNow(venue: Venue, nowDate = new Date()): boolean {
 export function isVenueOpenToday(venue: Venue, nowDate = new Date()): boolean {
   if (!venue.hoursVerified || !venue.hours) return false;
   const local = datePartsInTimeZone(nowDate, venue.timeZone ?? DEFAULT_TIME_ZONE);
-  if (isAustralianPublicHoliday(local.iso)) return false;
+  if (isAustralianPublicHoliday(local.iso) || isVenueClosedForBreak(venue, local.iso)) return false;
   const day = weekdayIndex[local.weekday];
   return day != null && Boolean(venue.hours[String(day)]);
 }

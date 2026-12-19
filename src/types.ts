@@ -24,6 +24,11 @@ export interface Venue {
   localityPoint?: [number, number];
   hours?: Hours;
   hoursVerified?: boolean;
+  /**
+   * Published temporary closures (summer breaks, building works), inclusive local
+   * dates. Weekly hours never answer "open" inside one.
+   */
+  closures?: Array<{ start: string; end: string; sourceUrl: string; quote: string }>;
   /** Set at load time when verified hours have passed their review deadline. */
   hoursStale?: boolean;
   hoursSourceUrl?: string;

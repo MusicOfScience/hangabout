@@ -62,6 +62,14 @@ def validate_hours(venue: dict):
     if venue.get("hoursVerified"):
         require(bool(hours), f"{venue['id']}: verified hours cannot be empty")
         require(valid_url(venue.get("hoursSourceUrl", "")), f"{venue['id']}: verified hours need a source URL")
+    closures = venue.get("closures", [])
+    require(isinstance(closures, list), f"{venue['id']}: closures must be a list")
+    for closure in closures:
+        start = valid_date(closure.get("start"), venue["id"])
+        end = valid_date(closure.get("end"), venue["id"])
+        require(start <= end, f"{venue['id']}: closure starts after it ends")
+        require(valid_url(closure.get("sourceUrl", "")), f"{venue['id']}: closure needs a source URL")
+        require(str(closure.get("quote", "")).strip(), f"{venue['id']}: closure needs the source wording")
 
 def validate_venue(venue: dict):
     context = venue.get("id", "<venue>")

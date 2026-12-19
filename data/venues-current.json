@@ -7,15 +7,35 @@
     "address": "210 Gertrude Street, Fitzroy VIC 3065",
     "website": "https://www.australianprintworkshop.com/",
     "hours": {
-      "2": [600, 1020],
-      "3": [600, 1020],
-      "4": [600, 1020],
-      "5": [600, 1020],
-      "6": [600, 1020]
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
     },
     "hoursVerified": true,
     "hoursSourceUrl": "https://www.australianprintworkshop.com/about/visit-us",
-    "focus": ["printmaking", "contemporary Australian printmaking", "artist workshop", "gallery"],
+    "focus": [
+      "printmaking",
+      "contemporary Australian printmaking",
+      "artist workshop",
+      "gallery"
+    ],
     "artistPathways": [],
     "access": {
       "level": "full",
@@ -40,13 +60,28 @@
     "address": "262-266 Park Street, South Melbourne VIC 3205",
     "website": "https://www.austapestry.com.au/",
     "hours": {
-      "4": [600, 1020],
-      "5": [600, 1020],
-      "6": [600, 1020]
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
     },
     "hoursVerified": true,
     "hoursSourceUrl": "https://www.austapestry.com.au/contact",
-    "focus": ["tapestry", "textile art", "weaving", "contemporary art", "gallery"],
+    "focus": [
+      "tapestry",
+      "textile art",
+      "weaving",
+      "contemporary art",
+      "gallery"
+    ],
     "artistPathways": [],
     "access": {
       "level": "partial",
@@ -142,13 +177,37 @@
     "addressSourceUrl": "https://tolarnogalleries.com/contact/",
     "addressLastVerified": "2026-11-29",
     "programmeUrl": "https://tolarnogalleries.com/exhibitions/",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-19",
     "countryCode": "AU",
     "stateCode": "VIC",
     "locality": "Melbourne",
     "postcode": "3000",
     "region": "Melbourne",
-    "timeZone": "Australia/Melbourne"
+    "timeZone": "Australia/Melbourne",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        780,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://tolarnogalleries.com/"
   },
   {
     "id": "roslyn-oxley9-gallery",
@@ -1102,5 +1161,813 @@
     "hoursVerified": true,
     "hoursSourceUrl": "https://www.magnt.net.au/magnt",
     "hoursNote": "Closed New Year's Day, Good Friday and Christmas Day."
+  },
+  {
+    "id": "pgav-art-gallery-swan-hill",
+    "name": "Swan Hill Regional Art Gallery",
+    "kind": "municipal",
+    "suburb": "Swan Hill",
+    "address": "Horseshoe Bend, Swan Hill VIC 3585",
+    "website": "https://www.swanhillregionalartgallery.com.au/",
+    "sourceUrl": "https://www.swanhillregionalartgallery.com.au/WhatsOn/Exhibitions.aspx",
+    "programmeUrl": "https://www.swanhillregionalartgallery.com.au/WhatsOn/Exhibitions.aspx",
+    "addressSourceUrl": "https://www.swanhillregionalartgallery.com.au/",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Swan Hill",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3585",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.swanhillregionalartgallery.com.au/",
+    "hoursNote": "Public holidays 10am–4pm; closed Christmas Day, Boxing Day and Good Friday."
+  },
+  {
+    "id": "pgav-benalla-art-gallery",
+    "name": "Benalla Art Gallery (pop-up)",
+    "kind": "municipal",
+    "suburb": "Benalla",
+    "address": "75 Bridge Street East, Benalla VIC 3672",
+    "website": "https://benallaartgallery.com.au/",
+    "sourceUrl": "https://benallaartgallery.com.au/exhibitions",
+    "programmeUrl": "https://benallaartgallery.com.au/exhibitions",
+    "addressSourceUrl": "https://benallaartgallery.com.au/",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Benalla",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3672",
+    "hours": {
+      "0": [
+        600,
+        990
+      ],
+      "1": [
+        600,
+        990
+      ],
+      "3": [
+        600,
+        990
+      ],
+      "4": [
+        600,
+        990
+      ],
+      "5": [
+        600,
+        990
+      ],
+      "6": [
+        600,
+        990
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://benallaartgallery.com.au/exhibitions",
+    "hoursNote": "Seasonal hours: Sep–Feb 10am–5pm, Mar–Aug 10am–4.30pm; closed Tuesdays. Recorded to 4.30pm year-round. The main gallery is closed for redevelopment."
+  },
+  {
+    "id": "pgav-bendigo-art-gallery",
+    "name": "Bendigo Art Gallery",
+    "kind": "municipal",
+    "suburb": "Bendigo",
+    "address": "42 View Street, Bendigo VIC 3550",
+    "website": "https://www.bendigoregion.com.au/bendigo-art-gallery",
+    "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/exhibitions",
+    "programmeUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/exhibitions",
+    "addressSourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/exhibitions/the-peoples-gallery",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Bendigo",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3550",
+    "hoursNote": "Closed for a major building redevelopment; no reopening date published."
+  },
+  {
+    "id": "pgav-geelong-gallery",
+    "name": "Geelong Gallery",
+    "kind": "independent",
+    "suburb": "Geelong",
+    "address": "55 Little Malop Street, Geelong VIC 3220",
+    "website": "https://www.geelonggallery.org.au/",
+    "sourceUrl": "https://geelonggallery.org.au/whats-on",
+    "programmeUrl": "https://geelonggallery.org.au/whats-on",
+    "addressSourceUrl": "https://www.geelonggallery.org.au/visit",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Geelong",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3220",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.geelonggallery.org.au/visit",
+    "hoursNote": "Closed Good Friday and Christmas Day."
+  },
+  {
+    "id": "pgav-hamilton-gallery",
+    "name": "Hamilton Gallery",
+    "kind": "municipal",
+    "suburb": "Hamilton",
+    "address": "107 Brown Street, Hamilton VIC 3300",
+    "website": "https://www.hamiltongallery.org/",
+    "sourceUrl": "https://www.hamiltongallery.org/events",
+    "programmeUrl": "https://www.hamiltongallery.org/events",
+    "addressSourceUrl": "https://www.hamiltongallery.org/visit",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Hamilton",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3300",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        840
+      ],
+      "0": [
+        600,
+        840
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.hamiltongallery.org/visit",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-28",
+        "sourceUrl": "https://www.hamiltongallery.org/visit",
+        "quote": "25 December - 28 December CLOSED"
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://www.hamiltongallery.org/visit",
+        "quote": "New Year's Day - CLOSED"
+      }
+    ]
+  },
+  {
+    "id": "pgav-horsham-regional-art-gallery",
+    "name": "Horsham Regional Art Gallery",
+    "kind": "municipal",
+    "suburb": "Horsham",
+    "address": "Horsham Town Hall, 71 Pynsent Street, Horsham VIC 3400",
+    "website": "https://www.horshamtownhall.com.au/gallery",
+    "sourceUrl": "https://www.horshamtownhall.com.au/gallery",
+    "programmeUrl": "https://www.horshamtownhall.com.au/gallery",
+    "addressSourceUrl": "https://www.horshamtownhall.com.au/gallery",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Horsham",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3400",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.horshamtownhall.com.au/gallery",
+    "hoursNote": "The gallery page also gives a through-entry from 80 Wilson Street."
+  },
+  {
+    "id": "pgav-hyphen-wodonga",
+    "name": "Hyphen — Wodonga Library Gallery",
+    "kind": "municipal",
+    "suburb": "Wodonga",
+    "address": "126 Hovell Street, Wodonga VIC 3690",
+    "website": "https://www.hyphenwodonga.com.au/",
+    "sourceUrl": "https://www.hyphenwodonga.com.au/Exhibitions",
+    "programmeUrl": "https://www.hyphenwodonga.com.au/Exhibitions",
+    "addressSourceUrl": "https://www.hyphenwodonga.com.au/About",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Wodonga",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3690",
+    "hours": {
+      "1": [
+        600,
+        1080
+      ],
+      "2": [
+        600,
+        1080
+      ],
+      "3": [
+        600,
+        1080
+      ],
+      "4": [
+        600,
+        1080
+      ],
+      "5": [
+        600,
+        1080
+      ],
+      "6": [
+        600,
+        900
+      ],
+      "0": [
+        600,
+        900
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.hyphenwodonga.com.au/About"
+  },
+  {
+    "id": "pgav-mildura-arts-centre",
+    "name": "Mildura Arts Centre",
+    "kind": "municipal",
+    "suburb": "Mildura",
+    "address": "199 Cureton Avenue, Mildura VIC 3500",
+    "website": "https://www.milduraartscentre.com.au/",
+    "sourceUrl": "https://mildura.vic.gov.au/Explore/Mildura-Arts-Centre/Gallery",
+    "programmeUrl": "https://mildura.vic.gov.au/Explore/Mildura-Arts-Centre/Gallery",
+    "addressSourceUrl": "https://www.mildura.vic.gov.au/Explore/Mildura-Arts-Centre/MAC-Location-and-Opening-Hours",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Mildura",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3500",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.mildura.vic.gov.au/Explore/Mildura-Arts-Centre/MAC-Location-and-Opening-Hours",
+    "hoursNote": "Arts Centre hours. Closed Good Friday and Christmas Day; 1pm–4pm Anzac Day."
+  },
+  {
+    "id": "pgav-shepparton-art-museum",
+    "name": "Shepparton Art Museum (SAM)",
+    "kind": "municipal",
+    "suburb": "Shepparton",
+    "address": "530 Wyndham Street, Shepparton VIC 3630",
+    "website": "https://sheppartonartmuseum.com.au/",
+    "sourceUrl": "https://sheppartonartmuseum.com.au/whats-on/now-showing/",
+    "programmeUrl": "https://sheppartonartmuseum.com.au/whats-on/now-showing/",
+    "addressSourceUrl": "https://sheppartonartmuseum.com.au/your-visit/planning-your-visit/",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Shepparton",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3630",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://sheppartonartmuseum.com.au/your-visit/planning-your-visit/",
+    "hoursNote": "Closed Tuesdays, except open Tuesday 29 December. Closed Christmas Day, Boxing Day and New Year's Day."
+  },
+  {
+    "id": "pgav-wangaratta-art-gallery",
+    "name": "Wangaratta Art Gallery",
+    "kind": "municipal",
+    "suburb": "Wangaratta",
+    "address": "56 Ovens Street, Wangaratta VIC 3677",
+    "website": "https://www.wangarattaartgallery.com.au/",
+    "sourceUrl": "https://www.wangarattaartgallery.com.au/Exhibitions/Current-Exhibitions",
+    "programmeUrl": "https://www.wangarattaartgallery.com.au/Exhibitions/Current-Exhibitions",
+    "addressSourceUrl": "https://wangarattaartgallery.com.au/About-Us",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Wangaratta",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3677",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.wangarattaartgallery.com.au/",
+    "hoursNote": "Closed on public holidays and for exhibition changeovers."
+  },
+  {
+    "id": "pgav-warrnambool-art-gallery",
+    "name": "Warrnambool Art Gallery",
+    "kind": "municipal",
+    "suburb": "Warrnambool",
+    "address": "26 Liebig Street, Warrnambool VIC 3280",
+    "website": "https://www.thewag.com.au/",
+    "sourceUrl": "https://www.thewag.com.au/exhibitions",
+    "programmeUrl": "https://www.thewag.com.au/exhibitions",
+    "addressSourceUrl": "https://www.thewag.com.au/location-hours-and-admission",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Warrnambool",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3280",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        900
+      ],
+      "0": [
+        600,
+        900
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.thewag.com.au/location-hours-and-admission"
+  },
+  {
+    "id": "pgav-wama-foundation",
+    "name": "WAMA — Wildlife Art Museum of Australia",
+    "kind": "independent",
+    "suburb": "Halls Gap",
+    "address": "4000 Ararat-Halls Gap Road, Halls Gap VIC 3381",
+    "website": "https://wama.au/",
+    "sourceUrl": "https://wama.au/whats-on/",
+    "programmeUrl": "https://wama.au/whats-on/",
+    "addressSourceUrl": "https://wama.au/visit/",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Halls Gap",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3381",
+    "hours": {
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://wama.au/visit/",
+    "hoursNote": "Closed on all public holidays and Catastrophic Fire Days. General entry is ticketed."
+  },
+  {
+    "id": "pgav-walker-street-gallery",
+    "name": "Walker Street Gallery and Arts Centre",
+    "kind": "municipal",
+    "suburb": "Dandenong",
+    "address": "Corner of Walker and Robinson Streets, Dandenong VIC",
+    "website": "https://www.greaterdandenong.vic.gov.au/walker-street-gallery",
+    "sourceUrl": "https://greaterdandenong.vic.gov.au/arts-and-culture/exhibitions",
+    "programmeUrl": "https://greaterdandenong.vic.gov.au/arts-and-culture/exhibitions",
+    "addressSourceUrl": "https://www.greaterdandenong.vic.gov.au/walker-street-gallery",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Dandenong",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne",
+    "hours": {
+      "3": [
+        660,
+        900
+      ],
+      "4": [
+        660,
+        900
+      ],
+      "5": [
+        660,
+        900
+      ],
+      "6": [
+        660,
+        900
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.greaterdandenong.vic.gov.au/walker-street-gallery",
+    "closures": [
+      {
+        "start": "2026-12-20",
+        "end": "2027-01-12",
+        "sourceUrl": "https://www.greaterdandenong.vic.gov.au/walker-street-gallery",
+        "quote": "Walker Street Gallery and Arts Centre will close 3pm on Saturday 19 December and reopen on Wednesday 13 January 2027."
+      }
+    ]
+  },
+  {
+    "id": "pgav-bunjil-place-gallery",
+    "name": "Bunjil Place Gallery",
+    "kind": "municipal",
+    "suburb": "Narre Warren",
+    "address": "2 Patrick Northeast Drive, Narre Warren VIC 3805",
+    "website": "https://www.bunjilplace.com.au/",
+    "sourceUrl": "https://www.bunjilplace.com.au/events?event_tags%5B135%5D=135",
+    "programmeUrl": "https://www.bunjilplace.com.au/events?event_tags%5B135%5D=135",
+    "addressSourceUrl": "https://www.bunjilplace.com.au/visit-explore/contact-and-hours",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Narre Warren",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3805",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.bunjilplace.com.au/visit-explore/contact-and-hours",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-28",
+        "sourceUrl": "https://www.bunjilplace.com.au/visit-explore/contact-and-hours",
+        "quote": "Gallery: 25/12-28/12: closed"
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://www.bunjilplace.com.au/visit-explore/contact-and-hours",
+        "quote": "1/1: closed"
+      }
+    ]
+  },
+  {
+    "id": "pgav-burrinja-gallery",
+    "name": "Burrinja",
+    "kind": "independent",
+    "suburb": "Upwey",
+    "address": "351 Glenfern Road, Upwey VIC 3158",
+    "website": "https://www.burrinja.org.au/",
+    "sourceUrl": "https://www.burrinja.org.au/whats-on",
+    "programmeUrl": "https://www.burrinja.org.au/whats-on",
+    "addressSourceUrl": "https://www.burrinja.org.au/contact",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Upwey",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3158",
+    "hours": {
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.burrinja.org.au/contact",
+    "closures": [
+      {
+        "start": "2026-12-19",
+        "end": "2027-01-12",
+        "sourceUrl": "https://www.burrinja.org.au/contact",
+        "quote": "closing from Saturday 19 December ... reopening on Wednesday 13 January"
+      }
+    ]
+  },
+  {
+    "id": "pgav-berninneit-art-gallery",
+    "name": "Berninneit Art Gallery",
+    "kind": "municipal",
+    "suburb": "Cowes",
+    "address": "91-97 Thompson Avenue, Cowes VIC 3922",
+    "website": "https://www.basscoastculturalvenues.com/gallery-venues/berninneit-art-gallery",
+    "sourceUrl": "https://www.basscoastculturalvenues.com/upcoming-art-exhibitions",
+    "programmeUrl": "https://www.basscoastculturalvenues.com/upcoming-art-exhibitions",
+    "addressSourceUrl": "https://www.basscoastculturalvenues.com/gallery-venues/berninneit-art-gallery",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Cowes",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3922",
+    "hours": {
+      "1": [
+        570,
+        1020
+      ],
+      "2": [
+        570,
+        1020
+      ],
+      "3": [
+        570,
+        1020
+      ],
+      "4": [
+        570,
+        1020
+      ],
+      "5": [
+        570,
+        1020
+      ],
+      "6": [
+        600,
+        960
+      ],
+      "0": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.basscoastculturalvenues.com/gallery-venues/berninneit-art-gallery"
+  },
+  {
+    "id": "pgav-art-gallery-ballarat",
+    "name": "Art Gallery of Ballarat — Backspace Gallery",
+    "kind": "municipal",
+    "suburb": "Ballarat",
+    "address": "Backspace Gallery, 43 Mair Street, Ballarat VIC 3350",
+    "website": "https://www.artgalleryofballarat.com.au/",
+    "sourceUrl": "https://www.artgalleryofballarat.com.au/whats-on/",
+    "programmeUrl": "https://www.artgalleryofballarat.com.au/whats-on/",
+    "addressSourceUrl": "https://www.artgalleryofballarat.com.au/whats-on/",
+    "addressLastVerified": "2026-12-19",
+    "lastVerified": "2026-12-19",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Ballarat",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne",
+    "postcode": "3350",
+    "hoursNote": "The main building at 40 Lydiard Street North is closed for building upgrades. Exhibition pages give 10am–5pm daily; no general hours are published."
   }
 ]
