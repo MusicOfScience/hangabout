@@ -194,3 +194,34 @@ test('moving the map discards a late gallery response', async ({ page }) => {
   await expect(page.locator('#liveAreaResults')).not.toContainText('Obsolete fixture gallery');
   await expect(page.locator('#webSuburb')).toHaveText('this map area');
 });
+
+test('a shared location and a dismissed prompt are remembered on return visits', async ({ page, context }) => {
+  await context.grantPermissions(['geolocation'], { origin: 'http://127.0.0.1:4173' });
+  await context.setGeolocation({ latitude: -37.8, longitude: 144.98 });
+  await page.goto('/');
+
+  await page.getByRole('button', { name: 'use my location', exact: true }).click();
+  await expect(page.locator('#sortMode')).toHaveValue('distance');
+
+  await page.reload();
+  await expect(page.locator('#locationPrompt')).toBeHidden();
+  await expect(page.locator('#sortMode')).toHaveValue('distance');
+  await expect(page.locator('#status')).toContainText('your location from earlier');
+
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await expect(page.locator('#locationPrompt')).toBeVisible();
+  await page.getByRole('button', { name: 'not now', exact: true }).click();
+  await page.reload();
+  await expect(page.locator('#locationPrompt')).toBeHidden();
+});
+
+test('the pins button fits Melbourne rather than the whole continent', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Melbourne pins', exact: true }).click();
+  await expect.poll(() => page.evaluate(() => {
+    const { west, east } = window.hangaboutSeeMap!.bounds();
+    return east - west;
+  })).toBeLessThan(3);
+  await expect(page.locator('#webSuburb')).toHaveText('Melbourne');
+});

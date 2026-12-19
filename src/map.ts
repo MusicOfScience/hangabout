@@ -217,6 +217,23 @@ export class SeeMap {
     return [c.lat, c.lng];
   }
 
+  /**
+   * Fit the pins that are useful from where the person is: every mapped venue and
+   * known place within `radiusKm` of `center`, or the nearest few when none are that
+   * close. A continent-wide fit stacks dozens of pins on one city and helps nobody.
+   */
+  fitAround(center: Point, dataset: Dataset, radiusKm = 60, minimum = 6) {
+    const points = [
+      ...dataset.venues.map(mappedVenuePoint).filter((p): p is Point => Boolean(p)),
+      ...dataset.knownPlaces.map(place => [place.lat, place.lng] as Point),
+    ].map(point => ({ point, km: haversine(center, point) }))
+      .sort((a, b) => a.km - b.km);
+    if (!points.length) return;
+    const near = points.filter(item => item.km <= radiusKm);
+    const chosen = (near.length >= minimum ? near : points.slice(0, minimum)).map(item => item.point);
+    this.map.fitBounds(L.latLngBounds([center, ...chosen]), { padding: [20, 20], maxZoom: 14, animate: false });
+  }
+
   fitAll(dataset: Dataset) {
     const points = [
       ...dataset.venues.map(mappedVenuePoint).filter((p): p is Point => Boolean(p)),

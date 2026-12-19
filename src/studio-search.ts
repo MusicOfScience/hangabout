@@ -23,8 +23,11 @@ function searchableText(resource: MakeResource): string {
   ].join(' '));
 }
 
+// "under $150 a week", "under 150 per week" and "under $500/month" all read the same.
+const PRICE_PATTERN = /(?:under|below|less than)\s*(?:a\$|\$)?\s*([\d,]+)\s*(?:(?:a|per|each)\s+)?(hour|day|week|month|year)?/i;
+
 function priceLimit(query: string): { amount: number; period?: string } | null {
-  const match = query.match(/(?:under|below|less than)\s*(?:a\$|\$)?\s*([\d,]+)\s*(hour|day|week|month|year)?/i);
+  const match = query.match(PRICE_PATTERN);
   if (!match) return null;
   return { amount: Number(match[1]!.replaceAll(',', '')), period: match[2]?.toLowerCase() };
 }
@@ -37,11 +40,18 @@ function monthlyAmount(resource: MakeResource): number {
   return Number.POSITIVE_INFINITY;
 }
 
+const MONTHS_PER_PERIOD: Record<string, number> = { week: 12 / 52, month: 1, year: 12 };
+
 function matchesPrice(resource: MakeResource, limit: { amount: number; period?: string }): boolean {
   if (resource.priceAmount == null) return false;
   if (!limit.period || limit.period === resource.pricePeriod) return resource.priceAmount < limit.amount;
-  if (limit.period === 'month') return monthlyAmount(resource) < limit.amount;
-  return false;
+  // Compare rental periods on a common monthly basis, so "under $150 a week" keeps a
+  // studio advertised at $400 a month. Hourly and daily rates are casual hire, not a
+  // long-term rental price, and never convert.
+  const limitMonths = MONTHS_PER_PERIOD[limit.period];
+  const monthly = monthlyAmount(resource);
+  if (limitMonths == null || !Number.isFinite(monthly)) return false;
+  return monthly < limit.amount / limitMonths;
 }
 
 /** Structured, deterministic Make Art query matching. Unknown fields never match a positive claim. */
@@ -50,7 +60,7 @@ export function matchesStudioQuery(resource: MakeResource, query: string): boole
   if (!clean) return true;
   const limit = priceLimit(clean);
   if (limit && !matchesPrice(resource, limit)) return false;
-  const withoutPrice = clean.replace(/(?:under|below|less than)\s*(?:a\$|\$)?\s*[\d,]+\s*(?:hour|day|week|month|year)?/gi, ' ');
+  const withoutPrice = clean.replace(new RegExp(PRICE_PATTERN.source, 'gi'), ' ');
   const text = searchableText(resource);
   return tokens(withoutPrice).every(token => {
     if (token === 'sink') return resource.features?.sink === true || resource.features?.['wash-up'] === true;

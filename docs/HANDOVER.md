@@ -2,6 +2,16 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Location, map fit and studio vacancies, 19 December 2026
+
+**Location.** The app only asks for location from a button press, but browsers (Safari above all) often forget a site's permission between visits, so people were asked again on every open. A shared position is now kept on the device only, rounded to about 100 m, for 12 hours, and a return visit sorts by distance from it without a prompt. "Not now" is remembered too. After 12 hours the position is dropped, and it is refreshed silently only when the browser reports that permission is already granted.
+
+**Map fit.** With no state chosen, the pins button fits the venues and known places within 60 km of the person, or of Melbourne when no location is shared (at least the nearest six). Its label says which: **pins near me** or **Melbourne pins**. Choosing **all Australia** in the state menu still fits the whole catalogue, and **show all pins** inside a state behaves as before.
+
+**Studio vacancies.** "Advertised vacancies" matched only listings whose text began "available now", so River Studios ("available") and the Abbotsford Convent studio ("advertised as available immediately") were left out while their cards read as available. The filter now follows the vacancy record's structured status, excludes waiting lists, enquiry-only and occupied wording, and honours a future `availableFrom`. The data validator rejects an `advertised` status whose text describes a waiting list; Boyd School Studios' record had that contradiction and is now `waitlist`. Price searches now compare weekly and monthly rents on one monthly basis ("under $150 a week" previously dropped every monthly-priced studio). The scheduled refresh clears an old `availableFrom` once the source's wording no longer carries a date.
+
+Open design question: a successful studio refresh that sees the availability but not the price still advances the vacancy's `lastVerified` and keeps the previous price (asserted by `test_successful_refresh_updates_only_explicit_observations`). Per-field verification dates would make the price's age visible.
+
 ## Opening-hours claims, dates and counts, 19 December 2026
 
 **Open now** and **open today** no longer answer from weekly hours on Australian public holidays. Weekly hours never describe holiday trading, so Christmas Day, Boxing Day, New Year's Day, Australia Day, the Easter weekend, Anzac Day and weekend substitute days now count as unknown. The set is deliberately broad: an extra day degrades a claim to unknown, while a missing day would invent one. State-only holidays such as the King's Birthday are not yet modelled.
