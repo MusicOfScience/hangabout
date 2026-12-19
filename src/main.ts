@@ -9,10 +9,10 @@ import { loadDataset } from './data/load';
 import { state } from './state';
 import type { Dataset, Event, MakeResource, Mode, QuickFilter, Venue } from './types';
 import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend, isAustralianPublicHoliday, isEventCurrent, isVenueClosedForBreak, isEventUpcoming, isVenueOpenNow, isVenueOpenToday, melbourneLabel, openingWithin, todayInTimeZone } from './time';
-import { haversine, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
+import { haversine, MELBOURNE, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
 import { googleCrawlUrl, googleDirectionsUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
-import { writeIds } from './storage';
+import { dismissLocationPrompt, forgetLocation, locationPromptAnswered, readRememberedLocation, rememberLocation, writeIds } from './storage';
 import { eventFreshness, hasCurrentAvailability, resourceFreshness } from './freshness';
 import { matchesStudioQuery, studioMonthlyAmount, studioRelevance } from './studio-search';
 import { groupEventsByVenue, type VenueEventGroup } from './venue-cards';
@@ -84,6 +84,7 @@ wire();
 renderSee();
 renderMake();
 applyLocation();
+restoreLocation();
 
 function q<T extends Element>(selector: string): T {
   const element = document.querySelector<T>(selector);
@@ -289,7 +290,7 @@ function wire() {
   q<HTMLSelectElement>('#venueState').addEventListener('change', event => {
     state.venueState = (event.currentTarget as HTMLSelectElement).value;
     q<HTMLDetailsElement>('#galleryDirectory').open = Boolean(state.venueState || state.query.trim());
-    resetSeeArea(!state.venueState);
+    resetSeeArea(state.venueState ? 'none' : 'national');
   });
   els.sort.addEventListener('change', () => {
     state.sort = els.sort.value as typeof state.sort;
@@ -325,11 +326,14 @@ function wire() {
   });
 
   els.clearArea.addEventListener('click', () => resetSeeArea());
-  els.fitMap.addEventListener('click', () => resetSeeArea(!state.venueState));
+  els.fitMap.addEventListener('click', () => resetSeeArea(state.venueState ? 'none' : 'local'));
 
-  els.locate.addEventListener('click', locate);
-  els.locationUse.addEventListener('click', locate);
-  els.locationDismiss.addEventListener('click', () => els.locationPrompt.hidden = true);
+  els.locate.addEventListener('click', () => locate());
+  els.locationUse.addEventListener('click', () => locate());
+  els.locationDismiss.addEventListener('click', () => {
+    els.locationPrompt.hidden = true;
+    dismissLocationPrompt();
+  });
 
   document.querySelector('.web-links')?.addEventListener('click', event => {
     const target = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-web]');
@@ -393,7 +397,7 @@ function wire() {
     renderMake();
   });
   els.makeReset.addEventListener('click', () => { state.makeSuburb = null; renderMake(); });
-  els.makeLocate.addEventListener('click', locate);
+  els.makeLocate.addEventListener('click', () => locate());
 
   els.dialogClose.addEventListener('click', () => els.dialog.close());
   els.dialog.addEventListener('click', event => {
@@ -501,15 +505,23 @@ function renderLinkedExhibition() {
   panel.innerHTML = `${content}<a class="text-link" href="#resultsList">Browse exhibition listings ↓</a>`;
 }
 
-function resetSeeArea(fitNational = false) {
+/**
+ * `national` fits the whole catalogue (choosing "all Australia"); `local` fits the
+ * pins around the person, or around Melbourne when no location is shared ("show all
+ * pins" with no state chosen); `none` fits the current results.
+ */
+function resetSeeArea(fit: 'none' | 'national' | 'local' = 'none') {
   state.areaBounds = null;
   els.clearArea.hidden = true;
   els.searchArea.hidden = true;
   clearAreaDiscovery();
-  if (fitNational) seeMap.fitAll(dataset);
-  renderSee(!fitNational);
+  if (fit === 'national') seeMap.fitAll(dataset);
+  if (fit === 'local') seeMap.fitAround(state.userLocation ?? MELBOURNE, dataset);
+  renderSee(fit === 'none');
 
-  const area = regionByCode.get(state.venueState)?.name ?? (fitNational ? 'Australia' : null);
+  const localArea = state.userLocation ? 'near you' : 'Melbourne';
+  const area = regionByCode.get(state.venueState)?.name
+    ?? (fit === 'national' ? 'Australia' : fit === 'local' ? localArea : null);
   els.webSuburb.textContent = area ?? 'this map area';
   window.dispatchEvent(new CustomEvent('hangabout:see-area-reset', { detail: area }));
 }
@@ -639,6 +651,7 @@ function renderSee(focusMap = false) {
   const approximate = groups.filter(({ venue }) => !mappedVenuePoint(venue) && venuePoint(venue)).length;
   els.mappedCount.textContent = `· ${groups.length} ${groups.length === 1 ? 'venue' : 'venues'} · ${buildingPins} building ${buildingPins === 1 ? 'pin' : 'pins'}${addressPins ? ` · ${addressPins} address ${addressPins === 1 ? 'pin' : 'pins'}` : ''}${approximate ? ` · ${approximate} area-matched spaces` : ''}`;
 
+  els.fitMap.textContent = state.venueState ? 'show all pins' : state.userLocation ? 'pins near me' : 'Melbourne pins';
   const hoursNote = openHoursNote();
   if (state.quick === 'nearby' && !state.userLocation) {
     els.status.textContent = 'location needed for within 5 km';
@@ -832,7 +845,46 @@ function resourceCard(resource: MakeResource): string {
   `;
 }
 
-function locate() {
+/** How long a remembered position is trusted for distance sorting on a return visit. */
+const REMEMBERED_LOCATION_MS = 12 * 60 * 60 * 1000;
+
+function applyUserLocation(point: Point) {
+  state.userLocation = point;
+  els.locationPrompt.hidden = true;
+  seeMap.setUserLocation(point);
+  makeMap.setUserLocation(point);
+}
+
+/**
+ * Browsers (Safari above all) can forget a site's location permission between visits.
+ * Ask only from a button press, remember the answer on this device, and reuse a recent
+ * position instead of prompting again on every open.
+ */
+function restoreLocation() {
+  if (locationPromptAnswered()) els.locationPrompt.hidden = true;
+  const remembered = readRememberedLocation();
+  if (!remembered) return;
+  if (Date.now() - remembered.at > REMEMBERED_LOCATION_MS) {
+    forgetLocation();
+    // Refresh silently only where the browser says no prompt would appear.
+    navigator.permissions?.query({ name: 'geolocation' })
+      .then(status => { if (status.state === 'granted') locate({ quiet: true }); })
+      .catch(() => undefined);
+    return;
+  }
+  applyUserLocation(remembered.point);
+  if (state.mode === 'see' && !locationTarget()) {
+    state.sort = 'distance';
+    els.sort.value = 'distance';
+    renderSee();
+    els.status.textContent = 'sorted by your location from earlier · locate me to update';
+  } else {
+    renderSee();
+    renderMake();
+  }
+}
+
+function locate(options: { quiet?: boolean } = {}) {
   const setStatus = (message: string) => {
     if (state.mode === 'make') els.makeStatus.textContent = message;
     else els.status.textContent = message;
@@ -841,14 +893,12 @@ function locate() {
     setStatus('location is not available in this browser');
     return;
   }
-  setStatus('finding you…');
+  if (!options.quiet) setStatus('finding you…');
   navigator.geolocation.getCurrentPosition(
     position => {
       const point: Point = [position.coords.latitude, position.coords.longitude];
-      state.userLocation = point;
-      els.locationPrompt.hidden = true;
-      seeMap.setUserLocation(point);
-      makeMap.setUserLocation(point);
+      applyUserLocation(point);
+      rememberLocation(point);
       if (state.mode === 'make') {
         state.makeSort = 'distance';
         els.makeSort.value = 'distance';
@@ -862,6 +912,7 @@ function locate() {
       }
     },
     () => {
+      if (options.quiet) return;
       if (state.mode === 'make' && state.makeSort === 'distance') {
         state.makeSort = 'relevance';
         els.makeSort.value = 'relevance';

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import re
 import validate_data_v2 as base
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +26,12 @@ def validate_studio_vacancy(vacancy: dict, premise_ids: set[str]):
     base.require(vacancy.get("sourceType") in base.SOURCE_TYPES, f"{context}: bad sourceType")
     base.require(base.valid_url(vacancy.get("sourceUrl", "")), f"{context}: bad source URL")
     base.valid_date(vacancy.get("lastVerified"), context)
+    if vacancy.get("availabilityStatus") == "advertised":
+        # The UI treats "advertised" as a current vacancy; a waiting list is not one.
+        base.require(
+            re.search(r"wait ?list|mailing list|register interest", str(vacancy.get("availability", "")), re.I) is None,
+            f"{context}: advertised status contradicts its availability text",
+        )
     if vacancy.get("availableFrom"):
         base.valid_date(vacancy["availableFrom"], context)
     if vacancy.get("priceAmount") is not None:

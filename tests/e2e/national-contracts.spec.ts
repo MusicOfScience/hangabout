@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { matchesStudioQuery, studioMonthlyAmount } from '../../src/studio-search';
 import { datePartsInTimeZone, formatDateRange, isAustralianPublicHoliday, isVenueClosedForBreak, isVenueOpenNow, isVenueOpenToday } from '../../src/time';
 import { venuePoint } from '../../src/geo';
+import { hasCurrentAvailability } from '../../src/freshness';
 import type { MakeResource, Venue } from '../../src/types';
 
 test.describe('national and studio data contracts', () => {
@@ -81,5 +82,32 @@ test.describe('national and studio data contracts', () => {
     expect(formatDateRange('2027-02-05', '2027-02-27', false, '2026-12-19')).toBe('5 Feb 2027 — 27 Feb 2027');
     expect(formatDateRange('2026-12-03', '2026-12-19', false, '2026-12-19')).toBe('3 Dec — 19 Dec');
     expect(formatDateRange('2026-11-06', '2027-02', false, '2026-12-19')).toBe('6 Nov 2026 — Feb 2027');
+  });
+
+  test('studio vacancies follow the structured status, not one phrase', () => {
+    const base: MakeResource = {
+      id: 'fixture-vacancy', name: 'Fixture Studios', resourceType: 'studio', suburb: 'Brunswick', address: '1 Fixture Street',
+      summary: 'Studios', website: 'https://fixture.example.org', sourceName: 'Fixture', sourceType: 'official', lastVerified: '2026-12-17',
+    };
+    const today = '2026-12-19';
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'advertised', availability: 'available' }, today)).toBe(true);
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'advertised', availability: 'advertised as available immediately; confirm with operator' }, today)).toBe(true);
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'advertised', availability: 'join the vacancy waitlist' }, today)).toBe(false);
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'advertised', availability: 'available from 1 Feb 2027', availableFrom: '2027-02-01' }, today)).toBe(false);
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'occupied', availability: 'available now' }, today)).toBe(false);
+    expect(hasCurrentAvailability({ ...base, availability: 'available now' }, today)).toBe(true);
+    expect(hasCurrentAvailability({ ...base, availabilityStatus: 'advertised', availability: 'available', lastVerified: '2026-11-01' }, today)).toBe(false);
+  });
+
+  test('studio price limits compare weekly and monthly rents on one basis', () => {
+    const studio = (priceAmount: number, pricePeriod: string): MakeResource => ({
+      id: `fixture-${priceAmount}-${pricePeriod}`, name: 'Fixture', resourceType: 'studio', suburb: 'Brunswick', address: '1 Fixture Street',
+      summary: 'Studio', website: 'https://fixture.example.org', sourceName: 'Fixture', sourceType: 'official', lastVerified: '2026-12-17',
+      priceAmount, pricePeriod,
+    });
+    expect(matchesStudioQuery(studio(400, 'month'), 'under $150 a week')).toBe(true);
+    expect(matchesStudioQuery(studio(900, 'month'), 'under $150 per week')).toBe(false);
+    expect(matchesStudioQuery(studio(105, 'week'), 'under $500/month')).toBe(true);
+    expect(matchesStudioQuery(studio(20, 'hour'), 'under $500 month')).toBe(false);
   });
 });

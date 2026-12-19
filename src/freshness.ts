@@ -71,8 +71,18 @@ export function venueHoursAreFresh(
   return freshnessFor({ lastVerified: venue.lastVerified }, 90, today).state === 'current';
 }
 
+const NOT_A_VACANCY = /wait ?list|mailing list|register interest|enquir|occupied|not available|no vacanc/i;
+
 export function hasCurrentAvailability(resource: MakeResource, today = todayMelbourne()): boolean {
   // A historic vacancy is still useful context, but cannot answer "available now".
-  return resourceFreshness(resource, today).state !== 'stale'
-    && /^available now\b/i.test(resource.availability?.trim() ?? '');
+  if (resourceFreshness(resource, today).state === 'stale') return false;
+  const text = resource.availability?.trim() ?? '';
+  if (NOT_A_VACANCY.test(text)) return false;
+  if (resource.availableFrom && resource.availableFrom > today) return false;
+  // The structured vacancy status is the refresh pipeline's answer; the free-text
+  // phrase is only a fallback for records without one. Matching the phrase alone
+  // missed listings worded "available" or "advertised as available immediately".
+  if (resource.availabilityStatus === 'advertised') return true;
+  if (resource.availabilityStatus && resource.availabilityStatus !== 'unknown') return false;
+  return /^available now\b/i.test(text);
 }

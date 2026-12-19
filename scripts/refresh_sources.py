@@ -170,6 +170,11 @@ def apply_results(vacancies: list[dict], results: list[dict]) -> None:
         for key in ("availability", "availabilityStatus", "price", "priceAmount", "pricePeriod"):
             if observed.get(key) is not None:
                 row[key] = observed[key]
+        # A start date belongs to the wording that announced it. Once the source says
+        # "available now", "occupied" or anything else without a date, the old date
+        # would otherwise keep a fresh listing out of "advertised vacancies".
+        if observed.get("availability") is not None and "from" not in observed["availability"]:
+            row.pop("availableFrom", None)
         previous = row.get("lastVerified")
         try:
             age = (date.fromisoformat(result["checkedAt"]) - date.fromisoformat(previous)).days
