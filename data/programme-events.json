@@ -452,5 +452,2229 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/triennial-2026-exhibition-tour/",
     "lastVerified": "2026-12-15"
+  },
+  {
+    "id": "beinart-gallery-opening-reception-antipodes-2027-2027-01-16",
+    "venueId": "beinart-gallery",
+    "exhibitionId": "beinart-gallery-antipodes-2027-2027",
+    "title": "Opening reception: Antipodes 2027",
+    "eventType": "opening",
+    "startDate": "2027-01-16",
+    "startTime": "17:00",
+    "endDate": "2027-01-16",
+    "endTime": "20:00",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jan 16th, 5 - 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-opening-reception-february-2027-exhibitions-richar-2027-02-06",
+    "venueId": "beinart-gallery",
+    "title": "Opening reception: February 2027 exhibitions (Richard Ahnert, Gerlanda di Francia, Beachghost, Kat Young, Wrenn)",
+    "eventType": "opening",
+    "startDate": "2027-02-06",
+    "startTime": "17:00",
+    "endDate": "2027-02-06",
+    "endTime": "20:00",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-opening-reception-march-2027-exhibitions-stephanie-2027-03-06",
+    "venueId": "beinart-gallery",
+    "title": "Opening reception: March 2027 exhibitions (Stéphanie Kilgast, Annie Montgomerie, David Hourigan, Mark Seabrook)",
+    "eventType": "opening",
+    "startDate": "2027-03-06",
+    "startTime": "17:00",
+    "endDate": "2027-03-06",
+    "endTime": "20:00",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mars-gallery-opening-event-miranda-hine-walled-idylls-2027-02-06",
+    "venueId": "mars-gallery",
+    "exhibitionId": "mars-gallery-walled-idylls-2027",
+    "title": "Opening event: Miranda Hine — Walled Idylls",
+    "eventType": "opening",
+    "startDate": "2027-02-06",
+    "startTime": "16:00",
+    "endDate": "2027-02-06",
+    "endTime": "18:00",
+    "people": [
+      {
+        "name": "Miranda Hine",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "MARS Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://marsgallery.com.au/exhibitions/",
+    "sourceDateText": "OPENING EVENT | Saturday 6 February 4-6PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "magnet-galleries-melbourne-summer-salon-closing-drinks-and-raffle-draw-2027-01-17",
+    "venueId": "magnet-galleries-melbourne",
+    "exhibitionId": "magnet-galleries-melbourne-magnet-summer-salon-2026",
+    "title": "Summer Salon closing drinks and raffle draw",
+    "eventType": "other",
+    "startDate": "2027-01-17",
+    "startTime": "15:00",
+    "endDate": "2027-01-17",
+    "endTime": "16:00",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "MAGNET Galleries Melbourne",
+    "sourceType": "official",
+    "sourceUrl": "https://www.magnet.org.au/exhibitions",
+    "sourceDateText": "CLOSING DRINKS AND RAFFLE DRAW: Sunday 17 January 2027, 3 to 4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-pina-coladas-puppets-2027-01-14",
+    "venueId": "acmi",
+    "title": "Pina Coladas & Puppets",
+    "eventType": "other",
+    "startDate": "2027-01-14",
+    "startTime": "18:30",
+    "endDate": "2027-01-14",
+    "endTime": "20:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/pina-coladas-puppets/",
+    "sourceDateText": "6.30-8.00pm Thu 14 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-neuromancer-free-preview-screening-2027-01-19",
+    "venueId": "acmi",
+    "title": "Neuromancer (Free Preview Screening)",
+    "eventType": "screening",
+    "startDate": "2027-01-19",
+    "startTime": "19:00",
+    "endDate": "2027-01-19",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/neuromancer/",
+    "sourceDateText": "7pm Tue 19 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-acmi-relaxed-visits-2027-01-30",
+    "venueId": "acmi",
+    "title": "ACMI Relaxed Visits",
+    "eventType": "tour",
+    "startDate": "2027-01-30",
+    "startTime": "09:00",
+    "endDate": "2027-01-30",
+    "endTime": "10:30",
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-relaxed-visits/",
+    "sourceDateText": "9–10.30am 30 Jan & 27 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-acmi-relaxed-visits-2027-02-27",
+    "venueId": "acmi",
+    "title": "ACMI Relaxed Visits",
+    "eventType": "tour",
+    "startDate": "2027-02-27",
+    "startTime": "09:00",
+    "endDate": "2027-02-27",
+    "endTime": "10:30",
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-relaxed-visits/",
+    "sourceDateText": "9–10.30am 30 Jan & 27 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-lifelike-exhibition-relaxed-visit-2027-02-27",
+    "venueId": "acmi",
+    "exhibitionId": "acmi-lifelike-2026",
+    "title": "Lifelike Exhibition: Relaxed Visit",
+    "eventType": "tour",
+    "startDate": "2027-02-27",
+    "startTime": "09:00",
+    "endDate": "2027-02-27",
+    "endTime": "10:30",
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/lifelike/lifelike-exhibition-relaxed-visit/",
+    "sourceDateText": "9-10.30am Sat 27 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-lifelike-exhibition-auslan-tour-2027-02-27",
+    "venueId": "acmi",
+    "exhibitionId": "acmi-lifelike-2026",
+    "title": "Lifelike Exhibition: Auslan Tour",
+    "eventType": "tour",
+    "startDate": "2027-02-27",
+    "startTime": "10:30",
+    "endDate": "2027-02-27",
+    "endTime": "11:30",
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/lifelike/lifelike-exhibition-auslan-tour/",
+    "sourceDateText": "10.30-11.30am Sat 27 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-acmi-x-screen-industry-works-in-progress-night-2027-02-10",
+    "venueId": "acmi",
+    "title": "ACMI X Screen Industry Works-In-Progress Night",
+    "eventType": "other",
+    "startDate": "2027-02-10",
+    "startTime": "18:00",
+    "endDate": "2027-02-10",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-x-screen-industry-works-in-progress-night/",
+    "sourceDateText": "6pm Wed 10 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-picnic-at-hanging-rock-35mm-print-2027-02-14",
+    "venueId": "acmi",
+    "title": "Picnic at Hanging Rock (35mm Print)",
+    "eventType": "screening",
+    "startDate": "2027-02-14",
+    "startTime": "14:30",
+    "endDate": "2027-02-14",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/picnic-hanging-rock/",
+    "sourceDateText": "2.30pm Sun 14 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-fact-2027-in-conversation-2027-02-16",
+    "venueId": "acmi",
+    "title": "FACT 2027: In Conversation",
+    "eventType": "talk",
+    "startDate": "2027-02-16",
+    "startTime": "18:30",
+    "endDate": "2027-02-16",
+    "people": [
+      {
+        "name": "Ash Mann",
+        "role": "speaker"
+      },
+      {
+        "name": "Indigo Holcombe-James",
+        "role": "speaker"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/fact-2027-in-conversation/",
+    "sourceDateText": "6:30pm Tue 16 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-fact-2027-making-it-work-2027-02-17",
+    "venueId": "acmi",
+    "title": "FACT 2027: Making It Work",
+    "eventType": "workshop",
+    "startDate": "2027-02-17",
+    "startTime": "10:00",
+    "endDate": "2027-02-17",
+    "endTime": "16:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/fact-2027-making-it-work/",
+    "sourceDateText": "10am-4pm Wed 17 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-acmi-experimental-forum-2027-02-17",
+    "venueId": "acmi",
+    "title": "ACMI Experimental Forum",
+    "eventType": "workshop",
+    "startDate": "2027-02-17",
+    "startTime": "18:00",
+    "endDate": "2027-02-17",
+    "endTime": "19:30",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-experimental-forum/",
+    "sourceDateText": "6-7.30pm Wed 17 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery-floor-talk-rick-amor-2027-01-16",
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "exhibitionId": "mcclelland-sculpture-park-gallery-from-frankston-to-the-cities-five-decades-of-painting-by-ric-2026",
+    "title": "Floor Talk – Rick Amor",
+    "eventType": "talk",
+    "startDate": "2027-01-16",
+    "startTime": "11:00",
+    "endDate": "2027-01-16",
+    "people": [
+      {
+        "name": "Suzette Wearne",
+        "role": "curator"
+      }
+    ],
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "McClelland Sculpture Park + Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mcclelland.org.au/events/floor-talk-rick-amor",
+    "sourceDateText": "Saturday 16 January | 11am",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery-ngv-kids-on-tour-at-mcclelland-2027-01-21",
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "title": "NGV Kids on Tour at McClelland",
+    "eventType": "workshop",
+    "startDate": "2027-01-21",
+    "startTime": "10:30",
+    "endDate": "2027-01-22",
+    "endTime": "13:00",
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "McClelland Sculpture Park + Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mcclelland.org.au/events/ngv-kids-on-tour-5",
+    "sourceDateText": "Thursday 21 January 2027 and Friday 22 January 2027, 10:30am – 1pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery-music-at-mcclelland-2027-melba-opera-trust-2027-02-21",
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "title": "Music at McClelland 2027: Melba Opera Trust",
+    "eventType": "performance",
+    "startDate": "2027-02-21",
+    "startTime": "14:30",
+    "endDate": "2027-02-21",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Melba Opera Trust",
+        "role": "artist"
+      }
+    ],
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "McClelland Sculpture Park + Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mcclelland.org.au/events/music-at-mcclelland-2027",
+    "sourceDateText": "SUNDAY 21 FEBRUARY 2:30pm — 4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery-music-at-mcclelland-2027-mindy-meng-wang-2027-03-21",
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "title": "Music at McClelland 2027: Mindy Meng Wang",
+    "eventType": "performance",
+    "startDate": "2027-03-21",
+    "startTime": "14:30",
+    "endDate": "2027-03-21",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Mindy Meng Wang",
+        "role": "artist"
+      }
+    ],
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "McClelland Sculpture Park + Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mcclelland.org.au/events/music-at-mcclelland-2027",
+    "sourceDateText": "SUNDAY 21 MARCH 2:30pm — 4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-curators-floor-talk-gareth-sansom-the-summer-shows-2027-01-16",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "exhibitionId": "mornington-peninsula-regional-gallery-gareth-sansom-muses-and-mischief-2026",
+    "title": "Curators floor talk: Gareth Sansom & the Summer shows",
+    "eventType": "talk",
+    "startDate": "2027-01-16",
+    "startTime": "11:30",
+    "endDate": "2027-01-16",
+    "endTime": "12:30",
+    "people": [
+      {
+        "name": "Rebecca Owens",
+        "role": "curator"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Curators-floor-talk-Gareth-Sansom-the-Summer-shows",
+    "sourceDateText": "Saturday, 16 January 2027 | 11:30 AM to 12:30 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "School Holiday Workshop: Print layer and paint, with Brendan Huntley (ages 8–12)",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "startTime": "10:00",
+    "endDate": "2027-01-18",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Brendan Huntley",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$20",
+    "registration": {
+      "required": true,
+      "status": "open"
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
+    "sourceDateText": "Monday, 18 January 2027 | 10:00 AM - 12:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18-b",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "School Holiday Workshop: Print layer and paint, with Brendan Huntley (ages 13–16)",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "startTime": "13:00",
+    "endDate": "2027-01-18",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Brendan Huntley",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$20",
+    "registration": {
+      "required": true,
+      "status": "open"
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
+    "sourceDateText": "Monday, 18 January 2027 | 01:00 PM - 03:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-01-22",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "MPRG Open Late: Summer Music Sessions",
+    "eventType": "up-late",
+    "startDate": "2027-01-22",
+    "startTime": "18:00",
+    "endDate": "2027-01-22",
+    "endTime": "21:00",
+    "admission": "paid",
+    "price": "$10 + booking fee",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
+    "sourceDateText": "Friday, 22 January 2027 06:00 PM to 09:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-01-29",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "MPRG Open Late: Summer Music Sessions",
+    "eventType": "up-late",
+    "startDate": "2027-01-29",
+    "startTime": "18:00",
+    "endDate": "2027-01-29",
+    "endTime": "21:00",
+    "admission": "paid",
+    "price": "$10 + booking fee",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
+    "sourceDateText": "Friday, 29 January 2027 06:00 PM to 09:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-02-05",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "MPRG Open Late: Summer Music Sessions",
+    "eventType": "up-late",
+    "startDate": "2027-02-05",
+    "startTime": "18:00",
+    "endDate": "2027-02-05",
+    "endTime": "21:00",
+    "admission": "paid",
+    "price": "$10 + booking fee",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
+    "sourceDateText": "Friday, 05 February 2027 06:00 PM to 09:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-02-12",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "MPRG Open Late: Summer Music Sessions",
+    "eventType": "up-late",
+    "startDate": "2027-02-12",
+    "startTime": "18:00",
+    "endDate": "2027-02-12",
+    "endTime": "21:00",
+    "admission": "paid",
+    "price": "$10 + booking fee",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
+    "sourceDateText": "Friday, 12 February 2027 06:00 PM to 09:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-i-m-still-here-gareth-sansom-in-conversation-with-2027-02-06",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "exhibitionId": "mornington-peninsula-regional-gallery-gareth-sansom-muses-and-mischief-2026",
+    "title": "I'm Still Here: Gareth Sansom in conversation with Max Delany",
+    "eventType": "talk",
+    "startDate": "2027-02-06",
+    "startTime": "18:00",
+    "endDate": "2027-02-06",
+    "endTime": "21:00",
+    "people": [
+      {
+        "name": "Gareth Sansom",
+        "role": "artist"
+      },
+      {
+        "name": "Max Delany",
+        "role": "speaker"
+      }
+    ],
+    "admission": "paid",
+    "price": "$90 + booking fee, drinks & canapes included",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Im-Still-Here-Gareth-Sansom-in-conversation-with-Max-Delany",
+    "sourceDateText": "Saturday, 06 February 2027 06:00 PM to 09:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-colour-abstraction-workshop-with-samara-adamson-pi-2027-02-08",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "Colour & Abstraction Workshop with Samara Adamson-Pinczewski",
+    "eventType": "workshop",
+    "startDate": "2027-02-08",
+    "startTime": "10:00",
+    "endDate": "2027-02-08",
+    "endTime": "14:30",
+    "people": [
+      {
+        "name": "Samara Adamson-Pinczewski",
+        "role": "facilitator"
+      },
+      {
+        "name": "Rebecca Owens",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$125 + booking fee, materials & light lunch included",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Colour-Abstraction-Workshop-with-Samara-Adamson-Pinczewskis",
+    "sourceDateText": "Monday, 08 February 2027 10:00 AM to 02:30 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "tarrawarra-museum-of-art-birrarung-film-screening-2027-01-02",
+    "venueId": "tarrawarra-museum-of-art",
+    "title": "Birrarung (film screening)",
+    "eventType": "screening",
+    "startDate": "2027-01-02",
+    "startTime": "14:00",
+    "endDate": "2027-02-20",
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "TarraWarra Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.twma.com.au/events/birrarung/",
+    "sourceDateText": "Saturday 2 January 2027 - Saturday 20 February 2027, every Saturday at 2pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "tarrawarra-museum-of-art-analog-art-club-2027-dynamic-drawing-with-mel-hart-2027-02-05",
+    "venueId": "tarrawarra-museum-of-art",
+    "title": "Analog Art Club 2027: Dynamic Drawing with Mel Hartigan",
+    "eventType": "workshop",
+    "startDate": "2027-02-05",
+    "startTime": "14:00",
+    "endDate": "2027-02-05",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Mel Hartigan",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "TarraWarra Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.twma.com.au/events/analog-art-club/",
+    "sourceDateText": "Friday 5 February 2027 ... First Friday of the month at 2–4 pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "tarrawarra-museum-of-art-light-weight-artists-talks-2027-02-13",
+    "venueId": "tarrawarra-museum-of-art",
+    "exhibitionId": "tarrawarra-museum-of-art-light-weight-2026",
+    "title": "Light Weight Artists' Talks",
+    "eventType": "artist-talk",
+    "startDate": "2027-02-13",
+    "startTime": "14:00",
+    "endDate": "2027-02-13",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Danica Chappell",
+        "role": "artist"
+      },
+      {
+        "name": "Jeremy Eaton",
+        "role": "artist"
+      },
+      {
+        "name": "Natasha Johns-Messenger",
+        "role": "artist"
+      },
+      {
+        "name": "Ross Manning",
+        "role": "artist"
+      },
+      {
+        "name": "Taree Mackenzie",
+        "role": "artist"
+      },
+      {
+        "name": "Emily Cormack",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "included with exhibition ticket",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "TarraWarra Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.twma.com.au/events/light-weight-artist-talks/",
+    "sourceDateText": "Saturday 13 February 2027 2pm - 4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "tarrawarra-museum-of-art-the-tarrawarra-festival-australian-chamber-orchest-2027-02-27",
+    "venueId": "tarrawarra-museum-of-art",
+    "title": "The TarraWarra Festival: Australian Chamber Orchestra 2027",
+    "eventType": "performance",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-28",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "TarraWarra Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.twma.com.au/events/the-tarrawarra-festival-australian-chamber-orchestra-2027/",
+    "sourceDateText": "27 February 2027 - 28 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-opening-c-est-la-vie-simon-beuve-2027-01-15",
+    "venueId": "montsalvat",
+    "exhibitionId": "montsalvat-c-est-la-vie-2027",
+    "title": "Opening: C'est la vie (Simon Beuve)",
+    "eventType": "opening",
+    "startDate": "2027-01-15",
+    "startTime": "18:00",
+    "endDate": "2027-01-15",
+    "endTime": "20:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/cest-la-vie-simon-beuve/",
+    "sourceDateText": "Friday 15 January 6pm – 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-opening-crossing-landscapes-maja-gajic-2027-01-15",
+    "venueId": "montsalvat",
+    "exhibitionId": "montsalvat-crossing-landscapes-2027",
+    "title": "Opening: Crossing Landscapes (Maja Gajić)",
+    "eventType": "opening",
+    "startDate": "2027-01-15",
+    "startTime": "18:00",
+    "endDate": "2027-01-15",
+    "endTime": "20:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/crossing-landscapes-maja-gajic/",
+    "sourceDateText": "Friday 15 January 6pm – 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-opening-she-s-evolving-amelie-thompson-2027-01-15",
+    "venueId": "montsalvat",
+    "exhibitionId": "montsalvat-she-s-evolving-2027",
+    "title": "Opening: She's evolving? (Amelie Thompson)",
+    "eventType": "opening",
+    "startDate": "2027-01-15",
+    "startTime": "18:00",
+    "endDate": "2027-01-15",
+    "endTime": "20:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/shes-evolving-amelie-thompson/",
+    "sourceDateText": "Friday 15 January – 6pm – 8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "central-goldfields-art-gallery-an-in-depth-conversation-with-artist-jayne-newgree-2027-01-17",
+    "venueId": "central-goldfields-art-gallery",
+    "exhibitionId": "central-goldfields-art-gallery-mapping-truth-a-collection-of-woven-works-by-jayne-newgreen-2026",
+    "title": "An in-depth conversation with artist Jayne Newgreen",
+    "eventType": "artist-talk",
+    "startDate": "2027-01-17",
+    "startTime": "13:30",
+    "endDate": "2027-01-17",
+    "people": [
+      {
+        "name": "Jayne Newgreen",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "Central Goldfields Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://centralgoldfieldsartgallery.com.au/Mapping-Truth-A-collection-of-woven-works-by-Jayne-Newgreen~2247",
+    "sourceDateText": "1:30pm Saturday 17 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-free-form-create-your-own-ceramic-installation-2026-12-30",
+    "venueId": "latrobe-regional-gallery",
+    "title": "Free Form: Create your own ceramic installation",
+    "eventType": "workshop",
+    "startDate": "2026-12-30",
+    "startTime": "11:00",
+    "endDate": "2026-12-30",
+    "endTime": "12:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/free-form-create-your-own-ceramic-installation/",
+    "sourceDateText": "Wednesday 30 December 2026, 11am to 12 noon",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-ngv-kids-turn-the-ordinary-into-the-extraordinary-2027-01-07",
+    "venueId": "latrobe-regional-gallery",
+    "title": "NGV Kids: Turn the ordinary into the extraordinary",
+    "eventType": "workshop",
+    "startDate": "2027-01-07",
+    "startTime": "10:00",
+    "endDate": "2027-01-07",
+    "endTime": "12:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/ngv-kids-turn-the-ordinary-into-the-extraordinary/",
+    "sourceDateText": "Thursday 7 January 2027, 10am to 12 noon",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-make-a-clay-dog-with-ann-maree-gentile-2027-01-14",
+    "venueId": "latrobe-regional-gallery",
+    "exhibitionId": "latrobe-regional-gallery-in-the-company-of-dogs-2026",
+    "title": "Make a clay dog with Ann-Maree Gentile",
+    "eventType": "workshop",
+    "startDate": "2027-01-14",
+    "startTime": "10:30",
+    "endDate": "2027-01-14",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Ann-Maree Gentile",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/make-a-clay-dog-with-ann-maree-gentile/",
+    "sourceDateText": "Thursday 14 January 2027, 10.30am to 12 noon",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-meet-the-artists-in-the-company-of-dogs-2027-01-16",
+    "venueId": "latrobe-regional-gallery",
+    "exhibitionId": "latrobe-regional-gallery-in-the-company-of-dogs-2026",
+    "title": "Meet the artists: in the Company of Dogs",
+    "eventType": "artist-talk",
+    "startDate": "2027-01-16",
+    "startTime": "11:00",
+    "endDate": "2027-01-16",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Olivia O'Connor",
+        "role": "curator"
+      },
+      {
+        "name": "Rona Green",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "price": "Free | All Welcome",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/meet-the-artists-in-the-company-of-dogs/",
+    "sourceDateText": "Saturday 16 January 2027 / 11am to 12pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-ngv-teens-precious-paper-2027-01-20",
+    "venueId": "latrobe-regional-gallery",
+    "title": "NGV Teens: Precious Paper",
+    "eventType": "workshop",
+    "startDate": "2027-01-20",
+    "startTime": "13:30",
+    "endDate": "2027-01-20",
+    "endTime": "15:30",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/ngv-teens-precious-paper/",
+    "sourceDateText": "Wednesday 20 January 2027, 1.30pm to 3.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-colour-in-contrast-a-painting-masterclass-with-rod-2027-02-13",
+    "venueId": "latrobe-regional-gallery",
+    "title": "Colour in Contrast: A Painting Masterclass with Rodney Forbes",
+    "eventType": "workshop",
+    "startDate": "2027-02-13",
+    "startTime": "10:00",
+    "endDate": "2027-02-13",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Rodney Forbes",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Full Price $40 | Concession $30",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/colour-in-contrast-a-painting-masterclass-with-rodney-forbes/",
+    "sourceDateText": "Saturday 13 February 2027 / 10am to 3pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "platform-arts-learning-through-practice-opening-2027-02-19",
+    "venueId": "platform-arts",
+    "exhibitionId": "platform-arts-learning-through-practice-2027",
+    "title": "Learning through practice — opening",
+    "eventType": "opening",
+    "startDate": "2027-02-19",
+    "startTime": "17:00",
+    "endDate": "2027-02-19",
+    "endTime": "19:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Platform Arts",
+    "sourceType": "official",
+    "sourceUrl": "https://platformarts.org.au/",
+    "sourceDateText": "Learning through practice opens Friday 19 February, 5.00pm to 7.00pm.",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18-b-b",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "School Holiday Workshop: Print layer and paint, with Brendan Huntley (8-12 years)",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "startTime": "10:00",
+    "endDate": "2027-01-18",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Brendan Huntley",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$20",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
+    "sourceDateText": "Monday, 18 January 2027 | 10:00 AM to 12:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18-b-b-b",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "School Holiday Workshop: Print layer and paint, with Brendan Huntley (13-16 years)",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "startTime": "13:00",
+    "endDate": "2027-01-18",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Brendan Huntley",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$20",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
+    "sourceDateText": "Monday, 18 January 2027 | 01:00 PM - 03:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-friday-nights-triennial-2027-01-08",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "Friday Nights: Triennial",
+    "eventType": "up-late",
+    "startDate": "2027-01-08",
+    "startTime": "18:00",
+    "endDate": "2027-01-08",
+    "endTime": "22:00",
+    "people": [
+      {
+        "name": "Jose Dávila",
+        "role": "artist"
+      },
+      {
+        "name": "Natasha Bullock",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Online tickets from $20 Member / $25 Adult / $15 Child",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
+    "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 8 Jan: Jose Dávila talk (7–7.30pm)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-friday-nights-triennial-2027-01-15",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "Friday Nights: Triennial",
+    "eventType": "up-late",
+    "startDate": "2027-01-15",
+    "startTime": "18:00",
+    "endDate": "2027-01-15",
+    "endTime": "22:00",
+    "people": [
+      {
+        "name": "Juan Ford",
+        "role": "artist"
+      }
+    ],
+    "admission": "paid",
+    "price": "Online tickets from $20 Member / $25 Adult / $15 Child",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
+    "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 15 Jan: Juan Ford talk (7–7.30pm)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-friday-nights-triennial-2027-01-22",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "Friday Nights: Triennial",
+    "eventType": "up-late",
+    "startDate": "2027-01-22",
+    "startTime": "18:00",
+    "endDate": "2027-01-22",
+    "endTime": "22:00",
+    "people": [
+      {
+        "name": "Lisa Waup",
+        "role": "artist"
+      },
+      {
+        "name": "Jessica Clark",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Online tickets from $20 Member / $25 Adult / $15 Child",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
+    "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 22 Jan: Lisa Waup talk (7–7.30pm)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-ngv-teens-art-making-for-neurodivergent-teens-cyan-2027-01-12",
+    "venueId": "ngv-international",
+    "title": "NGV Teens: Art-Making for Neurodivergent Teens – Cyanotype Printing",
+    "eventType": "workshop",
+    "startDate": "2027-01-12",
+    "startTime": "13:00",
+    "endDate": "2027-01-12",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Emma \"Ruby\" Armstrong-Porter",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-teens-art-making-for-neurodivergent-teens-3/",
+    "sourceDateText": "Tue 12 Jan, 1–3pm, Learn Studios, Ground Level",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-ngv-teens-art-making-for-neurodivergent-teens-cyan-2027-01-14",
+    "venueId": "ngv-international",
+    "title": "NGV Teens: Art-Making for Neurodivergent Teens – Cyanotype Printing",
+    "eventType": "workshop",
+    "startDate": "2027-01-14",
+    "startTime": "13:00",
+    "endDate": "2027-01-14",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Emma \"Ruby\" Armstrong-Porter",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-teens-art-making-for-neurodivergent-teens-3/",
+    "sourceDateText": "Thu 14 Jan, 1–3pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-telstra-into-art-series-drop-by-drawing-2027-01-02",
+    "venueId": "ngv-international",
+    "title": "Telstra into Art Series: Drop by Drawing",
+    "eventType": "workshop",
+    "startDate": "2027-01-02",
+    "startTime": "14:00",
+    "endDate": "2027-01-02",
+    "endTime": "16:00",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "2–4pm, 2 Jan, free (4 more times)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-triennial-2026-vce-art-summer-studio-2027-01-18",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "Triennial 2026 | VCE Art Summer Studio",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "startTime": "10:00",
+    "endDate": "2027-01-18",
+    "endTime": "16:00",
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "For students of VCE Art subjects 10am–4pm, 18 Jan, ticketed",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-ngv-kids-summer-festival-2027-2027-01-11",
+    "venueId": "ngv-international",
+    "title": "NGV Kids Summer Festival 2027",
+    "eventType": "other",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-17",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/kids-summer-festival/",
+    "sourceDateText": "11–17 Jan, free entry (listed at NGV International and NGV Australia)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-ngv-triennial-x-midsumma-queer-reflections-2027-02-06",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "NGV Triennial x Midsumma: Queer Reflections",
+    "eventType": "talk",
+    "startDate": "2027-02-06",
+    "startTime": "12:00",
+    "endDate": "2027-02-06",
+    "endTime": "13:30",
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-triennial-x-midsumma-queer-reflections/",
+    "sourceDateText": "Sat 6 Feb 27, 12pm–1.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-ben-quilty-the-trouble-with-paradise-in-conversati-2027-02-25",
+    "venueId": "ngv-international",
+    "title": "Ben Quilty: The Trouble with Paradise – In Conversation",
+    "eventType": "talk",
+    "startDate": "2027-02-25",
+    "startTime": "19:30",
+    "endDate": "2027-02-25",
+    "endTime": "20:30",
+    "people": [
+      {
+        "name": "Ben Quilty",
+        "role": "artist"
+      },
+      {
+        "name": "Virginia Trioli",
+        "role": "host"
+      }
+    ],
+    "admission": "paid",
+    "registration": {
+      "required": true,
+      "status": "waitlist"
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/ben-quilty/",
+    "sourceDateText": "Thu 25 Feb 27, 7.30pm–8.30pm, Clemenger BBDO Auditorium (Booked out – Join the waitlist)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-bianca-spender-in-conversation-ngv-italia-2027-02-27",
+    "venueId": "ngv-international",
+    "title": "Bianca Spender in Conversation – NGV Italia",
+    "eventType": "talk",
+    "startDate": "2027-02-27",
+    "startTime": "13:00",
+    "endDate": "2027-02-27",
+    "endTime": "14:00",
+    "people": [
+      {
+        "name": "Bianca Spender",
+        "role": "speaker"
+      },
+      {
+        "name": "Danielle Whitfield",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$38 Member / $40 Adult / $39 Concession + $5.50 Booking Fee",
+    "registration": {
+      "required": true,
+      "status": "open"
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/bianca-spender-in-conversation/",
+    "sourceDateText": "Sat 27 Feb 27, 1pm–2pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-auslan-tour-ngv-triennial-2026-2027-03-12",
+    "venueId": "ngv-international",
+    "exhibitionId": "ngv-international-triennial-2026-2026",
+    "title": "Auslan Tour – NGV Triennial 2026",
+    "eventType": "tour",
+    "startDate": "2027-03-12",
+    "startTime": "17:30",
+    "endDate": "2027-03-12",
+    "endTime": "19:30",
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/auslan-tour/",
+    "sourceDateText": "5.30–7.30pm, 12 Mar, free, booking required",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-margaret-preston-exhibition-tour-2026-12-20",
+    "venueId": "ngv-australia",
+    "title": "Margaret Preston Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-20",
+    "startTime": "13:30",
+    "endDate": "2026-12-20",
+    "admission": "paid",
+    "price": "Free tour with exhibition ticket",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/margaret-preston-exhibition-tour/",
+    "sourceDateText": "Sun 20 Dec, 1.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-margaret-preston-exhibition-tour-2026-12-21",
+    "venueId": "ngv-australia",
+    "title": "Margaret Preston Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-21",
+    "startTime": "13:30",
+    "endDate": "2026-12-21",
+    "admission": "paid",
+    "price": "Free tour with exhibition ticket",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/margaret-preston-exhibition-tour/",
+    "sourceDateText": "Mon 21 Dec, 1.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-margaret-preston-exhibition-tour-2026-12-22",
+    "venueId": "ngv-australia",
+    "title": "Margaret Preston Exhibition Tour",
+    "eventType": "tour",
+    "startDate": "2026-12-22",
+    "startTime": "13:30",
+    "endDate": "2026-12-22",
+    "admission": "paid",
+    "price": "Free tour with exhibition ticket",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/program/margaret-preston-exhibition-tour/",
+    "sourceDateText": "Tue 22 Dec, 1.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-best-of-ngv-australia-2027-01-08",
+    "venueId": "ngv-australia",
+    "title": "Best of NGV Australia",
+    "eventType": "tour",
+    "startDate": "2027-01-08",
+    "startTime": "12:00",
+    "endDate": "2027-01-08",
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "12pm, 8 Jan, ticketed (11 more times)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-art-activity-trail-for-kids-2027-01-11",
+    "venueId": "ngv-australia",
+    "title": "Art Activity Trail for Kids",
+    "eventType": "other",
+    "startDate": "2027-01-11",
+    "startTime": "10:00",
+    "endDate": "2027-01-11",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "10am, 11 Jan, free",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-ngv-kids-summer-festival-2027-2027-01-11",
+    "venueId": "ngv-australia",
+    "title": "NGV Kids Summer Festival 2027",
+    "eventType": "other",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-17",
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/kids-summer-festival/",
+    "sourceDateText": "11–17 Jan, free entry (listed at NGV International and NGV Australia)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-connect-and-create-dementia-friendly-art-chat-and-2027-01-19",
+    "venueId": "ngv-australia",
+    "title": "Connect and Create: Dementia-Friendly Art Chat and Make",
+    "eventType": "workshop",
+    "startDate": "2027-01-19",
+    "startTime": "11:00",
+    "endDate": "2027-01-19",
+    "endTime": "13:00",
+    "admission": "paid",
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "11am–1pm, 19 Jan, ticketed (10 more times)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-australia-sharing-connections-dementia-friendly-art-chat-2027-02-03",
+    "venueId": "ngv-australia",
+    "title": "Sharing Connections: Dementia-Friendly Art Chat",
+    "eventType": "talk",
+    "startDate": "2027-02-03",
+    "startTime": "11:00",
+    "endDate": "2027-02-03",
+    "endTime": "12:00",
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "The Ian Potter Centre: NGV Australia",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
+    "sourceDateText": "11am–12pm, 3 Feb, free, booking required (10 more times)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-quiet-session-kent-monkman-miss-chief-s-picture-sh-2027-01-30",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "Quiet Session | Kent Monkman: Miss Chief's Picture Show",
+    "eventType": "other",
+    "startDate": "2027-01-30",
+    "startTime": "15:00",
+    "endDate": "2027-01-30",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-2/",
+    "sourceDateText": "Sat 30 Jan 2027 3pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-art-club-2027-exhibition-tour-with-curator-myles-r-2027-02-11",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "Art Club 2027 – exhibition tour with curator Myles Russell-Cook",
+    "eventType": "tour",
+    "startDate": "2027-02-11",
+    "startTime": "18:00",
+    "endDate": "2027-02-11",
+    "endTime": "20:00",
+    "people": [
+      {
+        "name": "Myles Russell-Cook",
+        "role": "curator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Membership: Annual $500, Concession $400, Half-Annual $250, Concession Half-Annual $200 (+GST)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/art-club-2027/",
+    "sourceDateText": "Thursday 11 February 2027, 6–8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-quiet-session-kent-monkman-miss-chief-s-picture-sh-2027-02-17",
+    "venueId": "acca",
+    "exhibitionId": "acca-kent-monkman-miss-chiefs-picture-show-2026",
+    "title": "Quiet Session | Kent Monkman: Miss Chief's Picture Show",
+    "eventType": "other",
+    "startDate": "2027-02-17",
+    "startTime": "15:00",
+    "endDate": "2027-02-17",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-4/",
+    "sourceDateText": "Wed 17 Feb 2027 3pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-drawing-club-fabulous-life-drawing-with-matto-luca-2027-02-17",
+    "venueId": "acca",
+    "title": "Drawing Club | Fabulous Life Drawing with Matto Lucas",
+    "eventType": "workshop",
+    "startDate": "2027-02-17",
+    "startTime": "17:30",
+    "endDate": "2027-02-17",
+    "endTime": "20:30",
+    "people": [
+      {
+        "name": "Matto Lucas",
+        "role": "facilitator"
+      },
+      {
+        "name": "Kitty Obsidian",
+        "role": "artist"
+      }
+    ],
+    "admission": "paid",
+    "price": "General Public $30 + GST; Teacher $20 + GST; Student Teacher $15 + GST; free for regional teachers",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/program/drawing-club-fabulous-life-drawing-with-matto-lucas/",
+    "sourceDateText": "Wed 17 Feb 2027, 5:30-8:30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "heide-museum-modern-art-the-muck-of-language-with-panda-wong-2027-02-28",
+    "venueId": "heide-museum-modern-art",
+    "title": "The Muck of Language with Panda Wong",
+    "eventType": "workshop",
+    "startDate": "2027-02-28",
+    "startTime": "14:00",
+    "endDate": "2027-02-28",
+    "people": [
+      {
+        "name": "Panda Wong",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Heide Museum of Modern Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.heide.com.au/events/",
+    "sourceDateText": "Sunday 28 February, 2pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "muma-opening-karla-dickens-you-re-not-the-centre-of-the-2027-02-20",
+    "venueId": "muma",
+    "exhibitionId": "muma-karla-dickens-you-re-not-the-centre-of-the-unive-2027",
+    "title": "Opening: Karla Dickens – You're Not the Centre of the Universe",
+    "eventType": "opening",
+    "startDate": "2027-02-20",
+    "startTime": "15:00",
+    "endDate": "2027-02-20",
+    "endTime": "17:00",
+    "people": [
+      {
+        "name": "Karla Dickens",
+        "role": "artist"
+      }
+    ],
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Monash University Museum of Art (MUMA)",
+    "sourceType": "official",
+    "sourceUrl": "https://www.monash.edu/muma",
+    "sourceDateText": "Saturday 20 February 2027, 3–5pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "buxton-contemporary-film-screening-chauka-please-tell-us-the-time-2027-02-02",
+    "venueId": "buxton-contemporary",
+    "title": "Film Screening: Chauka, Please Tell us the Time",
+    "eventType": "screening",
+    "startDate": "2027-02-02",
+    "startTime": "11:30",
+    "endDate": "2027-02-27",
+    "people": [
+      {
+        "name": "Behrouz Boochani",
+        "role": "artist"
+      },
+      {
+        "name": "Arash Kamali Sarvestani",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "status": "scheduled",
+    "sourceName": "Buxton Contemporary",
+    "sourceType": "official",
+    "sourceUrl": "https://buxtoncontemporary.com/whats-on/events/film-screening-chauka-please-tell-us-the-time",
+    "sourceDateText": "2 Feb 2027 – 27 Feb 2027; with start times at: 11:30am, 1pm & 2:30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "australian-print-workshop-summer-festival-of-printmaking-stone-lithography-2027-01-05",
+    "venueId": "australian-print-workshop",
+    "title": "Summer Festival of Printmaking: Stone Lithography",
+    "eventType": "workshop",
+    "startDate": "2027-01-05",
+    "startTime": "10:00",
+    "endDate": "2027-01-06",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Martin King",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$650 (includes all necessary materials)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Australian Print Workshop",
+    "sourceType": "official",
+    "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/stone-lithography",
+    "sourceDateText": "Tuesday 5 January 2027 and Wednesday 6 January 2027, 10am - 4pm each day",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "australian-print-workshop-summer-festival-of-printmaking-etching-1-hard-grou-2027-01-12",
+    "venueId": "australian-print-workshop",
+    "title": "Summer Festival of Printmaking: Etching #1: Hard-ground & Soft-ground",
+    "eventType": "workshop",
+    "startDate": "2027-01-12",
+    "startTime": "10:00",
+    "endDate": "2027-01-13",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Martin King",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$650 (includes all necessary materials)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Australian Print Workshop",
+    "sourceType": "official",
+    "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/etching-1-hard-ground-soft-ground",
+    "sourceDateText": "Tuesday 12 January 2027 and Wednesday 13 January 2027, 10am - 4pm each day",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "australian-print-workshop-summer-festival-of-printmaking-linocut-2027-02-04",
+    "venueId": "australian-print-workshop",
+    "title": "Summer Festival of Printmaking: Linocut",
+    "eventType": "workshop",
+    "startDate": "2027-02-04",
+    "startTime": "10:00",
+    "endDate": "2027-02-05",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Simon White",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$650 (includes all necessary materials)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Australian Print Workshop",
+    "sourceType": "official",
+    "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/linocut",
+    "sourceDateText": "Thursday 4 February 2027 and Friday 5 February 2027, 10am - 4pm each day",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-opening-michele-fountain-extranatural-2027-01-30",
+    "venueId": "firestation-print-studio",
+    "exhibitionId": "firestation-print-studio-extranatural-2027",
+    "title": "Opening: Michele Fountain – Extranatural",
+    "eventType": "opening",
+    "startDate": "2027-01-30",
+    "startTime": "14:00",
+    "endDate": "2027-01-30",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Michele Fountain",
+        "role": "artist"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "Opening Event: Saturday 30th January 2-4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-opening-young-printmakers-prize-exhibition-2027-02-18",
+    "venueId": "firestation-print-studio",
+    "exhibitionId": "firestation-print-studio-firestation-print-studio-arts-national-young-printmakers-pri-2027",
+    "title": "Opening: Young Printmakers Prize Exhibition",
+    "eventType": "opening",
+    "startDate": "2027-02-18",
+    "startTime": "18:00",
+    "endDate": "2027-02-18",
+    "endTime": "20:00",
+    "people": [
+      {
+        "name": "Emma Ballinger",
+        "role": "artist"
+      },
+      {
+        "name": "Sara Cope",
+        "role": "artist"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "Opening Event: Thursday 18th 6-8pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-the-farmer-s-wife-and-her-fancy-hatsauthor-reading-2027-01-13",
+    "venueId": "pgav-geelong-gallery",
+    "title": "The Farmer's Wife and Her Fancy Hats—Author Reading and Workshop",
+    "eventType": "workshop",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-13",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/the-farmers-wife-and-her-fancy-hats-author-reading-and-workshop/",
+    "sourceDateText": "Wednesday 13 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-watercolour-workshopinspired-by-eric-thake-2027-01-23",
+    "venueId": "pgav-geelong-gallery",
+    "exhibitionId": "geelong-gallery-eric-thakedo-you-see-what-i-see-2026",
+    "title": "Watercolour Workshop—Inspired by Eric Thake",
+    "eventType": "workshop",
+    "startDate": "2027-01-23",
+    "startTime": "11:00",
+    "endDate": "2027-01-23",
+    "endTime": "14:30",
+    "people": [
+      {
+        "name": "Lucy Hardie",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Members $62, Non-members $70 (includes exhibition entry)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/watercolour-workshop-inspired-by-eric-thake/",
+    "sourceDateText": "Saturday 23 January 2027, 11.00am to 2.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-drop-by-drawing-with-alisha-lyon-2027-01-26",
+    "venueId": "pgav-geelong-gallery",
+    "title": "Drop-by Drawing with Alisha Lyon",
+    "eventType": "workshop",
+    "startDate": "2027-01-26",
+    "startTime": "13:00",
+    "endDate": "2027-01-26",
+    "endTime": "14:00",
+    "people": [
+      {
+        "name": "Alisha Lyon",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/drop-by-drawing-with-alisha-lyon/",
+    "sourceDateText": "Tuesday 26 January 2027, 1.00 to 2.00pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-floortalk-eric-thake-s-connection-to-geelong-with-2027-02-03",
+    "venueId": "pgav-geelong-gallery",
+    "exhibitionId": "geelong-gallery-eric-thakedo-you-see-what-i-see-2026",
+    "title": "Floortalk: Eric Thake's Connection to Geelong with Lisa Sullivan",
+    "eventType": "talk",
+    "startDate": "2027-02-03",
+    "startTime": "13:00",
+    "endDate": "2027-02-03",
+    "endTime": "13:45",
+    "people": [
+      {
+        "name": "Lisa Sullivan",
+        "role": "speaker"
+      }
+    ],
+    "admission": "paid",
+    "price": "Members $10, non-members $15 (includes exhibition entry); series pass $27 to $40",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/floortalk-eric-thakes-connection-to-geelong-with-lisa-sullivan/",
+    "sourceDateText": "Wednesday 3 February 2027, 1.00 to 1.45pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-printmaking-workshopinspired-by-eric-thake-2027-02-06",
+    "venueId": "pgav-geelong-gallery",
+    "exhibitionId": "geelong-gallery-eric-thakedo-you-see-what-i-see-2026",
+    "title": "Printmaking Workshop—Inspired by Eric Thake",
+    "eventType": "workshop",
+    "startDate": "2027-02-06",
+    "startTime": "11:00",
+    "endDate": "2027-02-06",
+    "endTime": "15:30",
+    "admission": "paid",
+    "price": "Members $78, non-members $83 (includes exhibition entry)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/printmaking-workshop-inspired-by-eric-thake/",
+    "sourceDateText": "Saturday 6 February 2027, 11.00am to 3.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-geelong-gallery-life-drawing-with-peter-leigh-2027-02-11",
+    "venueId": "pgav-geelong-gallery",
+    "title": "Life Drawing with Peter Leigh",
+    "eventType": "workshop",
+    "startDate": "2027-02-11",
+    "startTime": "17:00",
+    "endDate": "2027-02-11",
+    "endTime": "18:30",
+    "people": [
+      {
+        "name": "Peter Leigh",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "Members $22, Non-members $27",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Geelong Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://geelonggallery.org.au/events/life-drawing-with-peter-leigh/",
+    "sourceDateText": "Thursday 11 February 2027, 5.00 to 6.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-bendigo-art-gallery-summer-holiday-emerging-art-leaders-ages-8-12-2027-01-13",
+    "venueId": "pgav-bendigo-art-gallery",
+    "title": "Summer Holiday - Emerging Art Leaders (Ages 8-12)",
+    "eventType": "workshop",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-24",
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Bendigo Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-emerging-art-leaders-ages-8-12",
+    "sourceDateText": "13 Jan 2027 - 24 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-bendigo-art-gallery-summer-holiday-creative-beginnings-ages-4-7-2027-01-13",
+    "venueId": "pgav-bendigo-art-gallery",
+    "title": "Summer Holiday - Creative Beginnings (Ages 4-7)",
+    "eventType": "workshop",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-24",
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Bendigo Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-creative-beginnings-ages-4-7",
+    "sourceDateText": "13 Jan 2027 - 24 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-bendigo-art-gallery-summer-holiday-stories-scribbles-ngv-kids-on-tour-2027-01-21",
+    "venueId": "pgav-bendigo-art-gallery",
+    "title": "Summer Holiday - Stories & Scribbles: NGV Kids on Tour! (Ages 0-5)",
+    "eventType": "workshop",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-22",
+    "admission": "unknown",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Bendigo Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-stories-scribbles-ngv-kids-on-tour-ages-0-5",
+    "sourceDateText": "21 Jan 2027 - 22 Jan 2027 (Dudley House)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gertrude-contemporary-gertrude-open-day-2027-2027-02-06",
+    "venueId": "gertrude-contemporary",
+    "title": "Gertrude Open Day 2027",
+    "eventType": "other",
+    "startDate": "2027-02-06",
+    "startTime": "12:00",
+    "endDate": "2027-02-06",
+    "endTime": "16:00",
+    "people": [
+      {
+        "name": "Colin Hunter",
+        "role": "speaker"
+      },
+      {
+        "name": "Sancintya Mohini Simpson",
+        "role": "artist"
+      },
+      {
+        "name": "Naveed Farro",
+        "role": "artist"
+      },
+      {
+        "name": "Mark Feary",
+        "role": "host"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Gertrude Contemporary",
+    "sourceType": "official",
+    "sourceUrl": "https://gertrude.org.au/public-program/gertrude-open-day-2027",
+    "sourceDateText": "Saturday 6 February 2027, 12pm – 4pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gertrude-contemporary-gertrude-open-day-2027-artist-talk-sancintya-mohin-2027-02-06",
+    "venueId": "gertrude-contemporary",
+    "title": "Gertrude Open Day 2027: Artist talk – Sancintya Mohini Simpson and Naveed Farro with Mark Feary",
+    "eventType": "artist-talk",
+    "startDate": "2027-02-06",
+    "startTime": "13:00",
+    "endDate": "2027-02-06",
+    "people": [
+      {
+        "name": "Sancintya Mohini Simpson",
+        "role": "artist"
+      },
+      {
+        "name": "Naveed Farro",
+        "role": "artist"
+      },
+      {
+        "name": "Mark Feary",
+        "role": "host"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Gertrude Contemporary",
+    "sourceType": "official",
+    "sourceUrl": "https://gertrude.org.au/public-program/gertrude-open-day-2027",
+    "sourceDateText": "Saturday 6 February 2027 ... artist talk at 1pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-castlemaine-art-museum-cyanotypes-at-cam-ages-5-8-2027-01-15",
+    "venueId": "pgav-castlemaine-art-museum",
+    "title": "Cyanotypes at CAM ages 5-8",
+    "eventType": "workshop",
+    "startDate": "2027-01-15",
+    "startTime": "11:30",
+    "endDate": "2027-01-15",
+    "endTime": "13:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Castlemaine Art Museum",
+    "sourceType": "official",
+    "sourceUrl": "https://castlemaineartmuseum.org.au/events",
+    "sourceDateText": "Friday, January 15, 2027 / 11:30am — 13:00pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-castlemaine-art-museum-cyanotypes-at-cam-ages-9-13-2027-01-23",
+    "venueId": "pgav-castlemaine-art-museum",
+    "title": "Cyanotypes At CAM - ages 9 -13",
+    "eventType": "workshop",
+    "startDate": "2027-01-23",
+    "startTime": "11:30",
+    "endDate": "2027-01-23",
+    "endTime": "13:00",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Castlemaine Art Museum",
+    "sourceType": "official",
+    "sourceUrl": "https://castlemaineartmuseum.org.au/events",
+    "sourceDateText": "Saturday, January 23, 2027 / 11:30am — 13:00pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-kids-and-families-takeover-the-gallery-2027-01-18",
+    "venueId": "glen-eira-gallery",
+    "title": "Kids and Families Takeover The Gallery",
+    "eventType": "workshop",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-21",
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Monday 18–Thursday 21 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-traditional-weaving-workshop-2027-02-14",
+    "venueId": "glen-eira-gallery",
+    "title": "Traditional Weaving Workshop",
+    "eventType": "workshop",
+    "startDate": "2027-02-14",
+    "startTime": "10:00",
+    "endDate": "2027-02-14",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Cassie Fisher-Patterson",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$7 per person (ages 15–19)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Sunday 14 February, 10am–12pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-live-sunday-sessions-with-tiana-and-james-2027-02-14",
+    "venueId": "glen-eira-gallery",
+    "title": "Live Sunday Sessions with Tiana and James",
+    "eventType": "performance",
+    "startDate": "2027-02-14",
+    "startTime": "14:00",
+    "endDate": "2027-02-14",
+    "endTime": "15:00",
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Sunday 14 February, 2pm–3pm (two 45-minute sessions)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-air-dry-clay-workshop-2027-03-14",
+    "venueId": "glen-eira-gallery",
+    "title": "Air-dry Clay Workshop",
+    "eventType": "workshop",
+    "startDate": "2027-03-14",
+    "startTime": "10:00",
+    "endDate": "2027-03-14",
+    "endTime": "12:00",
+    "people": [
+      {
+        "name": "Bianca Brzezek",
+        "role": "facilitator"
+      }
+    ],
+    "admission": "paid",
+    "price": "$7 per person (ages 15–19)",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Sunday 14 March, 10am–12pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-live-sunday-sessions-with-stephen-coutts-2027-03-14",
+    "venueId": "glen-eira-gallery",
+    "title": "Live Sunday Sessions with Stephen Coutts",
+    "eventType": "performance",
+    "startDate": "2027-03-14",
+    "startTime": "14:00",
+    "endDate": "2027-03-14",
+    "endTime": "15:00",
+    "admission": "free",
+    "registration": {
+      "required": false
+    },
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Sunday 14 March, 2pm–3pm (two 45-minute sessions)",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-floor-talk-with-artist-michelle-zuccolo-2027-03-20",
+    "venueId": "glen-eira-gallery",
+    "exhibitionId": "glen-eira-gallery-encompassing-portraiture-2027",
+    "title": "Floor talk with artist Michelle Zuccolo",
+    "eventType": "artist-talk",
+    "startDate": "2027-03-20",
+    "startTime": "14:30",
+    "endDate": "2027-03-20",
+    "people": [
+      {
+        "name": "Michelle Zuccolo",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
+    "sourceDateText": "Saturday 20 March, 2.30pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "whitehorse-art-gallery-jo-reitze-the-persistence-of-beauty-exhibition-ope-2027-01-30",
+    "venueId": "whitehorse-art-gallery",
+    "exhibitionId": "whitehorse-art-gallery-jo-reitze-the-persistence-of-beauty-2027",
+    "title": "Jo Reitze: The Persistence of Beauty – exhibition opening",
+    "eventType": "opening",
+    "startDate": "2027-01-30",
+    "startTime": "13:00",
+    "endDate": "2027-01-30",
+    "endTime": "15:00",
+    "people": [
+      {
+        "name": "Jo Reitze",
+        "role": "artist"
+      }
+    ],
+    "admission": "free",
+    "registration": {
+      "required": true
+    },
+    "status": "scheduled",
+    "sourceName": "Whitehorse Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.creativewhitehorse.vic.gov.au/whats-on/jo-reitze-persistence-beauty",
+    "sourceDateText": "Exhibition opening event 30 January 1pm to 3pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "the-substation-public-relations-opening-night-2027-03-05",
+    "venueId": "the-substation",
+    "exhibitionId": "the-substation-public-relations-2027",
+    "title": "Public Relations – opening night",
+    "eventType": "opening",
+    "startDate": "2027-03-05",
+    "startTime": "18:00",
+    "endDate": "2027-03-05",
+    "people": [
+      {
+        "name": "Mo H. Zareei",
+        "role": "artist"
+      }
+    ],
+    "admission": "unknown",
+    "status": "scheduled",
+    "sourceName": "The Substation",
+    "sourceType": "official",
+    "sourceUrl": "https://thesubstation.org.au/program/public-relations",
+    "sourceDateText": "6pm doors, 6.30pm speeches, 7pm ticketed performance by Tim Hecker + mHz",
+    "lastVerified": "2026-12-20"
   }
 ]
