@@ -2,6 +2,16 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Victorian gallery sweep, 20 December 2026
+
+- Built a Victorian venue universe from the Art Almanac gallery index, the PGAV member list and a Melbourne ARI list (manual gap finding only, as `sources/source-policy.json` allows), then checked each candidate on its own website. Every added fact has a first-party `sourceUrl`; exhibitions and timed events carry `sourceDateText`.
+- Added 56 Victorian venues to `venues-current.json`: 19 commercial, 10 council, 9 independent, 6 university, 4 First Nations-led, 3 specialist (PCA Gallery, MAGNET Galleries, The Dax Centre), 2 artist-run (Seventh, CAVES), ACMI, State Library Victoria and Platform Arts. 49 have hours checked on the venue's own site; 15 carry dated summer closures. None has a pin yet.
+- Added 138 current or upcoming exhibitions to `events-current-coverage.json` and 99 timed events (talks, workshops, tours, openings, screenings) to `programme-events.json`, across new and existing venues including NGV, ACCA, Heide, Geelong, Castlemaine, Firestation and Australian Print Workshop. Added `talk` and `up-late` to `ProgrammeEventType`, since the data already used `up-late`.
+- Rechecked the last 10 Victorian venues past their 90-day review. Glen Eira, Bus Projects and Heide now have first-party verified hours. Glen Eira and Charles Nodrum no longer cite Art Almanac for hours; Charles Nodrum's own site publishes none, so its hours are marked unverified. Craft Victoria's hours are December holiday hours and stay unverified. BLINDSIDE says it is closed with no reopening date. Sullivan+Strumpf and Bayside were left unchanged because only undated cached copies of their pages could be read.
+- Some pages print a day and month without a year. Where the weekday or the page's own year heading fixes the year, the record keeps the printed text in `sourceDateText` (Glen Eira, Frankston, Platform Arts, NGV January–March events, West Space, Heide's 28 February workshop). Records were dropped where the weekday contradicts the date (an APW monoprint class) or two pages disagree (the VAS Christmas Salon).
+- Not added: Trocadero, Port Jackson Press and arcYinnar (sites did not load); Rearview, Negative Press, MACE, Qdos and Queenscliff Gallery & Workshop (no official site found); Tinning Street (domain now unrelated) and Testing Grounds (site stale since 2021); c3, Hatch, Tacit and Chapter House Lane (closed); CCP (no space since 2024; its current show is listed at Bunjil Place); Anna Schwartz Projects, Langford120, James Makin and Murray White Room (no public gallery hours); Colour Factory (conflicting evidence on whether it still exhibits). Arts Centre Melbourne and MAPh pages could not be read by the checker and need a browser check.
+- Leads for a next pass: Art Gallery 275 (Ivanhoe), Artrise and Gee Lee-Wik Doleen Gallery (Hume), and coordinates for the 56 new venues.
+
 ## Victorian hours recheck and regional ingestion, 19 December 2026
 
 - Rechecked opening hours for 42 Melbourne and regional venues against first-party pages; each record now carries `hoursSourceUrl` and `lastVerified: 2026-12-19`. Whitehorse Art Gallery and The Substation are set to `hoursVerified: false` with a `hoursNote`, because their published hours could not be confirmed.

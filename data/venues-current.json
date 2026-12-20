@@ -1969,5 +1969,2694 @@
     "timeZone": "Australia/Melbourne",
     "postcode": "3350",
     "hoursNote": "The main building at 40 Lydiard Street North is closed for building upgrades. Exhibition pages give 10am–5pm daily; no general hours are published."
+  },
+  {
+    "id": "alcaston-gallery",
+    "name": "Alcaston Gallery",
+    "kind": "commercial",
+    "suburb": "Melbourne",
+    "address": "Level 3, 50 Market Street, Melbourne VIC 3000",
+    "website": "https://www.alcastongallery.com.au/",
+    "sourceUrl": "https://www.alcastongallery.com.au/contact",
+    "addressSourceUrl": "https://www.alcastongallery.com.au/contact",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.alcastongallery.com.au/melbourne-gallery/upcoming",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.alcastongallery.com.au/contact",
+    "hoursNote": "Site footer says 'Open Monday-Friday 10am-5pm & by appointment'; the contact block reads 'Monday to Friday 10am - 5pm by appointment', so visitors may need to book. No holiday closure stated.",
+    "focus": [
+      "First Nations art",
+      "Aboriginal art",
+      "painting",
+      "works on paper"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "postcode": "3000",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "arc-one-gallery",
+    "name": "ARC ONE Gallery",
+    "kind": "commercial",
+    "suburb": "Melbourne",
+    "address": "45 Flinders Lane, Melbourne VIC 3000",
+    "website": "https://arcone.com.au/",
+    "sourceUrl": "https://arcone.com.au/",
+    "addressSourceUrl": "https://arcone.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://arcone.com.au/future-exhibitions",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://arcone.com.au/",
+    "hoursNote": "No summer closure notice on the site, though the 2027 programme starts 3 February, so a January break is likely but unstated.",
+    "focus": [
+      "contemporary art",
+      "photography",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "postcode": "3000",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "d-lan-galleries",
+    "name": "D Lan Galleries",
+    "kind": "commercial",
+    "suburb": "Melbourne",
+    "address": "40 Exhibition Street, Melbourne VIC 3000",
+    "website": "https://dlangalleries.com/",
+    "sourceUrl": "https://dlangalleries.com/information/",
+    "addressSourceUrl": "https://dlangalleries.com/information/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://dlangalleries.com/exhibitions/",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://dlangalleries.com/information/",
+    "hoursNote": "Also open Saturday 11am-4pm, but only during exhibitions (Saturday left out of the hours map).",
+    "focus": [
+      "First Nations art",
+      "Aboriginal art",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "postcode": "3000",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "gallerysmith",
+    "name": "Gallerysmith",
+    "kind": "commercial",
+    "suburb": "Prahran",
+    "address": "40 Porter St, Prahran VIC 3181",
+    "website": "https://gallerysmith.com.au/",
+    "sourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "addressSourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://gallerysmith.com.au/exhibitions",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "hoursNote": "No summer closure stated, but nothing is on show at the gallery between late December and 28 January 2027 (the December-January 'Summer Series' is online only).",
+    "focus": [
+      "contemporary art",
+      "painting",
+      "photography",
+      "works on paper"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Prahran",
+    "postcode": "3181",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "neon-parc-brunswick",
+    "name": "Neon Parc Brunswick",
+    "kind": "commercial",
+    "suburb": "Brunswick",
+    "address": "15 Tinning Street, Brunswick VIC 3056",
+    "website": "https://neonparc.com.au/",
+    "sourceUrl": "https://neonparc.com.au/visit-us",
+    "addressSourceUrl": "https://neonparc.com.au/visit-us",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://neonparc.com/exhibitions",
+    "hours": {
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://neonparc.com.au/visit-us",
+    "focus": [
+      "contemporary art",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Brunswick",
+    "postcode": "3056",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "nicholas-thompson-gallery",
+    "name": "Nicholas Thompson Gallery",
+    "kind": "commercial",
+    "suburb": "Collingwood",
+    "address": "155 Langridge Street, Collingwood VIC 3066",
+    "website": "https://www.nicholasthompsongallery.com.au/",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/details/",
+    "addressSourceUrl": "https://www.nicholasthompsongallery.com.au/details/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "hoursNote": "Regular hours not published on the contact page. It currently reads 'GALLERY IN SUMMER RECESS - OPEN BY APPOINTMENT' with no end date; the 2027 programme starts 3 February.",
+    "focus": [
+      "contemporary art",
+      "painting",
+      "works on paper"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Collingwood",
+    "postcode": "3066",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "station-melbourne",
+    "name": "STATION Melbourne",
+    "kind": "commercial",
+    "suburb": "South Yarra",
+    "address": "9 Ellis Street, South Yarra VIC 3141",
+    "website": "https://stationgallery.com/",
+    "sourceUrl": "https://stationgallery.com/about/",
+    "addressSourceUrl": "https://stationgallery.com/about/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://stationgallery.com/exhibitions/?filter=melbourne",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://stationgallery.com/about/",
+    "focus": [
+      "contemporary art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "South Yarra",
+    "postcode": "3141",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "sophie-gannon-gallery",
+    "name": "Sophie Gannon Gallery",
+    "kind": "commercial",
+    "suburb": "Richmond",
+    "address": "2 Albert Street, Richmond VIC 3121",
+    "website": "https://sophiegannongallery.com.au/",
+    "sourceUrl": "https://sophiegannongallery.com.au/about/",
+    "addressSourceUrl": "https://sophiegannongallery.com.au/about/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://sophiegannongallery.com.au/exhibitions/",
+    "hoursNote": "Regular opening hours not found on the about or exhibitions pages.",
+    "closures": [
+      {
+        "start": "2026-12-19",
+        "end": "2027-01-28",
+        "sourceUrl": "https://sophiegannongallery.com.au/exhibitions/",
+        "quote": "SUMMER CLOSURE 19 Dec 2026 – 28 Jan 2027. The gallery will be closed for our summer break from 5pm Friday 18th December."
+      }
+    ],
+    "focus": [
+      "contemporary art",
+      "painting",
+      "photography"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Richmond",
+    "postcode": "3121",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "daine-singer",
+    "name": "Daine Singer",
+    "kind": "commercial",
+    "suburb": "Brunswick",
+    "address": "83 Weston Street, Brunswick VIC 3056",
+    "website": "https://www.dainesinger.com/",
+    "sourceUrl": "https://dainesinger.com/contact",
+    "addressSourceUrl": "https://dainesinger.com/contact",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.dainesinger.com/past",
+    "hours": {
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://dainesinger.com/contact",
+    "focus": [
+      "contemporary art",
+      "painting",
+      "drawing"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Brunswick",
+    "postcode": "3056",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "lauraine-diggins-fine-art",
+    "name": "Lauraine Diggins Fine Art",
+    "kind": "commercial",
+    "suburb": "North Caulfield",
+    "address": "5 Malakoff Street, North Caulfield VIC 3161",
+    "website": "https://www.diggins.com.au/",
+    "sourceUrl": "https://diggins.com.au/",
+    "addressSourceUrl": "https://diggins.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.diggins.com.au/exhibitions/",
+    "hours": {
+      "2": [
+        600,
+        1080
+      ],
+      "3": [
+        600,
+        1080
+      ],
+      "4": [
+        600,
+        1080
+      ],
+      "5": [
+        600,
+        1080
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://diggins.com.au/",
+    "focus": [
+      "Australian art",
+      "Aboriginal art",
+      "historical art",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "North Caulfield",
+    "postcode": "3161",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "libby-edwards-galleries",
+    "name": "Libby Edwards Galleries",
+    "kind": "commercial",
+    "suburb": "South Yarra",
+    "address": "163A Williams Road, South Yarra VIC 3141",
+    "website": "https://libbyedwardsgalleries.com/",
+    "sourceUrl": "https://libbyedwardsgalleries.com/exhibition/dayle-bolton-art-of-dance/",
+    "addressSourceUrl": "https://libbyedwardsgalleries.com/exhibition/dayle-bolton-art-of-dance/",
+    "addressLastVerified": "2026-12-20",
+    "hoursNote": "Hours taken from an older (2024) exhibition page; the fetch tool returned a cached copy, so they may be out of date.",
+    "focus": [
+      "Australian art",
+      "painting",
+      "prints"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "South Yarra",
+    "postcode": "3141",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "lennox-st-gallery",
+    "name": "Lennox St. Gallery",
+    "kind": "commercial",
+    "suburb": "Richmond",
+    "address": "322-324 Lennox St, Richmond VIC 3121",
+    "website": "https://lennoxst.gallery/",
+    "sourceUrl": "https://lennoxst.gallery/",
+    "addressSourceUrl": "https://lennoxst.gallery/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://lennoxst.gallery/exhibitions/",
+    "hours": {
+      "2": [
+        660,
+        1080
+      ],
+      "3": [
+        660,
+        1080
+      ],
+      "4": [
+        660,
+        1080
+      ],
+      "5": [
+        660,
+        1080
+      ],
+      "6": [
+        660,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://lennoxst.gallery/",
+    "closures": [
+      {
+        "start": "2026-12-20",
+        "end": "2027-01-11",
+        "sourceUrl": "https://lennoxst.gallery/",
+        "quote": "Gallery Holiday Break 20 December 2026 - 11 January 2027"
+      }
+    ],
+    "focus": [
+      "contemporary art",
+      "painting",
+      "printmaking"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Richmond",
+    "postcode": "3121",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "beinart-gallery",
+    "name": "Beinart Gallery",
+    "kind": "commercial",
+    "suburb": "Brunswick",
+    "address": "307 Victoria Street, Brunswick VIC 3056",
+    "website": "https://beinart.org/",
+    "sourceUrl": "https://beinart.org/contact-us/",
+    "addressSourceUrl": "https://beinart.org/contact-us/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://beinart.org/pages/current-upcoming",
+    "hours": {
+      "0": [
+        660,
+        960
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://beinart.org/contact-us/",
+    "hoursNote": "Site says 'The gallery is closed between exhibitions' and 'closes for installation the week before each new show', so it is likely shut from 21 Dec 2026 until 16 Jan 2027, though no holiday dates are stated.",
+    "focus": [
+      "contemporary figurative art",
+      "pop surrealism",
+      "painting",
+      "sculpture"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Brunswick",
+    "postcode": "3056",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "lon-gallery",
+    "name": "LON Gallery",
+    "kind": "commercial",
+    "suburb": "Richmond",
+    "address": "136a Bridge Road, Richmond VIC 3121",
+    "website": "https://www.longallery.com/",
+    "sourceUrl": "https://longallery.com/about",
+    "addressSourceUrl": "https://longallery.com/about",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.longallery.com/exhibitions",
+    "hours": {
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://longallery.com/about",
+    "hoursNote": "About page shows a 'Closed' status label with no dates (possibly a live open/closed indicator).",
+    "focus": [
+      "contemporary art",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Richmond",
+    "postcode": "3121",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "mars-gallery",
+    "name": "MARS Gallery",
+    "kind": "commercial",
+    "suburb": "Windsor",
+    "address": "7 James Street, Windsor VIC 3181",
+    "website": "https://marsgallery.com.au/",
+    "sourceUrl": "https://marsgallery.com.au/events/",
+    "addressSourceUrl": "https://marsgallery.com.au/events/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://marsgallery.com.au/exhibitions/",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://marsgallery.com.au/events/",
+    "focus": [
+      "contemporary art",
+      "photography",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Windsor",
+    "postcode": "3181",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "magnet-galleries-melbourne",
+    "name": "MAGNET Galleries Melbourne",
+    "kind": "specialist",
+    "suburb": "Docklands",
+    "address": "15 Wharf St, The District, Docklands VIC 3008",
+    "website": "https://www.magnet.org.au/",
+    "sourceUrl": "https://www.magnet.org.au/",
+    "addressSourceUrl": "https://www.magnet.org.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.magnet.org.au/exhibitions",
+    "hours": {
+      "0": [
+        660,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        660,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.magnet.org.au/",
+    "focus": [
+      "photography",
+      "documentary photography",
+      "community exhibitions"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Docklands",
+    "postcode": "3008",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "seventh-gallery",
+    "name": "Seventh Gallery",
+    "kind": "artist-run",
+    "suburb": "Collingwood",
+    "address": "27 Wellington Street, Collingwood VIC 3066",
+    "website": "https://www.seventhgallery.org/",
+    "sourceUrl": "https://www.seventhgallery.org/",
+    "addressSourceUrl": "https://www.seventhgallery.org/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.seventhgallery.org/",
+    "hours": {
+      "3": [
+        720,
+        1080
+      ],
+      "4": [
+        720,
+        1080
+      ],
+      "5": [
+        720,
+        1080
+      ],
+      "6": [
+        720,
+        1080
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.seventhgallery.org/",
+    "hoursNote": "No summer break stated on the site; Lowanna runs across the holidays (9 Dec 2026 - 23 Jan 2027).",
+    "focus": [
+      "contemporary art",
+      "artist-run",
+      "experimental practice"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Collingwood",
+    "postcode": "3066",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "caves-melbourne",
+    "name": "CAVES",
+    "kind": "artist-run",
+    "suburb": "Melbourne",
+    "address": "Room 5, Level 8, 37 Swanston Street, Melbourne VIC 3000",
+    "website": "https://cavesgallery.com/",
+    "sourceUrl": "https://cavesgallery.com/info",
+    "addressSourceUrl": "https://cavesgallery.com/info",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://cavesgallery.com/exhibitions",
+    "hours": {
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://cavesgallery.com/info",
+    "hoursNote": "Hours apply during exhibitions; no show is listed after 'Aura' (closed 14 Nov 2026), so the gallery appears to be between shows.",
+    "focus": [
+      "contemporary art",
+      "artist-run"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "no-vacancy",
+    "name": "No Vacancy",
+    "kind": "commercial",
+    "suburb": "Melbourne",
+    "address": "Level 3, QV, 34-40 Jane Bell Lane, Melbourne VIC",
+    "website": "https://www.no-vacancy.com.au/",
+    "sourceUrl": "https://www.no-vacancy.com.au/",
+    "addressSourceUrl": "https://www.no-vacancy.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.no-vacancy.com.au/archive",
+    "hours": {
+      "1": [
+        480,
+        960
+      ],
+      "2": [
+        480,
+        960
+      ],
+      "3": [
+        480,
+        960
+      ],
+      "4": [
+        480,
+        960
+      ],
+      "5": [
+        480,
+        960
+      ],
+      "6": [
+        720,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.no-vacancy.com.au/",
+    "hoursNote": "Gallery and cafe. QV's own directory gives different hours (Thu-Fri to 5pm, Sat 10am-4pm); the gallery's own site used.",
+    "focus": [
+      "contemporary art",
+      "hire gallery",
+      "illustration",
+      "emerging artists"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "off-the-kerb-gallery",
+    "name": "Off the Kerb Gallery",
+    "kind": "commercial",
+    "suburb": "Collingwood",
+    "address": "66B Johnston St, Collingwood VIC 3066",
+    "website": "http://www.offthekerb.com.au/",
+    "sourceUrl": "http://www.offthekerb.com.au/",
+    "addressSourceUrl": "http://www.offthekerb.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "hours": {
+      "0": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1080
+      ],
+      "5": [
+        720,
+        1080
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "http://www.offthekerb.com.au/",
+    "hoursNote": "Home page shows a 'SUMMER BREAK' banner with no dates - likely closed now; check before visiting.",
+    "focus": [
+      "contemporary art",
+      "street art",
+      "hire gallery"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Collingwood",
+    "postcode": "3066",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "footscray-community-arts",
+    "name": "Footscray Community Arts",
+    "kind": "independent",
+    "suburb": "Footscray",
+    "address": "45 Moreland Street, Footscray VIC 3011",
+    "website": "https://footscrayarts.com/",
+    "sourceUrl": "https://footscrayarts.com/plan-your-visit/",
+    "addressSourceUrl": "https://footscrayarts.com/plan-your-visit/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://footscrayarts.com/events/",
+    "hours": {
+      "2": [
+        570,
+        1020
+      ],
+      "3": [
+        570,
+        1020
+      ],
+      "4": [
+        570,
+        1020
+      ],
+      "5": [
+        570,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://footscrayarts.com/plan-your-visit/",
+    "hoursNote": "Centre hours; no separate gallery hours given.",
+    "focus": [
+      "community arts",
+      "contemporary art",
+      "multi-arts centre"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Footscray",
+    "postcode": "3011",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "gasworks-arts-park",
+    "name": "Gasworks Arts Park",
+    "kind": "independent",
+    "suburb": "Albert Park",
+    "address": "21 Graham Street, Albert Park VIC 3206",
+    "website": "https://gasworks.org.au/",
+    "sourceUrl": "https://gasworks.org.au/?p=103",
+    "addressSourceUrl": "https://gasworks.org.au/?p=103",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://gasworks.org.au/whats-on",
+    "hoursNote": "Site gives conflicting gallery hours: About page says Foyer Gallery and Angela Robarts-Bird Gallery open daily 10am-4pm, closed public holidays; exhibition pages say 'Monday to Saturday: 10am - 4.30pm, Sunday: 10am - 3pm'. No hours recorded. Office closed '23 December to 4 January' (office, not gall",
+    "focus": [
+      "contemporary art",
+      "community arts",
+      "resident artists",
+      "Midsumma"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Albert Park",
+    "postcode": "3206",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "victorian-artists-society",
+    "name": "Victorian Artists Society",
+    "kind": "independent",
+    "suburb": "East Melbourne",
+    "address": "430 Albert Street, East Melbourne VIC 3002",
+    "website": "https://vasgallery.org.au/",
+    "sourceUrl": "https://vasgallery.org.au/",
+    "addressSourceUrl": "https://vasgallery.org.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://vasgallery.org.au/What-s-On~1034",
+    "hours": {
+      "0": [
+        660,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        660,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://vasgallery.org.au/",
+    "hoursNote": "No Christmas/New Year closure stated on the site.",
+    "focus": [
+      "painting",
+      "drawing",
+      "traditional media",
+      "artist society"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "East Melbourne",
+    "postcode": "3002",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "print-council-of-australia-gallery",
+    "name": "PCA Gallery (Print Council of Australia)",
+    "kind": "specialist",
+    "suburb": "Southbank",
+    "address": "Studio 2, Guild, 152 Sturt St, Southbank VIC 3006",
+    "website": "https://printcouncil.org.au/",
+    "sourceUrl": "https://printcouncil.org.au/pcagallery",
+    "addressSourceUrl": "https://printcouncil.org.au/pcagallery",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://printcouncil.org.au/pcagallery",
+    "hours": {
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://printcouncil.org.au/pcagallery",
+    "focus": [
+      "printmaking",
+      "works on paper"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Southbank",
+    "postcode": "3006",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "djaa-djuwima",
+    "name": "Djaa Djuwima",
+    "kind": "first-nations-led",
+    "suburb": "Bendigo",
+    "address": "Bendigo Visitor Centre, 51-67 Pall Mall, Bendigo VIC 3550",
+    "website": "https://www.bendigoregion.com.au/arts-culture-theatres/space/djaa-djuwima",
+    "sourceUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/space/djaa-djuwima",
+    "addressSourceUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/space/djaa-djuwima",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/first-nations-art-and-djaa-djuwima",
+    "hours": {
+      "0": [
+        540,
+        990
+      ],
+      "1": [
+        540,
+        990
+      ],
+      "2": [
+        540,
+        990
+      ],
+      "3": [
+        540,
+        990
+      ],
+      "4": [
+        540,
+        990
+      ],
+      "5": [
+        540,
+        990
+      ],
+      "6": [
+        540,
+        990
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/space/djaa-djuwima",
+    "hoursNote": "Owned and managed by the City of Greater Bendigo; a First Nations gallery space - kind could equally be 'municipal'.",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "sourceUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/space/djaa-djuwima",
+        "quote": "(closed Christmas Day)"
+      }
+    ],
+    "focus": [
+      "First Nations art",
+      "Aboriginal art",
+      "community"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Bendigo",
+    "postcode": "3550",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "koorie-heritage-trust",
+    "name": "Koorie Heritage Trust",
+    "kind": "first-nations-led",
+    "suburb": "Melbourne",
+    "address": "Birrarung Building, Federation Square, Cnr Swanston & Flinders Streets, Melbourne VIC 3000",
+    "website": "https://kht.org.au/",
+    "sourceUrl": "https://kht.org.au/contact/",
+    "addressSourceUrl": "https://kht.org.au/contact/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://kht.org.au/whats-on/exhibitions/",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://kht.org.au/contact/",
+    "hoursNote": "No Christmas/New Year closure stated.",
+    "focus": [
+      "Aboriginal art",
+      "Victorian First Nations culture",
+      "collection"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "postcode": "3000",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "apy-gallery-melbourne",
+    "name": "APY Gallery Melbourne",
+    "kind": "first-nations-led",
+    "suburb": "Collingwood",
+    "address": "Shop 5, Collingwood Yards, 35 Johnston Street, Collingwood VIC",
+    "website": "https://www.apygallery.com/",
+    "sourceUrl": "https://www.apygallery.com/pages/apy-galleries",
+    "addressSourceUrl": "https://www.apygallery.com/pages/apy-galleries",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.apygallery.com/collections/melbourne-current",
+    "hoursNote": "No opening hours on the site.",
+    "closures": [
+      {
+        "start": "2026-12-19",
+        "end": "2027-01-11",
+        "sourceUrl": "https://www.apygallery.com/pages/apy-galleries",
+        "quote": "All galleries close 19 December, reopening from 12 January."
+      }
+    ],
+    "focus": [
+      "Aboriginal art",
+      "APY Lands art centres",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Collingwood",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "acmi",
+    "name": "ACMI",
+    "kind": "major-institution",
+    "suburb": "Melbourne",
+    "address": "Fed Square, Flinders St (between Swanston St and Russell St), Melbourne VIC",
+    "website": "https://www.acmi.net.au/",
+    "sourceUrl": "https://www.acmi.net.au/visit",
+    "addressSourceUrl": "https://www.acmi.net.au/visit",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.acmi.net.au/whats-on/",
+    "hours": {
+      "0": [
+        600,
+        1020
+      ],
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.acmi.net.au/visit",
+    "hoursNote": "Postcode not stated on the visit page. Some exhibitions (e.g. Lifelike) are ticketed.",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "sourceUrl": "https://www.acmi.net.au/visit",
+        "quote": "closed Christmas Day 25 Dec"
+      }
+    ],
+    "focus": [
+      "moving image",
+      "film",
+      "video games",
+      "digital art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "state-library-victoria",
+    "name": "State Library Victoria",
+    "kind": "major-institution",
+    "suburb": "Melbourne",
+    "address": "328 Swanston Street, Melbourne VIC 3000",
+    "website": "https://www.slv.vic.gov.au/",
+    "sourceUrl": "https://slv.vic.gov.au/visit/opening-hours",
+    "addressSourceUrl": "https://slv.vic.gov.au/visit/opening-hours",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.slv.vic.gov.au/whats-on",
+    "hours": {
+      "0": [
+        600,
+        1080
+      ],
+      "1": [
+        600,
+        1080
+      ],
+      "2": [
+        600,
+        1080
+      ],
+      "3": [
+        600,
+        1080
+      ],
+      "4": [
+        600,
+        1080
+      ],
+      "5": [
+        600,
+        1080
+      ],
+      "6": [
+        600,
+        1080
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://slv.vic.gov.au/visit/opening-hours",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "sourceUrl": "https://slv.vic.gov.au/visit/opening-hours",
+        "quote": "Christmas Day, Boxing Day and New Year's Day: The Library is closed."
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://slv.vic.gov.au/visit/opening-hours",
+        "quote": "Christmas Day, Boxing Day and New Year's Day: The Library is closed."
+      }
+    ],
+    "focus": [
+      "library collections",
+      "photography",
+      "history",
+      "contemporary art commissions"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "postcode": "3000",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "potter-museum-of-art",
+    "name": "The Potter Museum of Art",
+    "kind": "university",
+    "suburb": "Parkville",
+    "address": "Corner Swanston Street and Masson Road, Parkville VIC 3010",
+    "website": "https://potter-museum.unimelb.edu.au/",
+    "sourceUrl": "https://potter-museum.unimelb.edu.au/visit/plan-your-visit",
+    "addressSourceUrl": "https://potter-museum.unimelb.edu.au/visit/plan-your-visit",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://potter-museum.unimelb.edu.au/whats-on/exhibitions",
+    "hours": {
+      "2": [
+        660,
+        1020
+      ],
+      "3": [
+        660,
+        1020
+      ],
+      "4": [
+        660,
+        1020
+      ],
+      "5": [
+        660,
+        1020
+      ],
+      "6": [
+        660,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://potter-museum.unimelb.edu.au/visit/plan-your-visit",
+    "closures": [
+      {
+        "start": "2026-12-20",
+        "end": "2027-02-11",
+        "sourceUrl": "https://potter-museum.unimelb.edu.au/visit/plan-your-visit",
+        "quote": "The Potter Museum of Art is closed for installation and reopening on Friday 12 February 2027."
+      }
+    ],
+    "focus": [
+      "contemporary art",
+      "Australian art",
+      "university collection",
+      "textile"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Parkville",
+    "postcode": "3010",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "old-quad-unimelb",
+    "name": "Old Quad, The University of Melbourne",
+    "kind": "university",
+    "suburb": "Parkville",
+    "address": "Old Quad, North Wing (Building 150), Parkville Campus, The University of Melbourne, Parkville VIC 3052",
+    "website": "https://www.unimelb.edu.au/old-quad",
+    "sourceUrl": "https://www.unimelb.edu.au/old-quad/visit",
+    "addressSourceUrl": "https://www.unimelb.edu.au/old-quad/visit",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://potter-museum.unimelb.edu.au/whats-on/exhibitions",
+    "hours": {
+      "1": [
+        600,
+        1020
+      ],
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.unimelb.edu.au/old-quad/visit",
+    "hoursNote": "The visit page also says 'Old Quad is closed for installation' with no dates; the next exhibition opens 22 Feb 2027.",
+    "focus": [
+      "university collections",
+      "art history",
+      "prints and drawings"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Parkville",
+    "postcode": "3052",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "rmit-design-hub-gallery",
+    "name": "RMIT Design Hub Gallery",
+    "kind": "university",
+    "suburb": "Carlton",
+    "address": "Level 2, Building 100, RMIT University, Corner Victoria & Swanston St, Carlton VIC 3053",
+    "website": "https://www.rmit.edu.au/about/culture/galleries",
+    "sourceUrl": "https://www.rmit.edu.au/about/culture/galleries",
+    "addressSourceUrl": "https://www.rmit.edu.au/about/culture/galleries",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.rmit.edu.au/about/culture/galleries",
+    "hours": {
+      "2": [
+        660,
+        1020
+      ],
+      "3": [
+        660,
+        1020
+      ],
+      "4": [
+        660,
+        1020
+      ],
+      "5": [
+        660,
+        1020
+      ],
+      "6": [
+        720,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.rmit.edu.au/about/culture/galleries",
+    "hoursNote": "Hours apply during exhibitions; no exhibition is listed for Design Hub Gallery between 20 Dec 2026 and 25 Feb 2027.",
+    "focus": [
+      "design",
+      "fashion",
+      "architecture",
+      "contemporary art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Carlton",
+    "postcode": "3053",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "mada-gallery",
+    "name": "MADA Gallery, Monash University",
+    "kind": "university",
+    "suburb": "Caulfield East",
+    "address": "Building D, Ground Floor, Monash University Caulfield Campus, 900 Dandenong Road, Caulfield East VIC 3145",
+    "website": "https://www.monash.edu/mada/about-us/galleries/mada-gallery",
+    "sourceUrl": "https://www.monash.edu/mada/about-us/galleries/mada-gallery/plan-your-visit",
+    "addressSourceUrl": "https://www.monash.edu/mada/about-us/galleries/mada-gallery/plan-your-visit",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.monash.edu/mada/events",
+    "hours": {
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.monash.edu/mada/about-us/galleries/mada-gallery/plan-your-visit",
+    "hoursNote": "Labelled 'Opening hours during exhibitions'. No exhibition is currently listed, so the gallery is probably closed until its next show.",
+    "focus": [
+      "art",
+      "design",
+      "architecture",
+      "contemporary art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Caulfield East",
+    "postcode": "3145",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "city-gallery",
+    "name": "City Gallery",
+    "kind": "municipal",
+    "suburb": "Melbourne",
+    "address": "Melbourne Town Hall, 110 Swanston Street, Melbourne VIC (enter via Customer Relations)",
+    "website": "https://citycollection.melbourne.vic.gov.au/collection-information/city-gallery/",
+    "sourceUrl": "https://citycollection.melbourne.vic.gov.au/collection-information/city-gallery/",
+    "addressSourceUrl": "https://citycollection.melbourne.vic.gov.au/collection-information/city-gallery/",
+    "addressLastVerified": "2026-12-20",
+    "hours": {
+      "1": [
+        510,
+        1020
+      ],
+      "2": [
+        510,
+        1020
+      ],
+      "3": [
+        510,
+        1020
+      ],
+      "4": [
+        510,
+        1020
+      ],
+      "5": [
+        510,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://citycollection.melbourne.vic.gov.au/collection-information/city-gallery/",
+    "hoursNote": "Closed public holidays (no specific dates given). Postcode not stated.",
+    "focus": [
+      "City of Melbourne Art and Heritage Collection",
+      "photography",
+      "Melbourne history"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Melbourne",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "the-dax-centre",
+    "name": "The Dax Centre",
+    "kind": "specialist",
+    "suburb": "Parkville",
+    "address": "Kenneth Myer Building, 30 Royal Parade, Parkville VIC 3010",
+    "website": "https://daxcentre.org/",
+    "sourceUrl": "https://www.daxcentre.org/whats-on",
+    "addressSourceUrl": "https://www.daxcentre.org/whats-on",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.daxcentre.org/whats-on",
+    "hours": {
+      "3": [
+        660,
+        930
+      ],
+      "4": [
+        660,
+        930
+      ],
+      "5": [
+        660,
+        930
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.daxcentre.org/whats-on",
+    "focus": [
+      "art and mental health",
+      "lived experience",
+      "contemporary art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Parkville",
+    "postcode": "3010",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "the-torch-gallery",
+    "name": "The Torch Gallery",
+    "kind": "first-nations-led",
+    "suburb": "Carlton",
+    "address": "146 Elgin St, Carlton VIC 3053",
+    "website": "https://thetorch.org.au/",
+    "sourceUrl": "https://thetorch.org.au/visit-the-torch/",
+    "addressSourceUrl": "https://thetorch.org.au/visit-the-torch/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://thetorch.org.au/exhibitions/",
+    "hours": {
+      "3": [
+        780,
+        960
+      ],
+      "4": [
+        780,
+        960
+      ],
+      "5": [
+        780,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://thetorch.org.au/visit-the-torch/",
+    "focus": [
+      "First Nations art",
+      "artists with lived experience of incarceration",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Carlton",
+    "postcode": "3053",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "manningham-art-gallery",
+    "name": "Manningham Art Gallery",
+    "kind": "municipal",
+    "suburb": "Doncaster",
+    "address": "687 Doncaster Road, Doncaster VIC",
+    "website": "https://www.manningham.vic.gov.au/venues/manningham-art-gallery",
+    "sourceUrl": "https://www.manningham.vic.gov.au/venues/manningham-art-gallery",
+    "addressSourceUrl": "https://www.manningham.vic.gov.au/venues/manningham-art-gallery",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.manningham.vic.gov.au/events",
+    "hoursNote": "Hours read from a cached copy of the venue page that was clearly from early 2026 or earlier (it says it reopens 'Saturday 4 February 2026'). Postcode not stated.",
+    "focus": [
+      "contemporary art",
+      "community",
+      "local artists"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Doncaster",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "town-hall-broadmeadows-gallery",
+    "name": "Town Hall Broadmeadows Gallery",
+    "kind": "municipal",
+    "suburb": "Broadmeadows",
+    "address": "10 Dimboola Road, Broadmeadows VIC 3047",
+    "website": "https://hume.vic.gov.au/Residents/Things-to-See-and-Do/Arts-and-Culture/Galleries",
+    "sourceUrl": "https://www.hume.vic.gov.au/Things-to-do/Arts-and-Culture/Galleries/Together",
+    "addressSourceUrl": "https://www.hume.vic.gov.au/Things-to-do/Arts-and-Culture/Galleries/Together",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://hume.vic.gov.au/Residents/Things-to-See-and-Do/Arts-and-Culture/Galleries",
+    "hours": {
+      "3": [
+        660,
+        900
+      ],
+      "4": [
+        660,
+        900
+      ],
+      "5": [
+        660,
+        900
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.hume.vic.gov.au/Things-to-do/Arts-and-Culture/Galleries/Together",
+    "hoursNote": "No general gallery hours published; hours derived from the current exhibition's listed session days (Wed–Fri 11am–3pm, 69 listed days). Some dates over summer may be excluded - not verified.",
+    "focus": [
+      "community art",
+      "local artists",
+      "multicultural"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Broadmeadows",
+    "postcode": "3047",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "carlisle-street-arts-space",
+    "name": "Carlisle Street Arts Space",
+    "kind": "municipal",
+    "suburb": "St Kilda",
+    "address": "99a Carlisle Street, St Kilda VIC 3182",
+    "website": "https://www.portphillip.vic.gov.au/explore-the-city/arts-and-creative-industries/galleries-and-studios/carlisle-street-arts-space",
+    "sourceUrl": "https://www.portphillip.vic.gov.au/explore-the-city/arts-and-creative-industries/galleries-and-studios/carlisle-street-arts-space",
+    "addressSourceUrl": "https://www.portphillip.vic.gov.au/explore-the-city/arts-and-creative-industries/galleries-and-studios/carlisle-street-arts-space",
+    "addressLastVerified": "2026-12-20",
+    "hours": {
+      "1": [
+        510,
+        1020
+      ],
+      "2": [
+        510,
+        1020
+      ],
+      "3": [
+        510,
+        1020
+      ],
+      "4": [
+        510,
+        1020
+      ],
+      "5": [
+        510,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.portphillip.vic.gov.au/explore-the-city/arts-and-creative-industries/galleries-and-studios/carlisle-street-arts-space",
+    "hoursNote": "Inside St Kilda Town Hall. Closed public holidays (no dates given).",
+    "focus": [
+      "community art",
+      "local artists",
+      "photography"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "St Kilda",
+    "postcode": "3182",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "frankston-arts-centre",
+    "name": "Frankston Arts Centre and Cube 37 Galleries",
+    "kind": "municipal",
+    "suburb": "Frankston",
+    "address": "27-37 Davey Street, Frankston VIC 3199",
+    "website": "https://artscentre.frankston.vic.gov.au/",
+    "sourceUrl": "https://artscentre.frankston.vic.gov.au/Contact",
+    "addressSourceUrl": "https://artscentre.frankston.vic.gov.au/Contact",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions",
+    "hours": {
+      "2": [
+        600,
+        1020
+      ],
+      "3": [
+        600,
+        1020
+      ],
+      "4": [
+        600,
+        1020
+      ],
+      "5": [
+        600,
+        1020
+      ],
+      "6": [
+        600,
+        840
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions/Jackie-Green",
+    "hoursNote": "Glass Cube (Cube 37 street front) is viewable from the street 'Dawn to Midnight'; interior access 'Tuesday to Friday 10-4:45 Saturday 10-2 Excl. Public Holidays'. Closed public holidays and long weekends (no dates given).",
+    "focus": [
+      "contemporary art",
+      "photography",
+      "street art",
+      "local artists"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Frankston",
+    "postcode": "3199",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery",
+    "name": "McClelland Sculpture Park + Gallery",
+    "kind": "independent",
+    "suburb": "Langwarrin",
+    "address": "390 McClelland Drive, Langwarrin VIC 3910",
+    "website": "https://mcclelland.org.au/",
+    "sourceUrl": "https://mcclelland.org.au/pages/getting-here",
+    "addressSourceUrl": "https://mcclelland.org.au/pages/getting-here",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://mcclelland.org.au/events",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://mcclelland.org.au/pages/booking",
+    "closures": [
+      {
+        "start": "2026-12-23",
+        "end": "2026-12-27",
+        "sourceUrl": "https://mcclelland.org.au/pages/booking",
+        "quote": "Closed: Wed 23 December – Sun 27 December 2026"
+      }
+    ],
+    "focus": [
+      "sculpture",
+      "sculpture park",
+      "Australian art",
+      "painting"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Langwarrin",
+    "postcode": "3910",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery",
+    "name": "Mornington Peninsula Regional Gallery",
+    "kind": "municipal",
+    "suburb": "Mornington",
+    "address": "Civic Reserve, Dunns Road, Mornington VIC 3931",
+    "website": "https://mprg.mornpen.vic.gov.au/",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/About/Visit",
+    "addressSourceUrl": "https://mprg.mornpen.vic.gov.au/About/Visit",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://mprg.mornpen.vic.gov.au/EXHIBITIONS",
+    "hours": {
+      "0": [
+        660,
+        960
+      ],
+      "2": [
+        660,
+        960
+      ],
+      "3": [
+        660,
+        960
+      ],
+      "4": [
+        660,
+        960
+      ],
+      "5": [
+        660,
+        960
+      ],
+      "6": [
+        660,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://mprg.mornpen.vic.gov.au/About/Visit",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "sourceUrl": "https://mprg.mornpen.vic.gov.au/About/Visit",
+        "quote": "Closed 25th, 26th, 30th and 31st December and 1st January."
+      },
+      {
+        "start": "2026-12-30",
+        "end": "2027-01-01",
+        "sourceUrl": "https://mprg.mornpen.vic.gov.au/About/Visit",
+        "quote": "Closed 25th, 26th, 30th and 31st December and 1st January."
+      }
+    ],
+    "focus": [
+      "Australian art",
+      "contemporary art",
+      "works on paper",
+      "collection"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Mornington",
+    "postcode": "3931",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "tarrawarra-museum-of-art",
+    "name": "TarraWarra Museum of Art",
+    "kind": "independent",
+    "suburb": "Healesville",
+    "address": "313 Healesville-Yarra Glen Road, Healesville VIC 3777",
+    "website": "https://www.twma.com.au/",
+    "sourceUrl": "https://twma.com.au/art-experience",
+    "addressSourceUrl": "https://twma.com.au/art-experience",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.twma.com.au/whats-on/",
+    "hours": {
+      "0": [
+        660,
+        1020
+      ],
+      "2": [
+        660,
+        1020
+      ],
+      "3": [
+        660,
+        1020
+      ],
+      "4": [
+        660,
+        1020
+      ],
+      "5": [
+        660,
+        1020
+      ],
+      "6": [
+        660,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.twma.com.au/visit/?anchor=ticketed#st-ticketed",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "sourceUrl": "https://www.twma.com.au/visit/?anchor=ticketed#st-ticketed",
+        "quote": "Open Public Holidays except Christmas, Boxing Day and New Years Day."
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://www.twma.com.au/visit/?anchor=ticketed#st-ticketed",
+        "quote": "Open Public Holidays except Christmas, Boxing Day and New Years Day."
+      }
+    ],
+    "focus": [
+      "Australian modern and contemporary art",
+      "collection",
+      "sculpture",
+      "landscape"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Healesville",
+    "postcode": "3777",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "montsalvat",
+    "name": "Montsalvat",
+    "kind": "independent",
+    "suburb": "Eltham",
+    "address": "7 Hillcrest Ave, Eltham VIC 3095",
+    "website": "https://montsalvat.com.au/",
+    "sourceUrl": "https://montsalvat.com.au/visit/",
+    "addressSourceUrl": "https://montsalvat.com.au/visit/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://montsalvat.com.au/whats-on/",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://montsalvat.com.au/visit/",
+    "hoursNote": "Holiday hours: open Sat 26 & Sun 27 Dec, Wed 30 & Thu 31 Dec, Sat 2 & Sun 3 Jan.",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "sourceUrl": "https://montsalvat.com.au/visit/",
+        "quote": "Friday 25th December – Closed"
+      },
+      {
+        "start": "2026-12-28",
+        "end": "2026-12-29",
+        "sourceUrl": "https://montsalvat.com.au/visit/",
+        "quote": "Monday 28th December – Closed; Tuesday 29th December – Closed"
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://montsalvat.com.au/visit/",
+        "quote": "Friday 1st January – Closed"
+      }
+    ],
+    "focus": [
+      "artists' colony",
+      "painting",
+      "printmaking",
+      "craft"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Eltham",
+    "postcode": "3095",
+    "region": "Melbourne",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "central-goldfields-art-gallery",
+    "name": "Central Goldfields Art Gallery",
+    "kind": "municipal",
+    "suburb": "Maryborough",
+    "address": "Old Fire Station, 1 Neill Street, Maryborough VIC",
+    "website": "https://www.centralgoldfieldsartgallery.com.au/",
+    "sourceUrl": "https://www.centralgoldfieldsartgallery.com.au/",
+    "addressSourceUrl": "https://www.centralgoldfieldsartgallery.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://centralgoldfieldsartgallery.com.au/What-s-on~182",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.centralgoldfieldsartgallery.com.au/",
+    "closures": [
+      {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "sourceUrl": "https://www.centralgoldfieldsartgallery.com.au/",
+        "quote": "The Gallery will also be closed from 24 December 2026 and reopen at 10am on Saturday 2 January 2027."
+      }
+    ],
+    "focus": [
+      "regional gallery",
+      "contemporary art",
+      "textile",
+      "drawing"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Maryborough",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "east-gippsland-art-gallery",
+    "name": "East Gippsland Art Gallery",
+    "kind": "independent",
+    "suburb": "Bairnsdale",
+    "address": "2 Nicholson Street, Bairnsdale VIC 3875",
+    "website": "https://www.eastgippslandartgallery.org.au/",
+    "sourceUrl": "https://www.eastgippslandartgallery.org.au/exhibitions-2026",
+    "addressSourceUrl": "https://www.eastgippslandartgallery.org.au/exhibitions-2026",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.eastgippslandartgallery.org.au/exhibitions-2026",
+    "hours": {
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        840
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.eastgippslandartgallery.org.au/exhibitions-2026",
+    "hoursNote": "Site says 'Closed Public Holidays' but gives no specific Christmas/New Year closure dates.",
+    "focus": [
+      "regional gallery",
+      "contemporary art",
+      "works on paper",
+      "local artists"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Bairnsdale",
+    "postcode": "3875",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "gippsland-art-gallery",
+    "name": "Gippsland Art Gallery",
+    "kind": "municipal",
+    "suburb": "Sale",
+    "address": "70 Foster Street, Sale VIC",
+    "website": "https://gippslandartgallery.com/",
+    "sourceUrl": "https://www.gippslandartgallery.com/visit/about",
+    "addressSourceUrl": "https://www.gippslandartgallery.com/visit/about",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://gippslandartgallery.com/whats-on/exhibitions",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        540,
+        1050
+      ],
+      "2": [
+        540,
+        1050
+      ],
+      "3": [
+        540,
+        1050
+      ],
+      "4": [
+        540,
+        1050
+      ],
+      "5": [
+        540,
+        1050
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.gippslandartgallery.com/visit/about",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "sourceUrl": "https://www.gippslandartgallery.com/visit/about",
+        "quote": "Closed Christmas Day."
+      }
+    ],
+    "focus": [
+      "regional gallery",
+      "Australian art",
+      "collection",
+      "stained glass"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Sale",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "latrobe-regional-gallery",
+    "name": "Latrobe Regional Gallery",
+    "kind": "municipal",
+    "suburb": "Morwell",
+    "address": "138 Commercial Road, Morwell VIC 3840",
+    "website": "https://latroberegionalgallery.com/",
+    "sourceUrl": "https://latroberegionalgallery.com/exhibitions/",
+    "addressSourceUrl": "https://latroberegionalgallery.com/exhibitions/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://latroberegionalgallery.com/exhibitions/",
+    "hours": {
+      "1": [
+        600,
+        960
+      ],
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://latroberegionalgallery.com/exhibitions/",
+    "closures": [
+      {
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "sourceUrl": "https://latroberegionalgallery.com/exhibitions/",
+        "quote": "Closed Christmas Day, Boxing Day, New Year's Day."
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "sourceUrl": "https://latroberegionalgallery.com/exhibitions/",
+        "quote": "Closed Christmas Day, Boxing Day, New Year's Day."
+      }
+    ],
+    "focus": [
+      "regional gallery",
+      "contemporary art",
+      "Gippsland artists",
+      "ceramics"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Morwell",
+    "postcode": "3840",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "la-trobe-art-institute",
+    "name": "La Trobe Art Institute",
+    "kind": "university",
+    "suburb": "Bendigo",
+    "address": "121 View Street, Bendigo VIC",
+    "website": "https://www.latrobe.edu.au/art-institute",
+    "sourceUrl": "https://www.latrobe.edu.au/art-institute/about/visit-la-trobe-art-institute",
+    "addressSourceUrl": "https://www.latrobe.edu.au/art-institute/about/visit-la-trobe-art-institute",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.latrobe.edu.au/art-institute/exhibitions",
+    "hours": {
+      "0": [
+        720,
+        1020
+      ],
+      "3": [
+        720,
+        1020
+      ],
+      "4": [
+        720,
+        1020
+      ],
+      "5": [
+        720,
+        1020
+      ],
+      "6": [
+        720,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.latrobe.edu.au/art-institute/about/visit-la-trobe-art-institute",
+    "focus": [
+      "contemporary art",
+      "university collection",
+      "First Nations art"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Bendigo",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "federation-university-post-office-gallery",
+    "name": "Post Office Gallery, Federation University",
+    "kind": "university",
+    "suburb": "Ballarat",
+    "address": "Cnr Sturt St and Lydiard St Nth, Ballarat VIC 3350",
+    "website": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/",
+    "sourceUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/",
+    "addressSourceUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/exhibitions/?currentPage=1&galleryStatus=2",
+    "hours": {
+      "4": [
+        750,
+        1020
+      ],
+      "5": [
+        750,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/",
+    "closures": [
+      {
+        "start": "2026-12-20",
+        "end": "2027-02-21",
+        "sourceUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/",
+        "quote": "The Gallery is currently closed and will reopen on Monday, 22 February 2027."
+      }
+    ],
+    "focus": [
+      "university gallery",
+      "contemporary art",
+      "Arts Academy"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Ballarat",
+    "postcode": "3350",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "stockroom-kyneton",
+    "name": "Stockroom",
+    "kind": "commercial",
+    "suburb": "Kyneton",
+    "address": "Piper Street, Kyneton VIC",
+    "website": "https://stockroom.squarespace.com/",
+    "sourceUrl": "https://stockroom.squarespace.com/about",
+    "addressSourceUrl": "https://stockroom.squarespace.com/about",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://stockroom.squarespace.com/next",
+    "hours": {
+      "0": [
+        660,
+        960
+      ],
+      "4": [
+        630,
+        1020
+      ],
+      "5": [
+        630,
+        1020
+      ],
+      "6": [
+        630,
+        1020
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://stockroom.squarespace.com/about",
+    "focus": [
+      "contemporary art",
+      "ceramics",
+      "painting",
+      "works on paper"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Kyneton",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "convent-gallery-daylesford",
+    "name": "The Convent Gallery",
+    "kind": "commercial",
+    "suburb": "Daylesford",
+    "address": "7 Daly Street, Daylesford VIC 3460",
+    "website": "https://conventgallery.com.au/",
+    "sourceUrl": "https://conventgallery.com.au/?p=212",
+    "addressSourceUrl": "https://conventgallery.com.au/?p=212",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://conventgallery.com.au/?p=212",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://conventgallery.com.au/?p=212",
+    "focus": [
+      "painting",
+      "sculpture",
+      "ceramics",
+      "historic building"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Daylesford",
+    "postcode": "3460",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "west-gippsland-arts-centre",
+    "name": "West Gippsland Arts Centre",
+    "kind": "municipal",
+    "suburb": "Warragul",
+    "address": "1 Civic Place, Warragul VIC 3820",
+    "website": "https://www.wgac.com.au/",
+    "sourceUrl": "https://wgac.com.au/exhibition/gippsland-vce-art-exhibition-2026/",
+    "addressSourceUrl": "https://wgac.com.au/exhibition/gippsland-vce-art-exhibition-2026/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://wgac.com.au/exhibitions/",
+    "hoursNote": "Site gives conflicting hours: meta description says 'open 10am to 4pm from Monday to Friday'; contact section says 'Monday to Friday 9am - 5pm' (appears to be office/contact hours). No gallery hours recorded.",
+    "focus": [
+      "arts centre gallery",
+      "student art",
+      "local artists"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Warragul",
+    "postcode": "3820",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "platform-arts",
+    "name": "Platform Arts",
+    "kind": "contemporary-org",
+    "suburb": "Geelong",
+    "address": "60 Little Malop Street, Geelong VIC 3220",
+    "website": "https://platformarts.org.au/",
+    "sourceUrl": "https://platformarts.org.au/",
+    "addressSourceUrl": "https://platformarts.org.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://platformarts.org.au/",
+    "hours": {
+      "2": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://platformarts.org.au/",
+    "focus": [
+      "contemporary art",
+      "emerging artists",
+      "artist development"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Geelong",
+    "postcode": "3220",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "meeniyan-art-gallery",
+    "name": "Meeniyan Art Gallery",
+    "kind": "independent",
+    "suburb": "Meeniyan",
+    "address": "84 Whitelaw Street, Meeniyan VIC 3956",
+    "website": "https://www.meeniyanartgallery.com.au/",
+    "sourceUrl": "https://meeniyanartgallery.com.au/?p=921",
+    "addressSourceUrl": "https://meeniyanartgallery.com.au/?p=921",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.meeniyanartgallery.com.au/exhibitions",
+    "hours": {
+      "0": [
+        600,
+        960
+      ],
+      "1": [
+        600,
+        960
+      ],
+      "3": [
+        600,
+        960
+      ],
+      "4": [
+        600,
+        960
+      ],
+      "5": [
+        600,
+        960
+      ],
+      "6": [
+        600,
+        960
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://meeniyanartgallery.com.au/?p=921",
+    "hoursNote": "Volunteer-run; site says it sometimes cannot open and suggests phoning ahead.",
+    "focus": [
+      "regional gallery",
+      "South Gippsland artists",
+      "painting",
+      "craft"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Meeniyan",
+    "postcode": "3956",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
+  },
+  {
+    "id": "queenscliffe-neighbourhood-house-gallery",
+    "name": "Queenscliffe Neighbourhood House Gallery",
+    "kind": "independent",
+    "suburb": "Queenscliff",
+    "address": "Queenscliffe Neighbourhood House, 3 Tobin Drive, Queenscliff VIC 3225",
+    "website": "https://www.qnhousegallery.com.au/",
+    "sourceUrl": "https://www.qnhousegallery.com.au/",
+    "addressSourceUrl": "https://www.qnhousegallery.com.au/",
+    "addressLastVerified": "2026-12-20",
+    "programmeUrl": "https://www.qnhousegallery.com.au/current-exhibition.html",
+    "hours": {
+      "1": [
+        570,
+        900
+      ],
+      "2": [
+        570,
+        900
+      ],
+      "3": [
+        570,
+        900
+      ],
+      "4": [
+        570,
+        900
+      ],
+      "5": [
+        570,
+        780
+      ]
+    },
+    "hoursVerified": true,
+    "hoursSourceUrl": "https://www.qnhousegallery.com.au/current-exhibition.html",
+    "hoursNote": "Weekend opening (11am-4pm) applies to the current Summer Salon exhibition only, so not included in regular hours.",
+    "focus": [
+      "community gallery",
+      "local artists",
+      "printmaking"
+    ],
+    "lastVerified": "2026-12-20",
+    "countryCode": "AU",
+    "stateCode": "VIC",
+    "locality": "Queenscliff",
+    "postcode": "3225",
+    "region": "Regional VIC",
+    "timeZone": "Australia/Melbourne"
   }
 ]

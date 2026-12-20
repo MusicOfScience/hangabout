@@ -3294,5 +3294,2915 @@
     "sourceUrl": "https://www.artgalleryofballarat.com.au/exhibitions/next-gen-2027/",
     "sourceDateText": "The exhibition is open daily between 23 Jan – 21 Mar 2027",
     "lastVerified": "2026-12-19"
+  },
+  {
+    "id": "alcaston-gallery-gulf-country-in-mind-all-about-art-annual-collectors-exhibit-2027",
+    "venueId": "alcaston-gallery",
+    "title": "Gulf Country in Mind - All About Art | Annual Collectors' Exhibition",
+    "artists": [
+      "Ginger Riley",
+      "Sally Gabori"
+    ],
+    "startDate": "2027-02-03",
+    "endDate": "2027-03-05",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "Alcaston Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.alcastongallery.com.au/melbourne-gallery/upcoming/2460-gulf-country-in-mind-all-about-art-annual-collectors-exhibition",
+    "sourceDateText": "03-Feb-2027 - 05-Mar-2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "arc-one-gallery-the-sacred-petrichor-featuring-loren-marks-2027",
+    "venueId": "arc-one-gallery",
+    "title": "The Sacred Petrichor - featuring Loren Marks",
+    "artists": [
+      "Loren Marks"
+    ],
+    "startDate": "2027-02-03",
+    "endDate": "2027-03-06",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "ARC ONE Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://arcone.com.au/future-exhibitions",
+    "sourceDateText": "2027 ... 3 February - 6 March",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "arc-one-gallery-group-exhibition-2027",
+    "venueId": "arc-one-gallery",
+    "title": "Group Exhibition",
+    "artists": [],
+    "startDate": "2027-03-10",
+    "endDate": "2027-04-17",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "ARC ONE Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://arcone.com.au/future-exhibitions",
+    "sourceDateText": "2027 ... 10 March - 17 April",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "arc-one-gallery-honey-long-prue-stent-2027",
+    "venueId": "arc-one-gallery",
+    "title": "Honey Long & Prue Stent",
+    "artists": [
+      "Honey Long",
+      "Prue Stent"
+    ],
+    "startDate": "2027-04-21",
+    "endDate": "2027-05-29",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "ARC ONE Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://arcone.com.au/future-exhibitions",
+    "sourceDateText": "2027 ... 21 April - 29 May",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "d-lan-galleries-summer-jewels-2026-2026",
+    "venueId": "d-lan-galleries",
+    "title": "Summer Jewels 2026",
+    "artists": [],
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-30",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "D Lan Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://dlangalleries.com/exhibitions/",
+    "sourceDateText": "11 December - 30 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gallerysmith-quirky-flowers-for-life-s-colourful-moments-2027",
+    "venueId": "gallerysmith",
+    "title": "Quirky Flowers for Life's Colourful Moments",
+    "artists": [
+      "Junko Go"
+    ],
+    "startDate": "2027-01-28",
+    "endDate": "2027-02-20",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Gallerysmith",
+    "sourceType": "official",
+    "sourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "sourceDateText": "JANUARY | FEBRUARY 2027 ... Gallerysmith, January 28 - February 20",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gallerysmith-river-ballads-2027",
+    "venueId": "gallerysmith",
+    "title": "River Ballads",
+    "artists": [
+      "Lori Pensini"
+    ],
+    "startDate": "2027-02-25",
+    "endDate": "2027-03-20",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Gallerysmith",
+    "sourceType": "official",
+    "sourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "sourceDateText": "MARCH | APRIL | MAY 2027 ... Gallerysmith, February 25 - March 20",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gallerysmith-penelope-davis-2027",
+    "venueId": "gallerysmith",
+    "title": "Penelope Davis",
+    "artists": [
+      "Penelope Davis"
+    ],
+    "startDate": "2027-06-17",
+    "endDate": "2027-07-10",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Gallerysmith",
+    "sourceType": "official",
+    "sourceUrl": "https://gallerysmith.com.au/exhibitions",
+    "sourceDateText": "JUNE | JULY 2027 ... Gallerysmith, June 17 - July 10",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-the-painter-s-eye-3-curated-by-elyss-mccleary-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "The Painter's Eye 3 - curated by Elyss McCleary",
+    "artists": [],
+    "startDate": "2027-02-03",
+    "endDate": "2027-02-20",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 3 TO 20 FEBRUARY",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-tai-snaith-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "Tai Snaith",
+    "artists": [
+      "Tai Snaith"
+    ],
+    "startDate": "2027-02-24",
+    "endDate": "2027-03-13",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 24 FEBRUARY TO 13 MARCH",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-heidi-yardley-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "Heidi Yardley",
+    "artists": [
+      "Heidi Yardley"
+    ],
+    "startDate": "2027-03-17",
+    "endDate": "2027-04-03",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 17 MARCH TO 3 APRIL",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-autumn-2027-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "Autumn 2027",
+    "artists": [],
+    "startDate": "2027-04-07",
+    "endDate": "2027-04-24",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 7 TO 24 APRIL",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-kubota-fumikazu-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "Kubota Fumikazu",
+    "artists": [
+      "Kubota Fumikazu"
+    ],
+    "startDate": "2027-04-28",
+    "endDate": "2027-05-15",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 28 APRIL TO 15 MAY",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "nicholas-thompson-gallery-winter-works-on-paper-2027",
+    "venueId": "nicholas-thompson-gallery",
+    "title": "Winter Works on Paper",
+    "artists": [],
+    "startDate": "2027-06-09",
+    "endDate": "2027-06-26",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "works on paper"
+    ],
+    "sourceName": "Nicholas Thompson Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.nicholasthompsongallery.com.au/exhibitions/exhibitions/",
+    "sourceDateText": "2027 EXHIBITIONS ... 9 TO 26 JUNE",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "station-melbourne-is-a-rose-2026",
+    "venueId": "station-melbourne",
+    "title": "Is a Rose?",
+    "artists": [
+      "Zac Langdon-Pole"
+    ],
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-23",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "STATION Melbourne",
+    "sourceType": "official",
+    "sourceUrl": "https://stationgallery.com/exhibitions/?filter=melbourne",
+    "sourceDateText": "14 November – 23 December 2026",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "sophie-gannon-gallery-an-open-you-2027",
+    "venueId": "sophie-gannon-gallery",
+    "title": "An open you",
+    "artists": [
+      "Hugh van Schaick"
+    ],
+    "startDate": "2027-02-02",
+    "endDate": "2027-02-20",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Sophie Gannon Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://sophiegannongallery.com.au/exhibitions/",
+    "sourceDateText": "02 Feb 2027 – 20 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "sophie-gannon-gallery-our-lonely-labours-2027",
+    "venueId": "sophie-gannon-gallery",
+    "title": "Our Lonely Labours",
+    "artists": [
+      "Paul Spencer"
+    ],
+    "startDate": "2027-02-02",
+    "endDate": "2027-02-20",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Sophie Gannon Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://sophiegannongallery.com.au/exhibitions/",
+    "sourceDateText": "02 Feb 2027 – 20 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "lennox-st-gallery-stay-on-the-path-2027",
+    "venueId": "lennox-st-gallery",
+    "title": "Stay on the Path",
+    "artists": [
+      "Gavin Brown"
+    ],
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-30",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Lennox St. Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://lennoxst.gallery/",
+    "sourceDateText": "13 - 30 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "lennox-st-gallery-tender-ground-2027",
+    "venueId": "lennox-st-gallery",
+    "title": "Tender Ground",
+    "artists": [
+      "Kim Leutwyler"
+    ],
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-30",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "painting",
+      "installation",
+      "ceramics",
+      "printmedia"
+    ],
+    "sourceName": "Lennox St. Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://lennoxst.gallery/",
+    "sourceDateText": "13 - 30 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-hometown-2026",
+    "venueId": "beinart-gallery",
+    "title": "Hometown",
+    "artists": [
+      "Shaun Tan"
+    ],
+    "startDate": "2026-11-29",
+    "endDate": "2026-12-20",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2026-11-28",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2026 ... Opening reception: Nov 28th, 5 - 8pm On view: Nov 29th - Dec 20th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-antipodes-2027-2027",
+    "venueId": "beinart-gallery",
+    "title": "Antipodes 2027",
+    "artists": [],
+    "startDate": "2027-01-17",
+    "endDate": "2027-01-31",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-01-16",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jan 16th, 5 - 8pm On view: Jan 17th - Jan 31st",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-tight-spaces-2027",
+    "venueId": "beinart-gallery",
+    "title": "Tight Spaces",
+    "artists": [
+      "Richard Ahnert"
+    ],
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-corpus-amoenus-2027",
+    "venueId": "beinart-gallery",
+    "title": "Corpus Amoenus",
+    "artists": [
+      "Gerlanda di Francia"
+    ],
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-poket-myths-2027",
+    "venueId": "beinart-gallery",
+    "title": "Pokét Myths",
+    "artists": [
+      "Beachghost"
+    ],
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-daydreams-of-a-sleep-deprived-artist-2027",
+    "venueId": "beinart-gallery",
+    "title": "Daydreams of a Sleep Deprived Artist",
+    "artists": [
+      "Kat Young"
+    ],
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-wrenn-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Wrenn — Solo Exhibition",
+    "artists": [
+      "Wrenn"
+    ],
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-guardians-2027",
+    "venueId": "beinart-gallery",
+    "title": "Guardians",
+    "artists": [
+      "Stéphanie Kilgast"
+    ],
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-03-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm On view: Mar 7th - Mar 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-up-to-my-knees-2027",
+    "venueId": "beinart-gallery",
+    "title": "Up To My Knees",
+    "artists": [
+      "Annie Montgomerie"
+    ],
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-03-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm On view: Mar 7th - Mar 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-pint-sized-melbourne-pubs-in-miniature-2027",
+    "venueId": "beinart-gallery",
+    "title": "PINT-SIZED: Melbourne pubs in miniature",
+    "artists": [
+      "David Hourigan"
+    ],
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-03-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm On view: Mar 7th - Mar 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-the-mouse-2027",
+    "venueId": "beinart-gallery",
+    "title": "The Mouse",
+    "artists": [
+      "Mark Seabrook"
+    ],
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-28",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-03-06",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm On view: Mar 7th - Mar 28th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-dustin-myers-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Dustin Myers — Solo Exhibition",
+    "artists": [
+      "Dustin Myers"
+    ],
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-25",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-04-03",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Apr 3rd, 5 - 8pm On view: Apr 4th - Apr 25th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-izzy-faith-v-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Izzy Faith V. — Solo Exhibition",
+    "artists": [
+      "Izzy Faith V."
+    ],
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-25",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-04-03",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Apr 3rd, 5 - 8pm On view: Apr 4th - Apr 25th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-survival-instinct-2027",
+    "venueId": "beinart-gallery",
+    "title": "Survival Instinct",
+    "artists": [
+      "Tokyo Jesus"
+    ],
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-25",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-04-03",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Apr 3rd, 5 - 8pm On view: Apr 4th - Apr 25th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-ark-2027",
+    "venueId": "beinart-gallery",
+    "title": "ARK",
+    "artists": [
+      "S.V. Williams"
+    ],
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-25",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-04-03",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Apr 3rd, 5 - 8pm On view: Apr 4th - Apr 25th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-clementine-bal-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Clémentine Bal — Solo Exhibition",
+    "artists": [
+      "Clémentine Bal"
+    ],
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-25",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-04-03",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Apr 3rd, 5 - 8pm On view: Apr 4th - Apr 25th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-melissa-sue-stanley-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Melissa Sue Stanley — Solo Exhibition",
+    "artists": [
+      "Melissa Sue Stanley"
+    ],
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-23",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-01",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 1st, 5 - 8pm On view: May 2nd - May 23rd",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-ana-luna-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Ana Luna — Solo Exhibition",
+    "artists": [
+      "Ana Luna"
+    ],
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-23",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-01",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 1st, 5 - 8pm On view: May 2nd - May 23rd",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-ashlea-bechaz-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Ashlea Bechaz — Solo Exhibition",
+    "artists": [
+      "Ashlea Bechaz"
+    ],
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-23",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-01",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 1st, 5 - 8pm On view: May 2nd - May 23rd",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-hannakin-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Hannakin — Solo Exhibition",
+    "artists": [
+      "Hannakin"
+    ],
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-23",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-01",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 1st, 5 - 8pm On view: May 2nd - May 23rd",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-veks-van-hillik-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Veks Van Hillik — Solo Exhibition",
+    "artists": [
+      "Veks Van Hillik"
+    ],
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-23",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-01",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 1st, 5 - 8pm On view: May 2nd - May 23rd",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-vanishing-point-2027",
+    "venueId": "beinart-gallery",
+    "title": "Vanishing Point",
+    "artists": [
+      "Caroline Dewison"
+    ],
+    "startDate": "2027-05-30",
+    "endDate": "2027-06-20",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-29",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 29th, 5 - 8pm On view: May 30th - Jun 20th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-kazuhiro-hori-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Kazuhiro Hori — Solo Exhibition",
+    "artists": [
+      "Kazuhiro Hori"
+    ],
+    "startDate": "2027-05-30",
+    "endDate": "2027-06-20",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-29",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 29th, 5 - 8pm On view: May 30th - Jun 20th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-the-world-of-rume-2027",
+    "venueId": "beinart-gallery",
+    "title": "The World of Rume",
+    "artists": [
+      "Anya Boz"
+    ],
+    "startDate": "2027-05-30",
+    "endDate": "2027-06-20",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-29",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 29th, 5 - 8pm On view: May 30th - Jun 20th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-graven-idols-2027",
+    "venueId": "beinart-gallery",
+    "title": "Graven Idols",
+    "artists": [
+      "Sean Arkham"
+    ],
+    "startDate": "2027-05-30",
+    "endDate": "2027-06-20",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-05-29",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: May 29th, 5 - 8pm On view: May 30th - Jun 20th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-alex-eckman-lawn-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Alex Eckman-Lawn — Solo Exhibition",
+    "artists": [
+      "Alex Eckman-Lawn"
+    ],
+    "startDate": "2027-06-27",
+    "endDate": "2027-07-18",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-06-26",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jun 26th, 5 - 8pm On view: Jun 27th - Jul 18th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-snek-2027",
+    "venueId": "beinart-gallery",
+    "title": "SNEK",
+    "artists": [
+      "Sally Hastings"
+    ],
+    "startDate": "2027-06-27",
+    "endDate": "2027-07-18",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-06-26",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jun 26th, 5 - 8pm On view: Jun 27th - Jul 18th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-haejin-yoo-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Haejin Yoo — Solo Exhibition",
+    "artists": [
+      "Haejin Yoo"
+    ],
+    "startDate": "2027-06-27",
+    "endDate": "2027-07-18",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-06-26",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jun 26th, 5 - 8pm On view: Jun 27th - Jul 18th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "beinart-gallery-beatriz-bradaschii-solo-exhibition-2027",
+    "venueId": "beinart-gallery",
+    "title": "Beatriz Bradaschii — Solo Exhibition",
+    "artists": [
+      "Beatriz Bradaschii"
+    ],
+    "startDate": "2027-06-27",
+    "endDate": "2027-07-18",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "opening": {
+      "date": "2027-06-26",
+      "start": "17:00",
+      "end": "20:00"
+    },
+    "sourceName": "Beinart Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://beinart.org/pages/current-upcoming",
+    "sourceDateText": "2027 ... Opening reception: Jun 26th, 5 - 8pm On view: Jun 27th - Jul 18th",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mars-gallery-walled-idylls-2027",
+    "venueId": "mars-gallery",
+    "title": "Walled Idylls",
+    "artists": [
+      "Miranda Hine"
+    ],
+    "startDate": "2027-02-06",
+    "endDate": "2027-03-06",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "opening": {
+      "date": "2027-02-06",
+      "start": "16:00",
+      "end": "18:00"
+    },
+    "sourceName": "MARS Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://marsgallery.com.au/exhibitions/",
+    "sourceDateText": "6 Feb - 6 Mar 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "magnet-galleries-melbourne-magnet-summer-salon-2026",
+    "venueId": "magnet-galleries-melbourne",
+    "title": "MAGNET Summer Salon",
+    "artists": [],
+    "startDate": "2026-12-02",
+    "endDate": "2027-01-17",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "photography"
+    ],
+    "sourceName": "MAGNET Galleries Melbourne",
+    "sourceType": "official",
+    "sourceUrl": "https://www.magnet.org.au/exhibitions",
+    "sourceDateText": "2 December 2026 to 17 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "seventh-gallery-lowanna-2026",
+    "venueId": "seventh-gallery",
+    "title": "Lowanna",
+    "artists": [
+      "Kate Deane",
+      "Emma Salmon",
+      "Moorina Bonini"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-23",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "tags": [
+      "drawing",
+      "printmaking",
+      "installation",
+      "video"
+    ],
+    "sourceName": "Seventh Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.seventhgallery.org/content/exhibition-lowanna",
+    "sourceDateText": "09 Dec 2026 - 23 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gasworks-arts-park-revelry-2026",
+    "venueId": "gasworks-arts-park",
+    "title": "Revelry",
+    "artists": [
+      "Benjamin Storch",
+      "Caitlin E Littlewood",
+      "Cinda Manins",
+      "David Getty",
+      "Elizabeth Milsom",
+      "Fiona Abicare",
+      "John Meade",
+      "Jonathan Leahey",
+      "Kitty Calvert",
+      "Kris Coad",
+      "Lucy Rash",
+      "Robbie Harmsworth",
+      "Sasha Heath",
+      "Tricia Sabey"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-03",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "Gasworks Arts Park",
+    "sourceType": "official",
+    "sourceUrl": "https://gasworks.org.au/whats-on/revelry/",
+    "sourceDateText": "December 5, 2026–January 3, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gasworks-arts-park-midsumma-art-award-2027",
+    "venueId": "gasworks-arts-park",
+    "title": "Midsumma Art Award",
+    "artists": [],
+    "startDate": "2027-01-18",
+    "endDate": "2027-02-07",
+    "eventType": "prize exhibition",
+    "admission": "free",
+    "sourceName": "Gasworks Arts Park",
+    "sourceType": "official",
+    "sourceUrl": "https://gasworks.org.au/whats-on/midsumma-art-award/",
+    "sourceDateText": "January 18–February 7, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "victorian-artists-society-the-vas-studio-2026-2026",
+    "venueId": "victorian-artists-society",
+    "title": "The VAS Studio 2026",
+    "artists": [],
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-17",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "painting",
+      "drawing",
+      "sculpture"
+    ],
+    "sourceName": "Victorian Artists Society",
+    "sourceType": "official",
+    "sourceUrl": "https://vasgallery.org.au/The-VAS-Studio-2026~144984",
+    "sourceDateText": "16 Dec 2026 – 17 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "victorian-artists-society-the-vas-hansen-little-coterie-2026-2026",
+    "venueId": "victorian-artists-society",
+    "title": "The VAS Hansen Little Coterie 2026",
+    "artists": [
+      "Scott Bamford",
+      "Annie Forbes",
+      "Ramanpreet Kaur",
+      "Lachlan McKenzie",
+      "Marlon McKinnon"
+    ],
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-17",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "painting",
+      "drawing"
+    ],
+    "sourceName": "Victorian Artists Society",
+    "sourceType": "official",
+    "sourceUrl": "https://vasgallery.org.au/The-VAS-Hansen-Little-Coterie-2026~144985",
+    "sourceDateText": "16 Dec 2026 – 17 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "victorian-artists-society-vas-christmas-salon-2026-2026",
+    "venueId": "victorian-artists-society",
+    "title": "VAS Christmas Salon 2026",
+    "artists": [],
+    "startDate": "2026-11-25",
+    "endDate": "2027-01-10",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Victorian Artists Society",
+    "sourceType": "official",
+    "sourceUrl": "https://vasgallery.org.au/",
+    "sourceDateText": "25 Nov 2026 – 10 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "djaa-djuwima-their-stories-a-solo-series-2027-2027",
+    "venueId": "djaa-djuwima",
+    "title": "Their Stories: A Solo Series 2027",
+    "artists": [],
+    "startDate": "2027-01-23",
+    "endDate": "2027-06-07",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Djaa Djuwima",
+    "sourceType": "official",
+    "sourceUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/exhibitions/their-stories-a-solo-series-2027",
+    "sourceDateText": "23 Jan 2027 - 07 Jun 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "koorie-heritage-trust-koorie-art-show-14-2026",
+    "venueId": "koorie-heritage-trust",
+    "title": "Koorie Art Show 14",
+    "artists": [],
+    "startDate": "2026-12-05",
+    "endDate": "2027-07-11",
+    "eventType": "prize exhibition",
+    "admission": "free",
+    "tags": [
+      "installation",
+      "glass",
+      "weaving"
+    ],
+    "sourceName": "Koorie Heritage Trust",
+    "sourceType": "official",
+    "sourceUrl": "https://kht.org.au/whats-on/exhibitions/koorie-art-show-14/",
+    "sourceDateText": "5 December 2026 – 11 July 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "koorie-heritage-trust-koorie-art-show-young-mob-9-2026",
+    "venueId": "koorie-heritage-trust",
+    "title": "Koorie Art Show Young Mob 9",
+    "artists": [],
+    "startDate": "2026-12-05",
+    "endDate": "2027-07-11",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "Koorie Heritage Trust",
+    "sourceType": "official",
+    "sourceUrl": "https://kht.org.au/whats-on/exhibitions/young-mob-9/",
+    "sourceDateText": "5 December 2026 – 11 July 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "koorie-heritage-trust-koorie-culture-map-2026",
+    "venueId": "koorie-heritage-trust",
+    "title": "Koorie Culture Map",
+    "artists": [],
+    "startDate": "2026-06-10",
+    "endDate": "2028-06-11",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "Koorie Heritage Trust",
+    "sourceType": "official",
+    "sourceUrl": "https://kht.org.au/whats-on/exhibitions/koorie-culture-map/",
+    "sourceDateText": "10 June 2026 - 11 June 2028",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-feng-mengbo-long-march-restart-2026",
+    "venueId": "acmi",
+    "title": "Feng Mengbo: Long March Restart",
+    "artists": [
+      "Feng Mengbo"
+    ],
+    "startDate": "2026-08-19",
+    "endDate": "2027-05-16",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/feng-mengbo-long-march-restart/",
+    "sourceDateText": "10am – 5pm 19 Aug 2026 – 16 May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-play-on-2026",
+    "venueId": "acmi",
+    "title": "Play On",
+    "artists": [],
+    "startDate": "2026-08-24",
+    "endDate": "2027-01-31",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/play-on/",
+    "sourceDateText": "10am – 5pm Mon 24 Aug 2026 – Sun 31 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-lifelike-2026",
+    "venueId": "acmi",
+    "title": "Lifelike",
+    "artists": [],
+    "startDate": "2026-11-20",
+    "endDate": "2027-04-18",
+    "eventType": "exhibition",
+    "admission": "paid",
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/lifelike/",
+    "sourceDateText": "10am – 5pm Fri 20 Nov 2026 – Sun 18 Apr 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-bhenji-ra-dance-in-flames-2027",
+    "venueId": "acmi",
+    "title": "Bhenji Ra: Dance in Flames",
+    "artists": [
+      "Bhenji Ra"
+    ],
+    "startDate": "2027-01-11",
+    "endDate": "2027-04-11",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "video"
+    ],
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/bhenji-ra-dance-in-flames/",
+    "sourceDateText": "10am – 5pm Mon 11 Jan – Sun 11 Apr 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acmi-making-memoir-of-a-snail-2024",
+    "venueId": "acmi",
+    "title": "Making Memoir of a Snail",
+    "artists": [],
+    "startDate": "2024-08-08",
+    "endDate": "2027-07-01",
+    "eventType": "exhibition",
+    "admission": "free",
+    "tags": [
+      "animation"
+    ],
+    "sourceName": "ACMI",
+    "sourceType": "official",
+    "sourceUrl": "https://www.acmi.net.au/whats-on/making-memoir-of-a-snail/",
+    "sourceDateText": "10am – 5pm Thu 8 Aug 2024 – Thu 1 Jul 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "state-library-victoria-rebel-heart-love-letters-and-other-declarations-2026",
+    "venueId": "state-library-victoria",
+    "title": "Rebel Heart: Love letters and other declarations",
+    "artists": [
+      "Drew Pettifer",
+      "Paul Knight",
+      "Angie McMahon",
+      "Mindy Meng Wang",
+      "Mo'Ju",
+      "Amos Roach"
+    ],
+    "startDate": "2026-10-27",
+    "endDate": "2027-01-27",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "manuscripts",
+      "sound"
+    ],
+    "sourceName": "State Library Victoria",
+    "sourceType": "official",
+    "sourceUrl": "https://www.slv.vic.gov.au/rebel-heart-love-letters-and-other-declarations",
+    "sourceDateText": "Tuesday, 27 October 2026 - 10:00am–Wednesday, 27 January 2027 - 6:00pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "state-library-victoria-treaty-2024",
+    "venueId": "state-library-victoria",
+    "title": "Treaty",
+    "artists": [],
+    "startDate": "2024-10-27",
+    "endDate": "2027-01-31",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "State Library Victoria",
+    "sourceType": "official",
+    "sourceUrl": "https://www.slv.vic.gov.au/treaty",
+    "sourceDateText": "27 October 2024, 10:00am–31 January 2027, 6:00pm",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "state-library-victoria-world-of-the-book-2026",
+    "venueId": "state-library-victoria",
+    "title": "World of the Book",
+    "artists": [],
+    "startDate": "2026-07-04",
+    "endDate": "2027-04-11",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "sourceName": "State Library Victoria",
+    "sourceType": "official",
+    "sourceUrl": "https://www.slv.vic.gov.au/exhibitions/wotb-2026/",
+    "sourceDateText": "4 July 2026 – 11 April 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "state-library-victoria-you-have-a-new-memory-2026",
+    "venueId": "state-library-victoria",
+    "title": "You Have a New Memory",
+    "artists": [
+      "Mirka Mora",
+      "Hayley Millar Baker",
+      "Tiney Grant",
+      "Dorothea Francis",
+      "Margaret Francis"
+    ],
+    "startDate": "2026-08-07",
+    "endDate": "2027-06-27",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "photography",
+      "collage",
+      "drawing"
+    ],
+    "sourceName": "State Library Victoria",
+    "sourceType": "official",
+    "sourceUrl": "https://www.slv.vic.gov.au/exhibitions/yhanm-2026/",
+    "sourceDateText": "7 August 2026 – 27 June 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "potter-museum-of-art-essential-tension-2027",
+    "venueId": "potter-museum-of-art",
+    "title": "Essential Tension",
+    "artists": [
+      "John Brooks",
+      "Sarah Contos",
+      "Carly Tarkari Dodd",
+      "Jenna Lee",
+      "Glenda Nicholls",
+      "Garrawurra Women",
+      "Henry Jock Walker",
+      "Sera Waters",
+      "Regina Pilawuk Wilson"
+    ],
+    "startDate": "2027-02-12",
+    "endDate": "2027-06-12",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "textile",
+      "weaving",
+      "embroidery"
+    ],
+    "sourceName": "The Potter Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://potter-museum.unimelb.edu.au/whats-on/exhibitions/essential-tension",
+    "sourceDateText": "12 Feb 2027 – 12 June 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "old-quad-unimelb-8-ways-in-a-user-s-guide-to-art-history-2027",
+    "venueId": "old-quad-unimelb",
+    "title": "8 ways in: a user's guide to art history",
+    "artists": [
+      "Ralph Balson",
+      "Gordon Bennett",
+      "Pat Brassington",
+      "Lucien Boucher",
+      "Cornelis Cort",
+      "Bessie Davidson",
+      "Fortunato Depero",
+      "Ian Fairweather",
+      "Anne Ferran",
+      "Rosalie Gascoigne",
+      "Ogata Gekko",
+      "James Gleeson",
+      "Ludwig Hirschfeld-Mack",
+      "Vanessa Inkamala",
+      "Angelica Kauffmann",
+      "Inge King",
+      "Toribeyama Kunisada",
+      "Tommy McRae",
+      "Tracey Moffatt",
+      "Mike Parr",
+      "Marcantonio Raimondi",
+      "Hugh Ramsay",
+      "Diana Scultori",
+      "Renee So",
+      "Thanakupi",
+      "Ding Yangyong"
+    ],
+    "startDate": "2027-02-22",
+    "endDate": "2027-10-22",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "prints",
+      "drawings",
+      "woodblock",
+      "painting"
+    ],
+    "sourceName": "Old Quad, The University of Melbourne",
+    "sourceType": "official",
+    "sourceUrl": "https://potter-museum.unimelb.edu.au/whats-on/exhibitions/8-ways-in",
+    "sourceDateText": "22 Feb 2027 – 22 Oct 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "rmit-design-hub-gallery-fashion-refusal-acts-of-resistance-and-regeneration-2027",
+    "venueId": "rmit-design-hub-gallery",
+    "title": "Fashion Refusal: Acts of Resistance and Regeneration",
+    "artists": [
+      "Dani Andrée",
+      "Elizabeth Anya-Petrivna",
+      "Thea Basiliou",
+      "Remie Cibis",
+      "Safa El Samad",
+      "Laura Gardner",
+      "Clinton Hayden",
+      "Robyn Healy",
+      "Pia Interlandi",
+      "Rahni Maclean",
+      "Sally Mannall",
+      "MAiS",
+      "Teena Moffatt",
+      "Yoshinari Nishio",
+      "Timo Rissanen",
+      "Molly Ryan",
+      "Nova Star",
+      "Our Rags Magazine",
+      "Sort For Good",
+      "Textile Terrains",
+      "The Or Foundation",
+      "Adele Varcoe",
+      "Erica Wells"
+    ],
+    "startDate": "2027-02-26",
+    "endDate": "2027-04-24",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "fashion",
+      "textile"
+    ],
+    "sourceName": "RMIT Design Hub Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.rmit.edu.au/events/2027/february/fashion-refusal-acts-of-resistance-and-regeneration",
+    "sourceDateText": "26 Feb 2027 - 24 Apr 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "town-hall-broadmeadows-gallery-together-2026",
+    "venueId": "town-hall-broadmeadows-gallery",
+    "title": "Together",
+    "artists": [
+      "Nicholas Currie",
+      "Naveed Farro"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2027-05-28",
+    "eventType": "student exhibition",
+    "admission": "free",
+    "tags": [
+      "painting",
+      "film",
+      "sculpture"
+    ],
+    "sourceName": "Town Hall Broadmeadows Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.hume.vic.gov.au/Things-to-do/Arts-and-Culture/Galleries/Together",
+    "sourceDateText": "Wednesday, 09 December 2026 | 11:00 AM - 03:00 PM ... Friday, 28 May 2027 | 11:00 AM - 03:00 PM",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "frankston-arts-centre-alfonso-folle-2026",
+    "venueId": "frankston-arts-centre",
+    "title": "Alfonso Folle",
+    "artists": [
+      "Alfonso Folle"
+    ],
+    "startDate": "2026-10-15",
+    "endDate": "2027-01-30",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "photography"
+    ],
+    "sourceName": "Frankston Arts Centre and Cube 37 Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions/Alfonso-Folle",
+    "sourceDateText": "Thursday 15 October to Saturday 30 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "frankston-arts-centre-dark-water-2026",
+    "venueId": "frankston-arts-centre",
+    "title": "Dark Water",
+    "artists": [
+      "Liz Walker"
+    ],
+    "startDate": "2026-10-29",
+    "endDate": "2027-01-30",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "installation"
+    ],
+    "sourceName": "Frankston Arts Centre and Cube 37 Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions/Liz-Walker-Dark-Water",
+    "sourceDateText": "Thursday 29 October to Saturday 30 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "frankston-arts-centre-jackie-green-you-had-to-be-there-2026",
+    "venueId": "frankston-arts-centre",
+    "title": "Jackie Green: You Had To Be There",
+    "artists": [
+      "Jackie Green"
+    ],
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-30",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Frankston Arts Centre and Cube 37 Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions/Jackie-Green",
+    "sourceDateText": "Thursday 12 November to Saturday 30 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "frankston-arts-centre-a-corrington-family-collection-pavement-playground-a-street-2027",
+    "venueId": "frankston-arts-centre",
+    "title": "A Corrington Family Collection — Pavement Playground: A Street Art Odyssey, One Scrap at a Time",
+    "artists": [
+      "Ghostpatrol",
+      "Sixten",
+      "Kaff-eine",
+      "Lucy Lucy",
+      "Alias",
+      "Knifey",
+      "Gent 48",
+      "Tom Soyer",
+      "Vexta"
+    ],
+    "startDate": "2027-02-11",
+    "endDate": "2027-04-10",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "street art",
+      "stencil",
+      "mixed media"
+    ],
+    "sourceName": "Frankston Arts Centre and Cube 37 Galleries",
+    "sourceType": "official",
+    "sourceUrl": "https://artscentre.frankston.vic.gov.au/Whats-On/Art-Exhibitions/A-Corrington-Family-Collection",
+    "sourceDateText": "Thursday 11 February to Saturday 10 April",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mcclelland-sculpture-park-gallery-from-frankston-to-the-cities-five-decades-of-painting-by-ric-2026",
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "title": "From Frankston to the Cities: Five Decades of Painting by Rick Amor",
+    "artists": [
+      "Rick Amor"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2027-04-11",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "McClelland Sculpture Park + Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mcclelland.org.au/exhibitions",
+    "sourceDateText": "21 November 2026 – 11 April 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-gareth-sansom-muses-and-mischief-2026",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "Gareth Sansom: Muses and Mischief",
+    "artists": [
+      "Gareth Sansom"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-21",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "painting",
+      "collage"
+    ],
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Exhibitions/Current-exhibitions/Gareth-Sansom-Muses-and-Mischief",
+    "sourceDateText": "5 December 2026 - 21 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-southern-exposure-gareth-sansom-curating-mprg-collection-2026",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "Southern Exposure: Gareth Sansom curating MPRG Collection",
+    "artists": [
+      "Fred Williams"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-21",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "tags": [
+      "gouache"
+    ],
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Exhibitions/Current-exhibitions/Southern-Exposure-Gareth-Sansom-curating-MPRG-Collection",
+    "sourceDateText": "5 December 2026 - 21 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-warren-cooke-swirling-myth-fluid-lore-2026",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "Warren Cooke: Swirling Myth / Fluid Lore",
+    "artists": [
+      "Warren Cooke"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-21",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Exhibitions/Current-exhibitions/Warren-Cooke-Swirling-Myth-Fluid-Lore",
+    "sourceDateText": "5 December 2026 - 21 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-bruce-nauman-2025",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "Bruce Nauman",
+    "artists": [
+      "Bruce Nauman"
+    ],
+    "startDate": "2025-03-29",
+    "endDate": "2027-02-21",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "neon"
+    ],
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Exhibitions/Current-exhibitions/Bruce-Nauman",
+    "sourceDateText": "29 March 2025 – 21 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "mornington-peninsula-regional-gallery-new-wave-27-2027",
+    "venueId": "mornington-peninsula-regional-gallery",
+    "title": "New Wave 27",
+    "artists": [],
+    "startDate": "2027-05-08",
+    "endDate": "2027-08-15",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "Mornington Peninsula Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://mprg.mornpen.vic.gov.au/Exhibitions/Future-exhibitions/New-Wave-27",
+    "sourceDateText": "Saturday 8 May – Sunday 15 August 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "tarrawarra-museum-of-art-light-weight-2026",
+    "venueId": "tarrawarra-museum-of-art",
+    "title": "Light Weight",
+    "artists": [
+      "Rick Amor",
+      "Clarice Beckett",
+      "Arthur Boyd",
+      "Lynne Boyd",
+      "Andrew Browne",
+      "Jon Cattapan",
+      "Danica Chappell",
+      "Ray Crooke",
+      "Russell Drysdale",
+      "Jeremy Eaton",
+      "Dale Frank",
+      "Mark Galea",
+      "Rosalie Gascoigne",
+      "Louise Hearman",
+      "Robert Hunter",
+      "Natasha Johns-Messenger",
+      "Len Lye",
+      "Taree Mackenzie",
+      "Tim Maguire",
+      "Ross Manning",
+      "Godfrey Miller",
+      "Callum Morton",
+      "John Olsen",
+      "John Passmore",
+      "Lloyd Rees",
+      "Tim Storrier",
+      "Albert Tucker",
+      "Brett Whiteley",
+      "Fred Williams",
+      "Philip Wolfhagen"
+    ],
+    "startDate": "2026-11-28",
+    "endDate": "2027-02-28",
+    "eventType": "group exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting",
+      "photography",
+      "film",
+      "installation"
+    ],
+    "sourceName": "TarraWarra Museum of Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.twma.com.au/exhibitions",
+    "sourceDateText": "28 November 2026 - 28 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-paintings-2026",
+    "venueId": "montsalvat",
+    "title": "Paintings",
+    "artists": [
+      "Belinda Rogers"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-10",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/belinda-rogers/",
+    "sourceDateText": "Start Date: December 9, 2026 / End Date: January 10, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-by-candlelight-2026",
+    "venueId": "montsalvat",
+    "title": "By Candlelight",
+    "artists": [
+      "Ella Ruby"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-10",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "watercolour",
+      "gouache",
+      "ceramics"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/by-candlelight-ella-ruby/",
+    "sourceDateText": "Start Date: December 9, 2026 / End Date: January 10, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-the-ground-state-2026",
+    "venueId": "montsalvat",
+    "title": "The Ground State",
+    "artists": [
+      "Sara Tuell"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-10",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "printmaking",
+      "sculpture",
+      "installation"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/the-ground-state-sara-tuell/",
+    "sourceDateText": "9 December 2026 – 10 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-c-est-la-vie-2027",
+    "venueId": "montsalvat",
+    "title": "C'est la vie",
+    "artists": [
+      "Simon Beuve"
+    ],
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-31",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/cest-la-vie-simon-beuve/",
+    "sourceDateText": "13 January – 31 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-crossing-landscapes-2027",
+    "venueId": "montsalvat",
+    "title": "Crossing Landscapes",
+    "artists": [
+      "Maja Gajić"
+    ],
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-31",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting",
+      "printmaking",
+      "installation"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/crossing-landscapes-maja-gajic/",
+    "sourceDateText": "13 January – 31 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "montsalvat-she-s-evolving-2027",
+    "venueId": "montsalvat",
+    "title": "She's evolving?",
+    "artists": [
+      "Amelie Thompson"
+    ],
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-31",
+    "eventType": "solo exhibition",
+    "admission": "paid",
+    "tags": [
+      "sculpture"
+    ],
+    "sourceName": "Montsalvat",
+    "sourceType": "official",
+    "sourceUrl": "https://montsalvat.com.au/exhibitions/shes-evolving-amelie-thompson/",
+    "sourceDateText": "13 – 31 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "central-goldfields-art-gallery-mapping-truth-a-collection-of-woven-works-by-jayne-newgreen-2026",
+    "venueId": "central-goldfields-art-gallery",
+    "title": "Mapping Truth − A collection of woven works by Jayne Newgreen",
+    "artists": [
+      "Jayne Newgreen"
+    ],
+    "startDate": "2026-11-12",
+    "endDate": "2027-02-07",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "textile",
+      "weaving",
+      "paper"
+    ],
+    "sourceName": "Central Goldfields Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://centralgoldfieldsartgallery.com.au/Mapping-Truth-A-collection-of-woven-works-by-Jayne-Newgreen~2247",
+    "sourceDateText": "12 Nov 2026 – 7 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "central-goldfields-art-gallery-in-my-mother-s-cupboard-evie-meikle-2026",
+    "venueId": "central-goldfields-art-gallery",
+    "title": "In my mother's cupboard – Evie Meikle",
+    "artists": [
+      "Evie Meikle"
+    ],
+    "startDate": "2026-11-26",
+    "endDate": "2027-02-28",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "textile"
+    ],
+    "sourceName": "Central Goldfields Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://centralgoldfieldsartgallery.com.au/In-my-mother-s-cupboard-Evie-Meikle~2532",
+    "sourceDateText": "26 Nov 2026 – 28 Feb 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "central-goldfields-art-gallery-animalia-drawings-by-tania-babic-2027",
+    "venueId": "central-goldfields-art-gallery",
+    "title": "Animalia – drawings by Tania Babic",
+    "artists": [
+      "Tania Babic"
+    ],
+    "startDate": "2027-02-11",
+    "endDate": "2027-05-09",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "drawing"
+    ],
+    "sourceName": "Central Goldfields Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://centralgoldfieldsartgallery.com.au/Animalia-drawings-by-Tania-Babic~2578",
+    "sourceDateText": "11 Feb 2027 – 9 May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "east-gippsland-art-gallery-the-artists-space-foundry-artists-book-launch-and-workshops-2026",
+    "venueId": "east-gippsland-art-gallery",
+    "title": "The Artists' Space | Foundry Artists, Book Launch and Workshops",
+    "artists": [
+      "CLeed",
+      "Deanne Howlett",
+      "Pauline Crunden",
+      "Wendy Reeve",
+      "Inge de Koster",
+      "Gavin Roberts",
+      "Penny Gray",
+      "Elisabeth Scott",
+      "Jill Hermans",
+      "Cindy Tong"
+    ],
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-30",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "enamel",
+      "resin",
+      "ceramics",
+      "jewellery",
+      "sculpture",
+      "mixed media",
+      "printmaking"
+    ],
+    "sourceName": "East Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.eastgippslandartgallery.org.au/artists-space",
+    "sourceDateText": "04 December - 30 January 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gippsland-art-gallery-the-art-of-annemieke-mein-2025",
+    "venueId": "gippsland-art-gallery",
+    "title": "The Art of Annemieke Mein",
+    "artists": [
+      "Annemieke Mein"
+    ],
+    "startDate": "2025-08-25",
+    "endDate": "2027-02-12",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "sourceName": "Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gippslandartgallery.com/exhibitions/the-art-of-annemieke-mein-5",
+    "sourceDateText": "Aug 25, 2025 Feb 12, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gippsland-art-gallery-borun-tuk-gallery-2026",
+    "venueId": "gippsland-art-gallery",
+    "title": "Borun & Tuk Gallery",
+    "artists": [],
+    "startDate": "2026-09-05",
+    "endDate": "2027-02-14",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "sourceName": "Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gippslandartgallery.com/exhibitions/borun-tuk-gallery-3",
+    "sourceDateText": "Sep 5, 2026 Feb 14, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gippsland-art-gallery-luminous-john-orval-and-modernist-stained-glass-in-australia-2026",
+    "venueId": "gippsland-art-gallery",
+    "title": "LUMINOUS: John Orval and Modernist stained glass in Australia",
+    "artists": [
+      "John Orval"
+    ],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-14",
+    "eventType": "exhibition",
+    "admission": "free",
+    "tags": [
+      "stained glass",
+      "drawing",
+      "film"
+    ],
+    "sourceName": "Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gippslandartgallery.com/exhibitions/luminous-john-orval-and-modernist-stained-glass-in-australia",
+    "sourceDateText": "Dec 5, 2026 Feb 14, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gippsland-art-gallery-genesis-religious-spiritual-art-from-the-collection-2026",
+    "venueId": "gippsland-art-gallery",
+    "title": "GENESIS: Religious & Spiritual Art from the Collection",
+    "artists": [],
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-14",
+    "eventType": "collection exhibition",
+    "admission": "free",
+    "sourceName": "Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gippslandartgallery.com/exhibitions/genesis-religious-spiritual-art-from-the-collection",
+    "sourceDateText": "Dec 5, 2026 Feb 14, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "gippsland-art-gallery-the-golden-hour-australian-impressionism-origins-icons-echoe-2027",
+    "venueId": "gippsland-art-gallery",
+    "title": "The Golden Hour: Australian Impressionism— Origins, Icons & Echoes",
+    "artists": [
+      "Tom Roberts",
+      "Arthur Streeton",
+      "Frederick McCubbin",
+      "Charles Conder",
+      "Jane Sutherland",
+      "John Ford Paterson",
+      "Eugene von Guerard",
+      "Portia Geach",
+      "Mary Tonkin",
+      "Michelle Hiscock"
+    ],
+    "startDate": "2027-03-06",
+    "endDate": "2027-07-11",
+    "eventType": "exhibition",
+    "admission": "paid",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Gippsland Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gippslandartgallery.com/exhibitions/the-golden-hour",
+    "sourceDateText": "Mar 6, 2027 Jul 11, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-art-for-all-our-labour-of-love-2026",
+    "venueId": "latrobe-regional-gallery",
+    "title": "Art for All: Our Labour of Love",
+    "artists": [],
+    "startDate": "2026-11-28",
+    "endDate": "2027-02-13",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/project/art-for-all-our-labour-of-love/",
+    "sourceDateText": "28 November 2026 to 13 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-the-gippsland-art-school-a-legacy-2026",
+    "venueId": "latrobe-regional-gallery",
+    "title": "The Gippsland Art School: A Legacy",
+    "artists": [],
+    "startDate": "2026-12-12",
+    "endDate": "2027-05-29",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/project/the-gippsland-art-school-a-legacy/",
+    "sourceDateText": "12 December 2026 to 29 May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "latrobe-regional-gallery-in-the-company-of-dogs-2026",
+    "venueId": "latrobe-regional-gallery",
+    "title": "In the Company of Dogs",
+    "artists": [
+      "Penny Ruthberg",
+      "Rona Green"
+    ],
+    "startDate": "2026-11-28",
+    "endDate": "2027-02-13",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "ceramics"
+    ],
+    "sourceName": "Latrobe Regional Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://latroberegionalgallery.com/project/in-the-company-of-dogs/",
+    "sourceDateText": "28 November 2026 to 13 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "la-trobe-art-institute-beyond-the-horizon-beyond-the-sea-2026",
+    "venueId": "la-trobe-art-institute",
+    "title": "Beyond the Horizon Beyond the Sea",
+    "artists": [
+      "Amanda-Lea Bell",
+      "Mel Deerson",
+      "Aidan Hartshorn",
+      "Leonard French",
+      "Jennifer Kemarre Martiniello OAM",
+      "Michael Riley",
+      "Shireen Taweel"
+    ],
+    "startDate": "2026-11-19",
+    "endDate": "2027-02-21",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "glass"
+    ],
+    "sourceName": "La Trobe Art Institute",
+    "sourceType": "official",
+    "sourceUrl": "https://www.latrobe.edu.au/art-institute/exhibitions/beyond-the-horizon",
+    "sourceDateText": "19 November 2026 to 21 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "federation-university-post-office-gallery-scope27-arts-academy-visual-arts-lecturers-2027",
+    "venueId": "federation-university-post-office-gallery",
+    "title": "SCOPE27: Arts Academy Visual Arts Lecturers",
+    "artists": [
+      "Jade Walsh"
+    ],
+    "startDate": "2027-02-22",
+    "endDate": "2027-03-26",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "screenprint",
+      "textile"
+    ],
+    "sourceName": "Post Office Gallery, Federation University",
+    "sourceType": "official",
+    "sourceUrl": "https://www.federation.edu.au/about/locations/ballarat/camp-st/post-office-gallery/exhibitions/scope27-arts-academy-visual-arts-lecturers/",
+    "sourceDateText": "22 February - 26 March 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "stockroom-kyneton-a-tonne-of-feathers-and-a-tonne-of-bricks-2027",
+    "venueId": "stockroom-kyneton",
+    "title": "A tonne of feathers and a tonne of bricks",
+    "artists": [
+      "William Eicholtz",
+      "Falconeris Marimon"
+    ],
+    "startDate": "2027-01-23",
+    "endDate": "2027-02-22",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "sourceName": "Stockroom",
+    "sourceType": "official",
+    "sourceUrl": "https://stockroom.squarespace.com/next",
+    "sourceDateText": "23 January / 22 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "stockroom-kyneton-an-endless-succession-of-monsters-2027",
+    "venueId": "stockroom-kyneton",
+    "title": "An Endless Succession of Monsters",
+    "artists": [
+      "Adam Boyd"
+    ],
+    "startDate": "2027-01-23",
+    "endDate": "2027-02-22",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "drawing",
+      "painting"
+    ],
+    "sourceName": "Stockroom",
+    "sourceType": "official",
+    "sourceUrl": "https://stockroom.squarespace.com/next",
+    "sourceDateText": "23 January / 22 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "stockroom-kyneton-pretty-for-you-porcelain-artefacts-an-ode-to-the-siren-2027",
+    "venueId": "stockroom-kyneton",
+    "title": "Pretty for you : Porcelain artefacts + an Ode to the Siren",
+    "artists": [
+      "Maddison Lauren Trezise"
+    ],
+    "startDate": "2027-01-23",
+    "endDate": "2027-02-22",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "ceramics",
+      "porcelain"
+    ],
+    "sourceName": "Stockroom",
+    "sourceType": "official",
+    "sourceUrl": "https://stockroom.squarespace.com/next",
+    "sourceDateText": "23 January / 22 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "west-gippsland-arts-centre-gippsland-vce-art-exhibition-2026-2026",
+    "venueId": "west-gippsland-arts-centre",
+    "title": "Gippsland VCE Art Exhibition 2026",
+    "artists": [],
+    "startDate": "2026-12-01",
+    "endDate": "2027-02-26",
+    "eventType": "student exhibition",
+    "admission": "unknown",
+    "sourceName": "West Gippsland Arts Centre",
+    "sourceType": "official",
+    "sourceUrl": "https://wgac.com.au/exhibition/gippsland-vce-art-exhibition-2026/",
+    "sourceDateText": "Tuesday 1 December - Friday 26 February",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "platform-arts-the-connections-we-make-2027",
+    "venueId": "platform-arts",
+    "title": "The Connections We Make",
+    "artists": [
+      "Kim Drew",
+      "Anna Jalanski",
+      "Daniel Longo",
+      "Millie Newman",
+      "Katey O'Sullivan",
+      "Zia Gul Sadeqi"
+    ],
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-29",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "sourceName": "Platform Arts",
+    "sourceType": "official",
+    "sourceUrl": "https://platformarts.org.au/",
+    "sourceDateText": "07—29 JAN; Opening Event: Thursday, 07 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "platform-arts-learning-through-practice-2027",
+    "venueId": "platform-arts",
+    "title": "Learning through practice",
+    "artists": [
+      "Geelong Secondary Art Teacher Network (GSATN)",
+      "Oxygen College Teachers"
+    ],
+    "startDate": "2027-02-19",
+    "endDate": "2027-04-17",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "opening": {
+      "date": "2027-02-19",
+      "start": "17:00",
+      "end": "19:00"
+    },
+    "sourceName": "Platform Arts",
+    "sourceType": "official",
+    "sourceUrl": "https://platformarts.org.au/",
+    "sourceDateText": "19 FEB—17 APR; opens Friday 19 February, 5.00pm to 7.00pm.",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "meeniyan-art-gallery-deep-time-long-time-2026",
+    "venueId": "meeniyan-art-gallery",
+    "title": "Deep Time, Long Time",
+    "artists": [
+      "Helen S Tiernan"
+    ],
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-27",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Meeniyan Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.meeniyanartgallery.com.au/exhibitions",
+    "sourceDateText": "Showing 2nd december - 27th December 2026",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "meeniyan-art-gallery-christmas-creatives-2026",
+    "venueId": "meeniyan-art-gallery",
+    "title": "Christmas Creatives",
+    "artists": [
+      "Kate Billingsley",
+      "Pauline Crunden",
+      "Luke Dearlove",
+      "Regina Dudek",
+      "Cathy Hayward",
+      "Deanne Howlett",
+      "Ken Roberts",
+      "Elisabeth Scott",
+      "Bruce Wearne",
+      "Callie Whelan"
+    ],
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-27",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "sculpture",
+      "pottery",
+      "woodwork",
+      "jewellery",
+      "painting"
+    ],
+    "sourceName": "Meeniyan Art Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://meeniyanartgallery.com.au/?p=921",
+    "sourceDateText": "2nd December - 27th December 2026",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "queenscliffe-neighbourhood-house-gallery-summer-salon-2026-2026",
+    "venueId": "queenscliffe-neighbourhood-house-gallery",
+    "title": "Summer Salon 2026",
+    "artists": [
+      "Joce Adam",
+      "Anita Armytage",
+      "Midge Bell",
+      "Caroline Hall",
+      "Kerrie Holt",
+      "Bronwen Daddo",
+      "Lorraine Jergens",
+      "Lou Kennedy",
+      "Lou Learmonth",
+      "Dorothy Mitchell",
+      "Judie McGough",
+      "Julie Morgan",
+      "Tina Price",
+      "Lyn Pring",
+      "Sue Reilly"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-20",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "sourceName": "Queenscliffe Neighbourhood House Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.qnhousegallery.com.au/current-exhibition.html",
+    "sourceDateText": "Summer Salon 2026 Saturday 12 December - Wednesday 20 January",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "ngv-international-triennial-2026-2026",
+    "venueId": "ngv-international",
+    "title": "Triennial 2026",
+    "artists": [],
+    "startDate": "2026-12-13",
+    "endDate": "2027-04-11",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "contemporary art",
+      "design"
+    ],
+    "sourceName": "NGV International",
+    "sourceType": "official",
+    "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/exhibitions/",
+    "sourceDateText": "13 Dec 26 – 11 Apr 27",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-leyla-stevens-a-song-foretold-2027",
+    "venueId": "acca",
+    "title": "Leyla Stevens: A Song Foretold",
+    "artists": [
+      "Leyla Stevens"
+    ],
+    "startDate": "2027-03-12",
+    "endDate": "2027-05-16",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "photography",
+      "moving image",
+      "performance"
+    ],
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/exhibition/leyla-stevens/",
+    "sourceDateText": "Fri 12 Mar 2027– Sun 16 May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "acca-inma-ungu-2027",
+    "venueId": "acca",
+    "title": "Inma Ungu",
+    "artists": [
+      "Zaachariaha Fielding"
+    ],
+    "startDate": "2027-03-12",
+    "endDate": "2027-05-16",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "ACCA",
+    "sourceType": "official",
+    "sourceUrl": "https://acca.melbourne/exhibition/zaachariaha-fiedling-inma-ungu/",
+    "sourceDateText": "Fri 12 Mar 2027– Sun 16 May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "linden-new-art-catherine-bell-outlier-2026",
+    "venueId": "linden-new-art",
+    "title": "Catherine Bell: Outlier",
+    "artists": [
+      "Catherine Bell"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2027-02-07",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "tags": [
+      "drawing",
+      "video",
+      "performance"
+    ],
+    "sourceName": "Linden New Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.lindenarts.org/exhibitions/linden-new-art/catherine-bell/",
+    "sourceDateText": "21 November 2026 - 7 February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "linden-new-art-wanda-gillespie-the-weight-of-being-2026",
+    "venueId": "linden-new-art",
+    "title": "Wanda Gillespie: The Weight of Being",
+    "artists": [
+      "Wanda Gillespie"
+    ],
+    "startDate": "2026-11-21",
+    "endDate": "2026-12-24",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Linden New Art",
+    "sourceType": "official",
+    "sourceUrl": "https://www.lindenarts.org/",
+    "sourceDateText": "21 November - 24 December",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-extranatural-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Extranatural",
+    "artists": [
+      "Michele Fountain"
+    ],
+    "startDate": "2027-01-30",
+    "endDate": "2027-02-13",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "printmaking",
+      "photogravure"
+    ],
+    "opening": {
+      "date": "2027-01-30",
+      "start": "14:00",
+      "end": "16:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "30th January - 13th February 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-firestation-print-studio-arts-national-young-printmakers-pri-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Firestation Print Studio / Arts National Young Printmakers Prize Exhibition",
+    "artists": [
+      "Emma Ballinger",
+      "Sara Cope"
+    ],
+    "startDate": "2027-02-17",
+    "endDate": "2027-03-06",
+    "eventType": "prize exhibition",
+    "admission": "unknown",
+    "tags": [
+      "printmaking"
+    ],
+    "opening": {
+      "date": "2027-02-18",
+      "start": "18:00",
+      "end": "20:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "17th February - 6th March 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-fragile-paradise-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Fragile Paradise",
+    "artists": [
+      "Jo Darvall"
+    ],
+    "startDate": "2027-03-10",
+    "endDate": "2027-04-03",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "printmaking"
+    ],
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "10th March - 3rd April 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-passed-down-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Passed Down",
+    "artists": [
+      "Samantha Thompson"
+    ],
+    "startDate": "2027-04-07",
+    "endDate": "2027-04-24",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "printmaking"
+    ],
+    "opening": {
+      "date": "2027-04-08",
+      "start": "18:00",
+      "end": "20:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "7th - 24th April (under '2027 Exhibitions')",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-australian-biennial-monoprint-prize-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Australian Biennial Monoprint Prize",
+    "artists": [],
+    "startDate": "2027-04-30",
+    "endDate": "2027-05-29",
+    "eventType": "prize exhibition",
+    "admission": "unknown",
+    "tags": [
+      "monoprint",
+      "printmaking"
+    ],
+    "opening": {
+      "date": "2027-05-13",
+      "start": "18:00",
+      "end": "20:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "30th April 2027 – 29th May 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-print-club-s-making-an-impression-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Print Club's Making an Impression",
+    "artists": [],
+    "startDate": "2027-06-02",
+    "endDate": "2027-06-19",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "tags": [
+      "linocut",
+      "reduction lino",
+      "intaglio",
+      "letterpress",
+      "printmaking"
+    ],
+    "opening": {
+      "date": "2027-06-05",
+      "start": "16:00",
+      "end": "18:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "2nd June - 19th June (under '2027 Exhibitions')",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "firestation-print-studio-travelling-light-2027",
+    "venueId": "firestation-print-studio",
+    "title": "Travelling Light",
+    "artists": [
+      "Robin Hirst"
+    ],
+    "startDate": "2027-06-23",
+    "endDate": "2027-07-10",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "wood engraving",
+      "printmaking"
+    ],
+    "opening": {
+      "date": "2027-06-24",
+      "start": "18:00",
+      "end": "20:00"
+    },
+    "sourceName": "Firestation Print Studio",
+    "sourceType": "official",
+    "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
+    "sourceDateText": "23rd June - 10th July (under '2027 Exhibitions')",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "west-space-daisy-that-time-i-was-taking-the-washing-off-the-line-with-a-2026",
+    "venueId": "west-space",
+    "title": "daisy – That time I was taking the washing off the line with a possum wrapped around one arm …",
+    "artists": [
+      "daisy",
+      "Nicholas Currie",
+      "Wila Marra Jones and family"
+    ],
+    "startDate": "2026-11-07",
+    "endDate": "2027-01-30",
+    "eventType": "group exhibition",
+    "admission": "free",
+    "tags": [
+      "installation",
+      "video"
+    ],
+    "sourceName": "West Space",
+    "sourceType": "official",
+    "sourceUrl": "https://westspace.org.au/program/daisy",
+    "sourceDateText": "7 Nov → 30 Jan 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "west-space-pide-tiempo-ask-for-time-2027",
+    "venueId": "west-space",
+    "title": "Pide tiempo (Ask for time)",
+    "artists": [
+      "Claudia Nicholson"
+    ],
+    "startDate": "2027-05-08",
+    "endDate": "2027-07-17",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "West Space",
+    "sourceType": "official",
+    "sourceUrl": "https://westspace.org.au/program/pide-tiempo",
+    "sourceDateText": "8 May → 17 July 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "australian-tapestry-workshop-vanguard-tapestry-and-the-australian-avant-garde-2026",
+    "venueId": "australian-tapestry-workshop",
+    "title": "Vanguard: Tapestry and the Australian Avant-Garde",
+    "artists": [],
+    "startDate": "2026-11-26",
+    "endDate": "2027-01-16",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "tags": [
+      "tapestry"
+    ],
+    "sourceName": "Australian Tapestry Workshop",
+    "sourceType": "official",
+    "sourceUrl": "https://www.austapestry.com.au/content/vanguard-tapestry-and-australian-avant-garde",
+    "sourceDateText": "Thursday, November 26, 2026 to Saturday, January 16, 2027",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-castlemaine-art-museum-judith-van-heeren-moon-obscure-2026",
+    "venueId": "pgav-castlemaine-art-museum",
+    "title": "Judith Van Heeren | Moon Obscure",
+    "artists": [
+      "Judith Van Heeren"
+    ],
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-31",
+    "eventType": "solo exhibition",
+    "admission": "free",
+    "sourceName": "Castlemaine Art Museum",
+    "sourceType": "official",
+    "sourceUrl": "https://castlemaineartmuseum.org.au/",
+    "sourceDateText": "November 14 — January 31",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "pgav-castlemaine-art-museum-soft-2026",
+    "venueId": "pgav-castlemaine-art-museum",
+    "title": "Soft",
+    "artists": [],
+    "startDate": "2026-12-09",
+    "endDate": "2027-02-07",
+    "eventType": "exhibition",
+    "admission": "free",
+    "sourceName": "Castlemaine Art Museum",
+    "sourceType": "official",
+    "sourceUrl": "https://castlemaineartmuseum.org.au/",
+    "sourceDateText": "December 9 — February 7",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-interactive-children-s-fashion-installation-2026",
+    "venueId": "glen-eira-gallery",
+    "title": "Interactive Children's Fashion installation",
+    "artists": [],
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-20",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "tags": [
+      "installation"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "4 November–20 December",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-international-baccalaureate-visual-arts-exhibition-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "International Baccalaureate Visual Arts Exhibition",
+    "artists": [],
+    "startDate": "2027-02-11",
+    "endDate": "2027-03-14",
+    "eventType": "student exhibition",
+    "admission": "unknown",
+    "tags": [
+      "painting"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Thursday 11 February–Sunday 14 March",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-terrain-a-celebration-of-landscape-that-is-mine-yours-and-ou-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "Terrain: A celebration of landscape that is mine, yours and ours",
+    "artists": [
+      "Bianca Brzezek",
+      "Cassie Fisher-Patterson"
+    ],
+    "startDate": "2027-02-11",
+    "endDate": "2027-03-14",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "tags": [
+      "ceramics",
+      "weaving"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Thursday 11 February–Sunday 14 March",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-encompassing-portraiture-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "Encompassing Portraiture",
+    "artists": [
+      "Michelle Zuccolo"
+    ],
+    "startDate": "2027-03-18",
+    "endDate": "2027-04-24",
+    "eventType": "solo exhibition",
+    "admission": "unknown",
+    "tags": [
+      "painting",
+      "portraiture"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Thursday 18 March–Saturday 24 April",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-rethread-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "Rethread",
+    "artists": [
+      "Naarm Textile Collective"
+    ],
+    "startDate": "2027-03-18",
+    "endDate": "2027-04-24",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "tags": [
+      "textile"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Thursday 18 March–Saturday 24 April",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-confined-18-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "Confined 18",
+    "artists": [],
+    "startDate": "2027-04-30",
+    "endDate": "2027-06-13",
+    "eventType": "group exhibition",
+    "admission": "unknown",
+    "tags": [
+      "First Nations art"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Friday 30 April–Sunday 13 June",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "glen-eira-gallery-was-is-will-be-2027",
+    "venueId": "glen-eira-gallery",
+    "title": "was is will be.",
+    "artists": [
+      "Di Erlichman",
+      "Shaked Gozlan"
+    ],
+    "startDate": "2027-06-18",
+    "endDate": "2027-07-11",
+    "eventType": "exhibition",
+    "admission": "unknown",
+    "tags": [
+      "textile"
+    ],
+    "sourceName": "Glen Eira City Council Gallery",
+    "sourceType": "official",
+    "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/exhibitions",
+    "sourceDateText": "Friday 18 June–Sunday 11 July",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "bunjil-place-ccp-fifteen-views-2026",
+    "venueId": "pgav-bunjil-place-gallery",
+    "title": "Fifteen Views by Japanese Women Photographers",
+    "artists": [],
+    "startDate": "2026-11-28",
+    "endDate": "2027-03-07",
+    "eventType": "photography exhibition",
+    "admission": "unknown",
+    "tags": [
+      "photography"
+    ],
+    "sourceName": "Centre for Contemporary Photography",
+    "sourceType": "official",
+    "sourceUrl": "https://ccp.org.au/exhibition/fifteen-views/",
+    "sourceDateText": "November 28, 2026 – March 7, 2027",
+    "lastVerified": "2026-12-20"
   }
 ]

@@ -70,9 +70,16 @@ test('programme search spans event details and venue names while preserving prac
   await page.locator('#searchInput').fill('workshop');
 
   // Global programme search intentionally includes venue names, so the Australian
-  // Print Workshop opening matches alongside the three events whose type/title is workshop.
-  await expect(page.locator('#programmeList .programme-card')).toHaveCount(4);
+  // Print Workshop opening matches alongside the events whose type/title is workshop.
+  // The catalogue grows with each data review, so assert what the search must do
+  // (every result matches, non-matches are excluded) rather than a fixed total.
+  const cards = page.locator('#programmeList .programme-card');
   await expect(page.locator('#programme-apw-impressions-45-years-opening-2026-11-06')).toBeVisible();
+  const shown = await cards.count();
+  expect(shown).toBeGreaterThanOrEqual(4);
+  await expect(page.locator('#programmeCount')).toHaveText(String(shown));
+  for (const text of await cards.allInnerTexts()) expect(text).toMatch(/workshop/i);
+  await expect(page.locator('#programme-acca-audio-described-tactile-tour-new26-2026-11-14')).toHaveCount(0);
 
   const miniMe = page.locator('#programme-glen-eira-mini-me-makers-2026-11-08');
   await expect(miniMe).toContainText('Yasmin Gaté née del Mar · facilitator');

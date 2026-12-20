@@ -86,6 +86,7 @@ export type Event = Exhibition;
 export type ProgrammeEventType =
   | 'opening'
   | 'artist-talk'
+  | 'talk'
   | 'performance'
   | 'tour'
   | 'workshop'
@@ -93,6 +94,7 @@ export type ProgrammeEventType =
   | 'auction'
   | 'poetry'
   | 'screening'
+  | 'up-late'
   | 'other';
 
 export type ProgrammePersonRole =
