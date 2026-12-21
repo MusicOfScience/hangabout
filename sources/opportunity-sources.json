@@ -496,6 +496,196 @@
       "state": "seed",
       "reviewedOn": "2026-12-15",
       "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "regional-arts-victoria",
+      "name": "Regional Arts Victoria",
+      "url": "https://www.rav.net.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "shepparton-art-museum",
+      "name": "Shepparton Art Museum",
+      "url": "https://sheppartonartmuseum.com.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "baldessin-press",
+      "name": "The Baldessin Press & Studio",
+      "url": "https://baldessinpress.com.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "city-of-monash",
+      "name": "City of Monash",
+      "url": "https://www.monash.vic.gov.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "wyndham-art-prize",
+      "name": "Wyndham City Council",
+      "url": "https://www.wyndham.vic.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "glover-prize",
+      "name": "John Glover Society",
+      "url": "https://www.johnglover.com.au/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "adelaide-perry-prize-for-drawing",
+      "name": "Adelaide Perry Gallery, PLC Sydney",
+      "url": "https://apg.plc.nsw.edu.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "muswellbrook-art-prize",
+      "name": "Muswellbrook Regional Arts Centre (Muswellbrook Shire Council)",
+      "url": "https://artgallery.muswellbrook.nsw.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "ravenswood-australian-womens-art-prize",
+      "name": "Ravenswood School for Girls",
+      "url": "https://www.ravenswoodartprize.com.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "telstra-natsiaa",
+      "name": "Museum and Art Gallery of the Northern Territory",
+      "url": "https://www.magnt.net.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "wynne-prize",
+      "name": "Art Gallery of New South Wales",
+      "url": "https://www.artgallery.nsw.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "jacksons-art-prize",
+      "name": "Jackson's Art Supplies",
+      "url": "https://www.jacksonsart.com/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "qagoma-vida-lahey",
+      "name": "Queensland Art Gallery | Gallery of Modern Art",
+      "url": "https://www.qagoma.qld.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "creative-australia-marten",
+      "name": "Creative Australia",
+      "url": "https://creative.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "artsact",
+      "name": "artsACT (ACT Government)",
+      "url": "https://www.arts.act.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "create-sa",
+      "name": "CreateSA (Government of South Australia)",
+      "url": "https://create.sa.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "arts-nt",
+      "name": "Arts NT (Northern Territory Government)",
+      "url": "https://nt.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "regional-arts-nsw",
+      "name": "Regional Arts NSW",
+      "url": "https://regionalartsnsw.com.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "flying-arts",
+      "name": "Flying Arts Alliance",
+      "url": "https://www.flyingarts.org.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
     }
   ]
 }

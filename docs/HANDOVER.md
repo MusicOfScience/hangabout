@@ -2,6 +2,11 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Artist opportunities refresh, 21 December 2026
+
+- Opportunities looked empty because records had aged past their freshness limit, and the daily refresh could not propose updates while draft PR #55 stayed open. The workflow now replaces an older automated proposal; the empty default view explains how many listings await a check.
+- Rechecked all 17 records and added 22 first-party-verified records via 19 new seed sources. Seed records go overdue around 18 January 2027 unless rechecked by hand. See [Artist Opportunities](ARTIST_OPPORTUNITIES.md#refresh-21-december-2026).
+
 ## Victorian gallery sweep, 20 December 2026
 
 - Built a Victorian venue universe from the Art Almanac gallery index, the PGAV member list and a Melbourne ARI list (manual gap finding only, as `sources/source-policy.json` allows), then checked each candidate on its own website. Every added fact has a first-party `sourceUrl`; exhibitions and timed events carry `sourceDateText`.
