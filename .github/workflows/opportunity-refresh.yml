@@ -117,12 +117,6 @@ jobs:
           if ! test -s generated/opportunity-refresh.patch; then
             exit 0
           fi
-          open=$(gh pr list --state open --base main --limit 100 --json headRefName,url \
-            --jq '.[] | select(.headRefName | startswith("automation/opportunities-")) | .url')
-          if [ -n "$open" ]; then
-            printf 'An opportunity refresh is awaiting review. %s\n' "$open" >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
           git fetch origin main
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
             echo 'Main advanced during the check. The next run will retry.' >> "$GITHUB_STEP_SUMMARY"
@@ -132,6 +126,25 @@ jobs:
           git apply generated/opportunity-refresh.patch
           fingerprint=$(git hash-object data/opportunities.json)
           branch="automation/opportunities-$fingerprint"
+          # An unmerged proposal must not block later checks. Verification dates on main
+          # would otherwise age past their freshness limit and hide every listing.
+          # Replace an older automated proposal with this newer one; keep it if identical.
+          current=''
+          while IFS=$'\t' read -r number head; do
+            [ -n "$number" ] || continue
+            if [ "$head" = "$branch" ]; then
+              current=$number
+            else
+              gh pr close "$number" --delete-branch \
+                --comment 'Replaced by a newer opportunity refresh. Review the newest automated proposal instead.'
+              printf 'Closed superseded refresh proposal #%s.\n' "$number" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done < <(gh pr list --state open --base main --limit 100 --json number,headRefName \
+            --jq '.[] | select(.headRefName | startswith("automation/opportunities-")) | [.number, .headRefName] | @tsv')
+          if [ -n "$current" ]; then
+            printf 'This refresh is already awaiting review in #%s.\n' "$current" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
             git fetch origin "$branch"
             if ! git diff --quiet FETCH_HEAD; then

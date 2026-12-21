@@ -94,6 +94,16 @@ test('announced deadlines, expiry and stale verification are separate', async ({
   await expect(detail.getByRole('link', { name: 'Official guidelines' })).toBeVisible();
 });
 
+test('an empty default view explains listings awaiting a fresh check', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-06-01T02:00:00Z'));
+  await page.goto('/?mode=opportunities');
+  const results = page.locator('#opportunityResults');
+  await expect(results.getByRole('article')).toHaveCount(0);
+  await expect(results).toContainText(/listings? (is|are) waiting for a fresh check with the funder/);
+  await page.getByRole('combobox', { name: 'Application status', exact: true }).selectOption('unknown');
+  await expect(results).toContainText('Verification overdue');
+});
+
 test('a prize shows its entry fee, local deadline and official terms', async ({ page }) => {
   await page.goto('/?mode=opportunities');
   await page.getByRole('combobox', { name: 'Category', exact: true }).selectOption('prize-award');

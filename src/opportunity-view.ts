@@ -206,8 +206,14 @@ export function initialiseOpportunities(panel: HTMLElement) {
     const matching = visibleOpportunities.filter(record => matchesOpportunity(record, filters, now));
     const ranked = rankOpportunities(matching, now, field('sort'));
     count.textContent = `${ranked.length} ${ranked.length === 1 ? 'opportunity' : 'opportunities'}`;
+    const awaitingCheck = ranked.length || !['active', 'open'].includes(filters.status) ? 0
+      : visibleOpportunities.filter(record => verificationOf(record, now) === 'stale'
+        && matchesOpportunity(record, { ...filters, status: 'unknown' }, now)).length;
+    const empty = awaitingCheck
+      ? `No opportunities are confirmed open right now. ${awaitingCheck} ${awaitingCheck === 1 ? 'listing is' : 'listings are'} waiting for a fresh check with the funder. Choose “Status unknown” to see ${awaitingCheck === 1 ? 'it' : 'them'}.`
+      : 'No opportunities match these filters. Try a different application status or clear the filters.';
     const markup = ranked.length ? `<div class="opportunity-list">${ranked.map(record => card(record, now)).join('')}</div>`
-      : '<p class="opportunity-empty">No opportunities match these filters. Try a different application status or clear the filters.</p>';
+      : `<p class="opportunity-empty">${esc(empty)}</p>`;
     if (results.innerHTML !== markup) results.innerHTML = markup;
   }
 
