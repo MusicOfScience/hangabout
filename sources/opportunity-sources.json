@@ -686,6 +686,206 @@
       "state": "seed",
       "reviewedOn": "2026-12-21",
       "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "cits-wa",
+      "name": "Department of Creative Industries, Tourism and Sport (WA)",
+      "url": "https://cits.wa.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "regional-arts-wa",
+      "name": "Regional Arts WA",
+      "url": "https://regionalartswa.org.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "rant-arts",
+      "name": "RANT Arts",
+      "url": "https://www.rantarts.com/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "nillumbik-prize",
+      "name": "Nillumbik Shire Council",
+      "url": "https://www.nillumbik.vic.gov.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "city-of-whittlesea",
+      "name": "City of Whittlesea",
+      "url": "https://www.whittlesea.vic.gov.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "bendigo-sprout",
+      "name": "City of Greater Bendigo (Bendigo Venues & Events)",
+      "url": "https://www.bendigoregion.com.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "surf-coast",
+      "name": "Surf Coast Shire Council",
+      "url": "https://www.surfcoast.vic.gov.au/",
+      "group": "victoria",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "mtg-krakow-international-print-triennial",
+      "name": "International Print Triennial Society in Kraków (SMTG)",
+      "url": "https://triennial.pl/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "varna-international-biennial-graphic-arts",
+      "name": "Varna Municipality / Gallery of Graphic Art Varna",
+      "url": "https://www.printbiennial.com/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "ottawa-international-miniprint-biennale",
+      "name": "Ottawa School of Art",
+      "url": "https://www.artottawa.ca/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "royal-academy-summer-exhibition",
+      "name": "Royal Academy of Arts",
+      "url": "https://summer.royalacademy.org.uk/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "world-photography-organisation",
+      "name": "Creo / World Photography Organisation",
+      "url": "https://worldphoto.org/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "kala-fellowship",
+      "name": "Kala Art Institute",
+      "url": "https://www.kala.org/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "macdowell-fellowship-fall-2027-winter",
+      "name": "MacDowell",
+      "url": "https://www.macdowell.org/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "rijksakademie-residency",
+      "name": "Rijksakademie van beeldende kunsten",
+      "url": "https://rijksakademie.nl/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "cite-internationale-des-arts-2-12",
+      "name": "Cité internationale des arts",
+      "url": "https://www.citeinternationaledesarts.fr/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "saari-residence",
+      "name": "Kone Foundation",
+      "url": "https://koneensaatio.fi/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "schloss-wiepersdorf-fellowships",
+      "name": "Künstlerhaus Schloss Wiepersdorf",
+      "url": "https://www.schloss-wiepersdorf.de/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "can-serrat-spring-summer",
+      "name": "Can Serrat",
+      "url": "https://canserrat.org/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "maja-arte-contemporanea-residency",
+      "name": "Maja Arte Contemporanea",
+      "url": "https://www.majartecontemporanea.com/",
+      "group": "internationalFunding",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
     }
   ]
 }

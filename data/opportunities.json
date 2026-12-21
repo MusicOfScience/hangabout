@@ -614,6 +614,441 @@
       "contentHash": "f5d21d7215865b2ebd831108e8cc941cd388a760ec9be97ccf7eab4294e6b18c"
     },
     {
+      "roundKey": "2026-27-feb",
+      "title": "Sprout Art Projects · City of Greater Bendigo · February 2027 round",
+      "officialUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/sprout-art-projects",
+      "applicationUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/form/sprout-art-projects",
+      "categories": [
+        "artist-grant",
+        "exhibition-opportunity"
+      ],
+      "funding": {
+        "minimum": 500,
+        "maximum": 500,
+        "currency": "AUD",
+        "type": "partial",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "$500 per project, up to ten projects a year; meant to help with venue hire, presenting work, materials, promotion or artist fees.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "municipality",
+        "geography": "Local artists presenting new work within the City of Greater Bendigo",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "VIC"
+        ],
+        "municipalities": [
+          "greater-bendigo"
+        ],
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Local artists presenting new work within the City of Greater Bendigo. Priority for new work, skill or career development and artists not previously supported."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2027-02-22",
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "quarterly (last Monday of Aug, Nov, Feb, May)",
+        "rolling": false
+      },
+      "summary": "Small $500 grants to help local Bendigo artists present new work, with four rounds a year.",
+      "applicationRequirements": "Apply with the online form or the Word application form after reading the 2026-27 guidelines.",
+      "selectionCriteria": "Priority for new work, career development, work that might not otherwise reach an audience, and first-time recipients. Outcomes within two weeks.",
+      "restrictions": null,
+      "uncertainties": "No closing time given. Full eligibility (residency definition) is in the guidelines PDF, not checked. A quick-response option is mentioned without dates.",
+      "verificationStatus": "verified",
+      "id": "bendigo-sprout-art-projects-feb-2027",
+      "sourceId": "bendigo-sprout",
+      "organisation": "City of Greater Bendigo (Bendigo Venues & Events)",
+      "discoverySources": [
+        {
+          "sourceId": "bendigo-sprout",
+          "url": "https://www.bendigoregion.com.au/"
+        }
+      ],
+      "verificationUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/sprout-art-projects",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "45057326c77f1f5b61af6c301975f56576e1f2f5cdf0737c6dd53e8a808acf74",
+      "contentHash": "3c3c30884c5c20405c0ed7b2d23bff0fd619b6440aa5908fb43ea7ddfd1e332d"
+    },
+    {
+      "roundKey": "spring-summer-2028",
+      "title": "Can Serrat Spring-Summer Residencies 2028 (Spain)",
+      "officialUrl": "https://canserrat.org/artistresidencyopencalls2027-2028canserrat",
+      "applicationUrl": null,
+      "categories": [
+        "residency"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": null,
+        "type": "partial",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Full and partial grants offered; amounts, residency costs and fees to be published when the call opens.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "International open call",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "visual-arts",
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-03-01",
+        "opensAt": null,
+        "closingDate": "2027-03-23",
+        "closesAt": null,
+        "deadlineTimezone": "Europe/Madrid",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "twice yearly",
+        "rolling": false
+      },
+      "summary": "International residency near Barcelona for visual and multidisciplinary artists, with full and partial grants available.",
+      "applicationRequirements": null,
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Grant amounts, costs and fees unknown until the call opens.",
+      "verificationStatus": "verified",
+      "id": "can-serrat-spring-summer-2028",
+      "sourceId": "can-serrat-spring-summer",
+      "organisation": "Can Serrat",
+      "discoverySources": [
+        {
+          "sourceId": "can-serrat-spring-summer",
+          "url": "https://canserrat.org/"
+        }
+      ],
+      "verificationUrl": "https://canserrat.org/artistresidencyopencalls2027-2028canserrat",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "e1f19d01f2d93a03f57bfeb55a18f4d0f7ec6547d0da859cb9fcb16c7cd0cfb7",
+      "contentHash": "1298394b5c881250aea9f8bb947f08655c4bcd6cefd5bcc7875d986ff46eeed7"
+    },
+    {
+      "roundKey": "2027-28",
+      "title": "Cité internationale des arts Paris · 2—12 residency call 2027-28",
+      "officialUrl": "https://www.citeinternationaledesarts.fr/en/appels-a-candidature/2-12/",
+      "applicationUrl": "https://www.citeinternationaledesarts.fr/en/appels-a-candidature/2-12/",
+      "categories": [
+        "residency",
+        "studio-workspace"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "EUR",
+        "type": "participant-expenditure",
+        "applicationFee": null,
+        "participationFee": {
+          "amount": 635,
+          "currency": "EUR"
+        },
+        "coContribution": null,
+        "travel": null,
+        "accommodation": "Furnished live-in studio in central Paris.",
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Self-funded: laureates pay a provisional minimum of EUR 635 a month for a furnished live-in studio (25-50 m2), subject to change.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "French and foreign artists",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "visual-arts",
+          "music",
+          "writing"
+        ],
+        "careerStages": [
+          "mid-career",
+          "established"
+        ],
+        "citizenship": null,
+        "residency": null,
+        "age": "Over 18",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "At least five years of artistic career; not students; no Cité residency in the last two years."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-11-19",
+        "opensAt": null,
+        "closingDate": "2027-01-18",
+        "closesAt": null,
+        "deadlineTimezone": "Europe/Paris",
+        "commencementDate": "2027-09-01",
+        "duration": "2 to 12 months between Sept 2027 and Aug 2028",
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "Self-funded live-in studio residency in Paris for 2 to 12 months, open to foreign visual artists with five years' practice.",
+      "applicationRequirements": "Online form (Google account needed): CV, 5-20 page portfolio, 2-4 page project summary, work links, optional recommendations.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Closing time not stated; monthly fee may change.",
+      "verificationStatus": "verified",
+      "id": "cite-internationale-des-arts-2-12-2027-28",
+      "sourceId": "cite-internationale-des-arts-2-12",
+      "organisation": "Cité internationale des arts",
+      "discoverySources": [
+        {
+          "sourceId": "cite-internationale-des-arts-2-12",
+          "url": "https://www.citeinternationaledesarts.fr/"
+        }
+      ],
+      "verificationUrl": "https://www.citeinternationaledesarts.fr/en/appels-a-candidature/2-12/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "9b746d71e9041b7d128fbcef2cd9b5b62862d8089a878cb5f1334ef7ef5b0d5f",
+      "contentHash": "c7c158590d44ad09b0fcec47b5594c5f70dd12e7f08e71847d43679b1004cb43"
+    },
+    {
+      "roundKey": "2026-27-round-2",
+      "title": "Creative Industries Travel and Trade Program · WA · Round 2, 2026-27",
+      "officialUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-industries-travel-and-trade-program",
+      "applicationUrl": null,
+      "categories": [
+        "travel-mobility",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 10000,
+        "currency": "AUD",
+        "type": "partial",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": "Budget must include at least 20% income.",
+        "travel": "Covers travel costs only.",
+        "accommodation": "Accommodation costs are eligible.",
+        "materials": null,
+        "otherCosts": "Freight costs are eligible.",
+        "conditions": "Up to $5,000 for regional or national opportunities; up to $10,000 for international opportunities.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Western Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "WA"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Based in Western Australia",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group",
+          "organisation"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "WA-based individuals, groups and small creative businesses with professional practices responding to significant career or business opportunities."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-05",
+        "opensAt": "2027-01-05T09:00:00+08:00",
+        "closingDate": "2027-06-03",
+        "closesAt": "2027-06-03T16:00:00+08:00",
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "Applications any time in the round; activity must start at least 28 days after applying",
+        "rolling": false
+      },
+      "summary": "Travel, accommodation and freight funding for WA artists taking up significant regional, national or international opportunities.",
+      "applicationRequirements": "Apply through the online grant portal at least 28 days before the activity starts.",
+      "selectionCriteria": null,
+      "restrictions": "Only travel, accommodation and freight costs. Multi-year funded organisations are ineligible.",
+      "uncertainties": "Portal link not shown until the round opens.",
+      "verificationStatus": "verified",
+      "id": "cits-wa-creative-industries-travel-trade-2027-round-2",
+      "sourceId": "cits-wa",
+      "organisation": "Department of Creative Industries, Tourism and Sport (WA)",
+      "discoverySources": [
+        {
+          "sourceId": "cits-wa",
+          "url": "https://cits.wa.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-industries-travel-and-trade-program",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "5401dce6d10c0bb962c6880e65e24b7d43c4eefba2db51647a1adef184b4b9d2",
+      "contentHash": "f069f515b123fa57b28c136b05364d63426ce22e2ced25e3508665820b19de14"
+    },
+    {
+      "roundKey": "2027-round-2",
+      "title": "Creative Projects for Individuals and Groups · WA · Round 2, 2027",
+      "officialUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-projects-for-individuals-and-groups",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": 5000,
+        "maximum": 80000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": "At least 20% of activity income must come from other sources (in-kind counts).",
+        "travel": "Travel and freight are eligible costs.",
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": "Artist fees, living allowances, marketing, production and presentation costs are eligible. Capital equipment is not.",
+        "conditions": "Funds up to 80% of activity costs.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Western Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "WA"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": "Australian citizen or permanent resident",
+        "residency": "Based in Western Australia",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Streams: Aboriginal Arts, Creative Development, Creative Business Development.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "WA-based individual artists or creative professionals with an ongoing practice, and WA-based unincorporated groups. Organisations and auspiced applicants use a different program."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-05",
+        "opensAt": null,
+        "closingDate": "2027-02-11",
+        "closesAt": "2027-02-11T16:00:00+08:00",
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": "2027-07-05",
+        "duration": null,
+        "recurrence": "Two rounds a year",
+        "rolling": false
+      },
+      "summary": "WA state grants of $5,000 to $80,000 for a one-off project or program of activity by WA artists, including creative development.",
+      "applicationRequirements": "Read the guidelines and apply through the department's online grants portal while the round is open.",
+      "selectionCriteria": "Quality 35%, Reach 25%, Good planning 20%, Financial responsibility 20%.",
+      "restrictions": "Does not fund 100% of costs; capital equipment ineligible.",
+      "uncertainties": "Opening time differs between pages (9:00am on the program page, 12:00am on the key dates calendar). Portal link not shown until the round opens.",
+      "verificationStatus": "verified",
+      "id": "cits-wa-creative-projects-individuals-groups-2027-round-2",
+      "sourceId": "cits-wa",
+      "organisation": "Department of Creative Industries, Tourism and Sport (WA)",
+      "discoverySources": [
+        {
+          "sourceId": "cits-wa",
+          "url": "https://cits.wa.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-projects-for-individuals-and-groups",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "48efa67ca03fbec860faad50d19d169cd9ff833e0bd219436acbc5c361b97247",
+      "contentHash": "65aa72e9de20a7645564a566e531446bbe4f1f978e437fa8a9ca5d3668f4832e"
+    },
+    {
       "roundKey": "2027-round-1",
       "title": "Regional Arts Fund Project Grants · South Australia · Round 1, 2027",
       "officialUrl": "https://www.countryarts.org.au/available-grants/project-grants/",
@@ -1125,6 +1560,92 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 21,
       "contentHash": "e7a23faa8c21ec9d798681f0d020488024ce37ed80a0a4f573d55b68a0c225f2"
+    },
+    {
+      "roundKey": "2027-02",
+      "title": "Arts Business: First Nations Business and Digital Development Fund · February 2027",
+      "officialUrl": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-development-fund",
+      "applicationUrl": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-development-fund",
+      "categories": [
+        "professional-development",
+        "artist-grant"
+      ],
+      "funding": {
+        "minimum": 10000,
+        "maximum": 50000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": "Equipment only where it supports a development activity.",
+        "otherCosts": "Training, mentoring, marketing, business planning, digital skills and access costs.",
+        "conditions": null,
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": "Australian citizen or permanent resident",
+        "residency": "Living in Australia",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group",
+          "organisation"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "First Nations artists or creative workers who are sole traders; First Nations-led small organisations.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Visual arts is an eligible art form. One application only."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-12-01",
+        "opensAt": null,
+        "closingDate": "2027-02-02",
+        "closesAt": "2027-02-02T15:00:00+11:00",
+        "deadlineTimezone": "Australia/Sydney",
+        "commencementDate": "2027-06-01",
+        "duration": "Up to 12 months",
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "$10,000-$50,000 for First Nations artists, including visual artists, to build their practice, business and digital skills.",
+      "applicationRequirements": "Register in Creative Australia's Application Management System (allow two business days) and apply online.",
+      "selectionCriteria": null,
+      "restrictions": "First Nations applicants only.",
+      "uncertainties": null,
+      "verificationStatus": "verified",
+      "id": "creative-australia-arts-business-first-nations-development-fund-2027",
+      "sourceId": "creative-australia-marten",
+      "organisation": "Creative Australia",
+      "discoverySources": [
+        {
+          "sourceId": "creative-australia-marten",
+          "url": "https://creative.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-development-fund",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "4ac83b55390060779b65200456b8e7a06f378d58c0d9593cec74bce4e0f7c4be",
+      "contentHash": "0d542a3a8cb55e0d542da0ed40af98cb25eb42d759205f946831161d549b0f98"
     },
     {
       "roundKey": "2027",
@@ -1911,6 +2432,263 @@
       "contentHash": "6db21d3b0737165b8c6e5ea52d760a240305e8e5693773cae9d1010160d7a524"
     },
     {
+      "roundKey": "2027-28",
+      "title": "Kala Art Institute Fellowship 2027-28 (Berkeley, USA)",
+      "officialUrl": "https://www.kala.org/residencies/fellowship-program/application-guidelines/",
+      "applicationUrl": "https://kala.slideroom.com",
+      "supportingEvidenceUrl": "https://www.kala.org/residencies/",
+      "categories": [
+        "residency",
+        "fellowship",
+        "studio-workspace"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "USD",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": "One month of housing for artists from outside the nine Bay Area counties.",
+        "materials": "24/7 access to the printmaking workshop, digital lab and darkroom.",
+        "otherCosts": null,
+        "conditions": "No application fee 1 Jan-1 Mar 2027; USD 25 from 2 Mar to 1 Apr. Kala describes the Fellowship as fully funded; the 2025 stipend was USD 3,000 (2027 amount not stated).",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "International, national and local artists",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "printmaking",
+          "photography",
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Open to international artists. Not open to students enrolled in a degree programme during the fellowship period. Must attend during July 2027-June 2028."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-01",
+        "opensAt": null,
+        "closingDate": "2027-04-01",
+        "closesAt": null,
+        "deadlineTimezone": "America/Los_Angeles",
+        "commencementDate": "2027-07-01",
+        "duration": "1-9 months of studio access",
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Funded fellowship at a leading print studio in Berkeley, open to international artists, with studio access, a stipend, a group show and short-term housing.",
+      "applicationRequirements": "Apply on SlideRoom: statement of interest, CV, 5-10 work samples and two references (no letters).",
+      "selectionCriteria": "Notifications in June 2027.",
+      "restrictions": null,
+      "uncertainties": "2027 stipend amount and deadline time not published; travel and visa costs not mentioned.",
+      "verificationStatus": "verified",
+      "id": "kala-fellowship-2027-28",
+      "sourceId": "kala-fellowship",
+      "organisation": "Kala Art Institute",
+      "discoverySources": [
+        {
+          "sourceId": "kala-fellowship",
+          "url": "https://www.kala.org/"
+        }
+      ],
+      "verificationUrl": "https://www.kala.org/residencies/fellowship-program/application-guidelines/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "061fbc31819143a92db8463f46317d9ef9eeeb576c4c3a094ce52bad41da8b4c",
+      "contentHash": "23ad9c34a0fb28571f977a784781508fb911e5de0864a3970affb39cce84e247"
+    },
+    {
+      "roundKey": "fall-2027-winter-2028",
+      "title": "MacDowell Fellowship · Fall 2027 / Winter 2028",
+      "officialUrl": "https://www.macdowell.org/apply/apply-for-fellowship",
+      "applicationUrl": "https://www.macdowell.org/apply/apply-for-fellowship",
+      "supportingEvidenceUrl": "https://www.macdowell.org/apply/application-guidelines",
+      "categories": [
+        "residency",
+        "fellowship"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "USD",
+        "type": "in-kind",
+        "applicationFee": {
+          "amount": 40,
+          "currency": "USD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": "Need-based travel reimbursement grants available.",
+        "accommodation": "Accommodation and meals provided.",
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "No residency fees. Studio, accommodation and three meals a day provided. Need-based stipends and travel reimbursement available. USD 40 processing fee (hardship waivers possible).",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Artists of all backgrounds and all countries",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "visual-arts",
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Visual arts is one of seven disciplines. Applicants cannot be enrolled in a degree programme during the residency season."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-19",
+        "opensAt": null,
+        "closingDate": "2027-02-10",
+        "closesAt": null,
+        "deadlineTimezone": "America/New_York",
+        "commencementDate": "2027-09-01",
+        "duration": "Up to eight weeks",
+        "recurrence": "twice yearly",
+        "rolling": false
+      },
+      "summary": "Highly competitive fee-free residency in New Hampshire for artists from any country, with studio, room and board and need-based stipends.",
+      "applicationRequirements": "Apply online with work samples during 19 Jan-10 Feb 2027.",
+      "selectionCriteria": "\"The sole criterion for acceptance is artistic excellence.\"",
+      "restrictions": null,
+      "uncertainties": "Deadline time not stated on the apply page; English needed (no interpreters).",
+      "verificationStatus": "verified",
+      "id": "macdowell-fellowship-fall-2027-winter-2028",
+      "sourceId": "macdowell-fellowship-fall-2027-winter",
+      "organisation": "MacDowell",
+      "discoverySources": [
+        {
+          "sourceId": "macdowell-fellowship-fall-2027-winter",
+          "url": "https://www.macdowell.org/"
+        }
+      ],
+      "verificationUrl": "https://www.macdowell.org/apply/apply-for-fellowship",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "3bb6d1cc2f8233fb357f81c73606a5460ac5bfe21aa775d98ccbaead015efed7",
+      "contentHash": "35b33a7a6fdc6a2b7daf935e076fea652318c57216d8c1b8f51a8d5ebf20f370"
+    },
+    {
+      "roundKey": "2027",
+      "title": "Maja Arte Contemporanea Residency 2027 · women photographers (Italy)",
+      "officialUrl": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+      "applicationUrl": "https://forms.gle/zsmiM5ZppphZNUR36",
+      "categories": [
+        "residency"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 1000,
+        "currency": "EUR",
+        "type": "partial",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": "Self-contained flat on a rural estate.",
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "EUR 1,000 towards expenses plus a self-contained flat near Todi for May 2027.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "No nationality requirement",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "photography"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": "Born on or after 1 January 1988",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Women artists whose practice centres on photography; must communicate in Italian, English or French."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2026-12-31",
+        "closesAt": "2026-12-31T23:59:00+01:00",
+        "deadlineTimezone": "Europe/Rome",
+        "commencementDate": "2027-05-01",
+        "duration": "May 2027",
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "One-month residency in Umbria for a young woman photographer, with EUR 1,000 and a flat. Closes 31 December.",
+      "applicationRequirements": "Google Form only: CV with photo, 10-work portfolio and project statement as PDFs.",
+      "selectionCriteria": null,
+      "restrictions": "Page says a valid Italian driving licence and a car are essential.",
+      "uncertainties": "Whether a foreign licence is accepted is not stated.",
+      "verificationStatus": "verified",
+      "id": "maja-arte-contemporanea-residency-2027",
+      "sourceId": "maja-arte-contemporanea-residency",
+      "organisation": "Maja Arte Contemporanea",
+      "discoverySources": [
+        {
+          "sourceId": "maja-arte-contemporanea-residency",
+          "url": "https://www.majartecontemporanea.com/"
+        }
+      ],
+      "verificationUrl": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "8271236e37e234e8e4367c806f671a41b558c47a53a258617244a1e599bd508f",
+      "contentHash": "2fa8a2af2e4cd237935d3ee4d7b0fbfd3e8ce6ba8469431874c3b319da45482b"
+    },
+    {
       "roundKey": "2027",
       "title": "The Marten Bequest Scholarships · 2027 (sculpture)",
       "officialUrl": "https://creative.gov.au/investment-and-development/the-marten-bequest-scholarships/",
@@ -2086,6 +2864,92 @@
       "staleAfterDays": 28,
       "evidenceHash": "13a15df033a8e20ecd538fbdfa209b01c6cf1eba34a1323a3068ef2a41290ecc",
       "contentHash": "bb483fa683578e18cb00f128ba78e0880ac15a508ee021e43154106d0b2c3a27"
+    },
+    {
+      "roundKey": "2027",
+      "title": "International Print Triennial Kraków 2027 (MTG 2027) · open call",
+      "officialUrl": "https://triennial.pl/mtg-2027-2/",
+      "applicationUrl": "https://mtg2027.triennial.pl",
+      "supportingEvidenceUrl": "https://triennial.pl/wp-content/uploads/2026/11/Rules_and_Regulations_MTG-2027-1.pdf",
+      "categories": [
+        "prize-award",
+        "exhibition-opportunity"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 30000,
+        "currency": "PLN",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 50,
+          "currency": "PLN"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": "Selected artists pay shipping to Kraków, customs and return postage.",
+        "conditions": "Grand Prix PLN 30,000 plus a 2028 solo show in Kraków; European Printmaking Award PLN 20,000; Skulicz Award is a solo show. Entry fee EUR 50 for entrants outside Poland (EUR 30 for SMTG members), non-refundable.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Artists from any country",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "printmaking"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Open to participants from all countries. One entry per person: a single print, series, object group or print installation, made with traditional, digital or original print methods. New works only; no AI-generated work. Max 400 cm combined dimensions, 20 kg."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-10-19",
+        "opensAt": null,
+        "closingDate": "2027-01-03",
+        "closesAt": null,
+        "deadlineTimezone": "Europe/Warsaw",
+        "commencementDate": "2027-09-24",
+        "duration": null,
+        "recurrence": "triennial",
+        "rolling": false
+      },
+      "summary": "Major international printmaking triennial (theme 'The Everyday') open to artists anywhere, with a PLN 30,000 Grand Prix. Deadline was extended to 3 January 2027.",
+      "applicationRequirements": "Submit one online application form with images at mtg2027.triennial.pl and pay the fee. Selected works are posted to Kraków between 8 Feb and 13 Mar 2027.",
+      "selectionCriteria": "Stage I online selection for the main exhibition (results by 15 Feb 2027); Stage II prizes judged from the original works by an international jury.",
+      "restrictions": "Works must not have been shown in other competitions or international exhibitions.",
+      "uncertainties": "Extended deadline time not stated (original rules say 23:59 CET). Regulations PDF still shows the original 18 Dec 2026 close.",
+      "verificationStatus": "verified",
+      "id": "mtg-krakow-international-print-triennial-2027",
+      "sourceId": "mtg-krakow-international-print-triennial",
+      "organisation": "International Print Triennial Society in Kraków (SMTG)",
+      "discoverySources": [
+        {
+          "sourceId": "mtg-krakow-international-print-triennial",
+          "url": "https://triennial.pl/"
+        }
+      ],
+      "verificationUrl": "https://triennial.pl/mtg-2027-2/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "06664ffcd139a105338239b45baeab3d710af61a5cced4cdbce87fc31df18700",
+      "contentHash": "b9784590bacec9d29c307f30460a4585301569575304b6c2033a4f6e0ac9840b"
     },
     {
       "roundKey": "2026-12",
@@ -2266,6 +3130,182 @@
       "contentHash": "4f302ccb4eb855a7e784145c9cdfa86d2a37ea52a6d19023de81a8cdc639b7c2"
     },
     {
+      "roundKey": "2027",
+      "title": "Nillumbik Prize for Contemporary Art 2027",
+      "officialUrl": "https://www.nillumbik.vic.gov.au/NPCA",
+      "applicationUrl": "https://nillumbik.smartygrants.com.au/NPCA2027",
+      "categories": [
+        "prize-award"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 20000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 27,
+          "currency": "AUD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Total pool $31,000: Open Prize $20,000 and Local Prize $10,000 (both acquisitive), Mayor's Award and People's Choice $500 each. Entry fee $27 per entry, or $17 if you live, work or study in Nillumbik.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia; separate Local Prize for Nillumbik artists",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": [
+          "emerging",
+          "established"
+        ],
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Open to emerging and established artists across Australia working in any medium."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2027-01-17",
+        "closesAt": "2027-01-17T23:59:00+11:00",
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "biennial",
+        "rolling": false
+      },
+      "summary": "Biennial national acquisitive art prize in any medium, with a $20,000 Open Prize and a $10,000 Local Prize.",
+      "applicationRequirements": "Read the NPCA2027 guidelines, then enter online through Nillumbik's SmartyGrants portal and pay the entry fee.",
+      "selectionCriteria": null,
+      "restrictions": "Open and Local Prizes are acquisitive: winning works join the Nillumbik Shire Art Collection.",
+      "uncertainties": "Page gives the deadline as 11:59pm 'AEST (Melbourne time)'; Melbourne is on daylight time (+11:00) in January. Detailed conditions (size, number of entries) are in the guidelines PDF, not checked.",
+      "verificationStatus": "verified",
+      "id": "nillumbik-prize-contemporary-art-2027",
+      "sourceId": "nillumbik-prize",
+      "organisation": "Nillumbik Shire Council",
+      "discoverySources": [
+        {
+          "sourceId": "nillumbik-prize",
+          "url": "https://www.nillumbik.vic.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://www.nillumbik.vic.gov.au/NPCA",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "c8f09fc4f4252c5de3d2cfe7bf10bdd9b302cd60b1f07dc13c6322e3635113eb",
+      "contentHash": "6a44ee5563017998f7cb17177483c7846312a333f1d79fa6dce51fd9871b496a"
+    },
+    {
+      "roundKey": "2027",
+      "title": "11th International Miniprint Biennale · Ottawa School of Art",
+      "officialUrl": "https://www.artottawa.ca/miniprint-biennale",
+      "applicationUrl": "https://internationalminiatureprintbiennaleexhibition.eventbrite.ca",
+      "categories": [
+        "exhibition-opportunity",
+        "prize-award"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "CAD",
+        "type": "unknown",
+        "applicationFee": {
+          "amount": 25,
+          "currency": "CAD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Fee CAD 25 for the first print plus CAD 10 each for up to 3 more; covers return postage. 'Prizes of Excellence' in five print categories, values not stated.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Professional artists worldwide",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "printmaking"
+        ],
+        "careerStages": [
+          "professional"
+        ],
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Up to four original prints made since 1 Jan 2024, signed and numbered, image max 10 x 10 cm."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2027-01-08",
+        "closesAt": "2027-01-08T17:00:00-05:00",
+        "deadlineTimezone": "America/Toronto",
+        "commencementDate": "2027-03-04",
+        "duration": null,
+        "recurrence": "biennial",
+        "rolling": false
+      },
+      "summary": "Juried international exhibition of miniature prints in Ottawa, open to professional printmakers worldwide, with category prizes.",
+      "applicationRequirements": "Submit images and pay through the Eventbrite form; mounting and shipping rules are in the Conditions of Entry.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Prize values not published; shipping deadline for selected prints not checked.",
+      "verificationStatus": "verified",
+      "id": "ottawa-international-miniprint-biennale-2027",
+      "sourceId": "ottawa-international-miniprint-biennale",
+      "organisation": "Ottawa School of Art",
+      "discoverySources": [
+        {
+          "sourceId": "ottawa-international-miniprint-biennale",
+          "url": "https://www.artottawa.ca/"
+        }
+      ],
+      "verificationUrl": "https://www.artottawa.ca/miniprint-biennale",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "6209c24daeb75c56757d3cee86af232b126a88c6297952b6cfdb47d566a3886c",
+      "contentHash": "80e65d6649c676a1e665f2b5684469209cd40ff2f0dd578ec6fb4f834f166a02"
+    },
+    {
       "roundKey": "rolling",
       "title": "Pollock-Krasner Foundation Grant",
       "officialUrl": "https://www.pkf.org/how-to-apply/",
@@ -2438,6 +3478,93 @@
       "staleAfterDays": 28,
       "evidenceHash": "9a8fbc2450153b35863bb5807e1b786ef6cd873701b02163cbc2eb42325c94d8",
       "contentHash": "599a829870e20c981a98b36e42d69b7666924ab537a38c238984d7bc3988f9d5"
+    },
+    {
+      "roundKey": "2027-02",
+      "title": "Regional Arts Fund Quick Response Grants · Tasmania · February 2027",
+      "officialUrl": "https://www.rantarts.com/quick-response-grants",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 3000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Up to $3,000 for individuals, up to $5,000 for organisations; no minimum.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Tasmania",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "TAS"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Must reside in Tasmania",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "organisation"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Active ABN registered to your name and location.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-02-01",
+        "opensAt": "2027-02-01T09:00:00+11:00",
+        "closingDate": "2027-02-28",
+        "closesAt": "2027-02-28T23:59:00+11:00",
+        "deadlineTimezone": "Australia/Hobart",
+        "commencementDate": null,
+        "duration": "Projects start 10 to 60 business days after the round closes",
+        "recurrence": "Monthly rounds February to November (March-June 2027 dates also published)",
+        "rolling": false
+      },
+      "summary": "Small Regional Arts Fund grants for Tasmanian artists, run monthly from February 2027.",
+      "applicationRequirements": "Read the RANT Arts RAF guidance (April 2026), book a consultation by 23 Feb if wanted, apply online.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Application link appears only when a round opens.",
+      "verificationStatus": "verified",
+      "id": "rant-arts-raf-quick-response-tas-2027-02",
+      "sourceId": "rant-arts",
+      "organisation": "RANT Arts",
+      "discoverySources": [
+        {
+          "sourceId": "rant-arts",
+          "url": "https://www.rantarts.com/"
+        }
+      ],
+      "verificationUrl": "https://www.rantarts.com/quick-response-grants",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "a1d7b0b2f4b27fec77cc4cce45e4c343e3ae5b896043b6583d13532b7d5764df",
+      "contentHash": "bbc14203bf6a44bcbdd1a0700c63cee5cf9fa0d745e60f05971d100effc5e71d"
     },
     {
       "roundKey": "2027-round-1",
@@ -2704,6 +3831,529 @@
     },
     {
       "roundKey": "2027",
+      "title": "Next Level Fellowships · Regional WA · 2027",
+      "officialUrl": "https://regionalartswa.org.au/funding/nlg/",
+      "applicationUrl": null,
+      "categories": [
+        "fellowship",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": 8000,
+        "maximum": 8000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": "Equipment purchases up to $1,000 per item where buying is cheaper than hiring.",
+        "otherCosts": null,
+        "conditions": null,
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Regional Western Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "WA"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": [
+          "emerging"
+        ],
+        "citizenship": null,
+        "residency": "Based in regional WA for at least 12 months",
+        "age": "18-26 at the closing date",
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "ABN registered in regional WA. Groups of 1-3 collaborators.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-12",
+        "opensAt": null,
+        "closingDate": "2027-03-22",
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": "2027-07-01",
+        "duration": "One year",
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "$8,000 fellowships for young regional WA artists (18-26) to do a one-year creative or professional development activity.",
+      "applicationRequirements": "Read the guidelines, discuss with the investment team, apply via Apply Now when open.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "No opening or closing times published.",
+      "verificationStatus": "verified",
+      "id": "regional-arts-wa-next-level-fellowships-2027",
+      "sourceId": "regional-arts-wa",
+      "organisation": "Regional Arts WA",
+      "discoverySources": [
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/"
+        }
+      ],
+      "verificationUrl": "https://regionalartswa.org.au/funding/nlg/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "4ba12a026f2b8d22b736b82b6ce1829a7a8d3eb648f683fb3f2964e7099ac31c",
+      "contentHash": "47705a93abd358433653099ca4acaecf85d9962d2d2bd9d00505474fce7ca3dd"
+    },
+    {
+      "roundKey": "2027-round-1",
+      "title": "Regional Arts Fund Project Grants · Western Australia · 2027",
+      "officialUrl": "https://regionalartswa.org.au/funding/raf-project-grants/",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 30000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "There is no minimum grant amount.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Regional or remote Western Australia (Modified Monash MM2 or above)",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "WA"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Physical address in a regional area (MMM 2+)",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "organisation"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Active ABN registered to your name and location. For-profit companies ineligible.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Regional WA individuals, incorporated not-for-profits and local governments."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-02-02",
+        "opensAt": null,
+        "closingDate": "2027-03-15",
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": "2027-07-01",
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "Federal Regional Arts Fund grants of up to $30,000 for arts projects benefitting regional or remote WA artists and communities.",
+      "applicationRequirements": "Talk to the Project Officer first; drafts reviewed if sent by 1 March 2027; apply via the Regional Arts Australia SmartyGrants portal.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Closing time not published.",
+      "verificationStatus": "verified",
+      "id": "regional-arts-wa-raf-project-grants-2027",
+      "sourceId": "regional-arts-wa",
+      "organisation": "Regional Arts WA",
+      "discoverySources": [
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/"
+        }
+      ],
+      "verificationUrl": "https://regionalartswa.org.au/funding/raf-project-grants/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "35aac2c312790b7acb4f166756ba1031dab188a2cb7b102800bb1bedc55dbb0b",
+      "contentHash": "2775dbdd30fd28b0134fe6f1bd8560278e88e416b4b9bba90942dd5fc5045d09"
+    },
+    {
+      "roundKey": "2027-02",
+      "title": "Regional Arts Fund Quick Response Grants · Western Australia · February 2027",
+      "officialUrl": "https://regionalartswa.org.au/funding/quick-response-grant/",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 3000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Up to $3,000 for individuals and up to $5,000 for organisations.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "state",
+        "geography": "Regional or remote Western Australia (Modified Monash MM2 or above)",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "WA"
+        ],
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Live in a regional postcode (MMM 2+)",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group",
+          "organisation"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Active ABN registered to your name and location.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-02-01",
+        "opensAt": null,
+        "closingDate": "2027-02-28",
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": null,
+        "duration": "Projects start 2 to 12 weeks after the round closes",
+        "recurrence": "Monthly rounds February to November",
+        "rolling": false
+      },
+      "summary": "Small grants for regional WA artists for professional development, small projects and urgent opportunities; monthly rounds from February 2027.",
+      "applicationRequirements": "Read guidelines, contact the Investment team, then apply via the Apply Now link while the round is open.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Only the February 2027 round dates are published; later 2027 months and exact times not yet listed.",
+      "verificationStatus": "verified",
+      "id": "regional-arts-wa-raf-quick-response-2027-02",
+      "sourceId": "regional-arts-wa",
+      "organisation": "Regional Arts WA",
+      "discoverySources": [
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/"
+        }
+      ],
+      "verificationUrl": "https://regionalartswa.org.au/funding/quick-response-grant/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "4676bd0e93d1bad0174ecbfa5a86e597619fd830720cd76626ae1f62359550d4",
+      "contentHash": "cfcdb76b824323caa8bf0cbd2f0baa3ea1e6c6b12795cc419ca55b6911e59846"
+    },
+    {
+      "roundKey": "2028",
+      "title": "Rijksakademie Residency 2028 (Amsterdam)",
+      "officialUrl": "https://rijksakademie.nl/en/residency-apply/apply",
+      "applicationUrl": "https://rijksakademie.nl/en/residency-apply/apply",
+      "categories": [
+        "residency",
+        "studio-workspace"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 21600,
+        "currency": "EUR",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 60,
+          "currency": "EUR"
+        },
+        "participationFee": {
+          "amount": 1875,
+          "currency": "EUR"
+        },
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Stipend EUR 21,600 a year plus EUR 2,500 work budget and private studio (2027 rates). Residents pay a EUR 1,875 yearly participation fee. Application fee EUR 60 (waived for OECD DAC list countries).",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Applications from all countries",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "visual-arts"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": "No age limit",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "No formal art education required; at least 2-3 years of independent practice recommended. Former Jan van Eyck or De Ateliers residents not eligible. Max three applications."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-01",
+        "opensAt": "2027-01-01T00:00:00+01:00",
+        "closingDate": "2027-02-01",
+        "closesAt": "2027-02-01T23:59:00+01:00",
+        "deadlineTimezone": "Europe/Amsterdam",
+        "commencementDate": "2028-01-01",
+        "duration": "January-December 2028, with possible second year",
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Year-long funded residency in Amsterdam with stipend, studio and work budget, open to artists from any country.",
+      "applicationRequirements": "Online application form open 1 Jan-1 Feb 2027.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "2028 stipend amounts not yet confirmed.",
+      "verificationStatus": "verified",
+      "id": "rijksakademie-residency-2028",
+      "sourceId": "rijksakademie-residency",
+      "organisation": "Rijksakademie van beeldende kunsten",
+      "discoverySources": [
+        {
+          "sourceId": "rijksakademie-residency",
+          "url": "https://rijksakademie.nl/"
+        }
+      ],
+      "verificationUrl": "https://rijksakademie.nl/en/residency-apply/apply",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "97d4f502dd21fa36173c063b854026d20e247d25609b71acf3d18ba9410e5c94",
+      "contentHash": "f14c77f18cce6069be4b337f1aba8b9222a67af1087a541a2a76fd3291bf8eb8"
+    },
+    {
+      "roundKey": "2027",
+      "title": "Royal Academy Summer Exhibition 2027 · open submission",
+      "officialUrl": "https://summer.royalacademy.org.uk/",
+      "applicationUrl": "https://summer.royalacademy.org.uk/Entry",
+      "supportingEvidenceUrl": "https://summer.royalacademy.org.uk/Home/FAQ",
+      "categories": [
+        "exhibition-opportunity",
+        "prize-award"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "GBP",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 40,
+          "currency": "GBP"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "GBP 40 per work, non-refundable; one or two works. 2026 prizes included the GBP 35,000 Charles Wollaston Award and GBP 5,000 Viking Prize for Print; 2027 prizes not yet listed. RA takes 35% commission on sales.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Open to artists worldwide; artists outside the UK can enter",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Artists (or their agents) may enter one or two works. Non-UK artists selling work need a UK VAT number or UK address."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-01-05",
+        "opensAt": null,
+        "closingDate": "2027-01-21",
+        "closesAt": "2027-01-21T23:59:00+00:00",
+        "deadlineTimezone": "Europe/London",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "The world's largest open-submission exhibition, open to any medium including painting, printmaking and photography, with major prizes.",
+      "applicationRequirements": "Buy an entry form from 5 Jan 2027 (capped at 18,000 entries) and submit digital images by 21 Jan.",
+      "selectionCriteria": "Digital judging (results 24 Feb 2027), then shortlisted works are delivered to London for final selection.",
+      "restrictions": "Entries capped at 18,000 places.",
+      "uncertainties": "2027 prize amounts not yet published; shipping shortlisted work from Australia is at the artist's cost.",
+      "verificationStatus": "verified",
+      "id": "royal-academy-summer-exhibition-2027",
+      "sourceId": "royal-academy-summer-exhibition",
+      "organisation": "Royal Academy of Arts",
+      "discoverySources": [
+        {
+          "sourceId": "royal-academy-summer-exhibition",
+          "url": "https://summer.royalacademy.org.uk/"
+        }
+      ],
+      "verificationUrl": "https://summer.royalacademy.org.uk/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "9b20437ef3ee2b6238555bdd4fd25d1a369f57d8e321d8a714f2c29401c4de13",
+      "contentHash": "c3f01912712c89f92a93b69e24b419238e9224cf0992ffbef17da2a9338fb63a"
+    },
+    {
+      "roundKey": "2028",
+      "title": "Saari Residence 2028 (Kone Foundation, Finland)",
+      "officialUrl": "https://koneensaatio.fi/en/saari-residence/residency-applicants/",
+      "applicationUrl": null,
+      "categories": [
+        "residency",
+        "fellowship"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "EUR",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": "Non-Finnish artists can apply for ecological travel support; Global South artists for travel and visa costs.",
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Two-month residency with accommodation, workspace and a monthly grant for living, travel and other costs (amount not stated).",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Professional artists of all nationalities",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": [
+          "professional"
+        ],
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-03-01",
+        "opensAt": null,
+        "closingDate": "2027-03-31",
+        "closesAt": "2027-03-31T16:00:00+03:00",
+        "deadlineTimezone": "Europe/Helsinki",
+        "commencementDate": null,
+        "duration": "Two months",
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Funded two-month residency in rural Finland with a monthly grant, open to professional artists of all disciplines and nationalities.",
+      "applicationRequirements": null,
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "Grant amount and residency dates not stated; guidelines may change due to renovations.",
+      "verificationStatus": "verified",
+      "id": "saari-residence-2028",
+      "sourceId": "saari-residence",
+      "organisation": "Kone Foundation",
+      "discoverySources": [
+        {
+          "sourceId": "saari-residence",
+          "url": "https://koneensaatio.fi/"
+        }
+      ],
+      "verificationUrl": "https://koneensaatio.fi/en/saari-residence/residency-applicants/",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "d5734bd082dee39526885c06b568d5646946f02b47b7acd11b0142d080c02b82",
+      "contentHash": "4e0f7575b174d96c05497978672b3fe578446d0c2f20eca2595c4633142e4f9a"
+    },
+    {
+      "roundKey": "2027",
       "title": "The Urbach: Theodore Urbach Landscape Prize and Studio Scholarship 2027",
       "officialUrl": "https://sheppartonartmuseum.com.au/whats-on/the-urbach/",
       "applicationUrl": "https://fs27.formsite.com/g3IwNH/p7kyvpa8xb/index",
@@ -2788,6 +4438,354 @@
       "staleAfterDays": 28,
       "evidenceHash": "e89af6f902fc706942bcb4d0162255cde45a09a22119a790559370e6cfe3c8bf",
       "contentHash": "c563b119b9c5c6af4221ec84d16439adf7aad4b18d4e6b58cb73497f3840ce57"
+    },
+    {
+      "roundKey": "2028",
+      "title": "Schloss Wiepersdorf Fellowships 2028 (Germany)",
+      "officialUrl": "https://www.schloss-wiepersdorf.de/en/individual-and-collaborative-fellowships.html",
+      "applicationUrl": null,
+      "categories": [
+        "residency",
+        "fellowship"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": "EUR",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": "Visa costs covered for fellows needing a German visa.",
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "EUR 1,200 a month cash stipend plus one-off EUR 480 for materials, for a three-month stay; studio for fine artists as capacity allows.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Artists from Germany and abroad",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "painting",
+          "printmaking",
+          "photography",
+          "visual-arts"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Fine arts incl. painting, graphic arts and photography. German or English proficiency required. Artistic qualification or long professional record needed; most students excluded."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-02-15",
+        "opensAt": null,
+        "closingDate": "2027-04-15",
+        "closesAt": "2027-04-15T23:59:00+02:00",
+        "deadlineTimezone": "Europe/Berlin",
+        "commencementDate": null,
+        "duration": "Three months (Mar-May, Jun-Aug or Sep-Nov 2028)",
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Three-month funded fellowship in Brandenburg with EUR 1,200/month, materials money and a studio, open to international painters, printmakers and photographers.",
+      "applicationRequirements": "Online form during 15 Feb-15 Apr 2027 with work samples.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": null,
+      "verificationStatus": "verified",
+      "id": "schloss-wiepersdorf-fellowships-2028",
+      "sourceId": "schloss-wiepersdorf-fellowships",
+      "organisation": "Künstlerhaus Schloss Wiepersdorf",
+      "discoverySources": [
+        {
+          "sourceId": "schloss-wiepersdorf-fellowships",
+          "url": "https://www.schloss-wiepersdorf.de/"
+        }
+      ],
+      "verificationUrl": "https://www.schloss-wiepersdorf.de/en/individual-and-collaborative-fellowships.html",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "4bde3f56b47bee488c00501eb91dac38b65427eb22d5ad20e0b902ac7b955904",
+      "contentHash": "1293a0d3734c33851abe43a52e000685fefe49cf0db7e38a9c6120b6b308ea5a"
+    },
+    {
+      "roundKey": "2027-series",
+      "title": "Sony World Photography Awards 2027 · Series competition",
+      "officialUrl": "https://worldphoto.org/swpa",
+      "applicationUrl": "https://worldphoto.org/pro",
+      "categories": [
+        "prize-award"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": null,
+        "type": "direct",
+        "applicationFee": {
+          "amount": 0,
+          "currency": "AUD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Free to enter. The organiser advertises a top prize of $25,000 without naming the currency. Prizes also include Sony digital imaging equipment.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Photographers worldwide, any device, any career stage",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "photography"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-06-01",
+        "opensAt": null,
+        "closingDate": "2027-01-12",
+        "closesAt": "2027-01-12T16:00:00+00:00",
+        "deadlineTimezone": "Europe/London",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Free global photography competition for a series of 5-10 images, with a USD 25,000 top prize and solo exhibition.",
+      "applicationRequirements": "Register and upload images online.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "The prize currency is not stated on the page.",
+      "verificationStatus": "verified",
+      "id": "sony-world-photography-awards-2027-series",
+      "sourceId": "world-photography-organisation",
+      "organisation": "Creo / World Photography Organisation",
+      "discoverySources": [
+        {
+          "sourceId": "world-photography-organisation",
+          "url": "https://worldphoto.org/"
+        }
+      ],
+      "verificationUrl": "https://worldphoto.org/swpa",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "888a7432b20db076e08c2a7118667e6d63706016b6f91628927508d9c392d2a7",
+      "contentHash": "6b54dcaaccb3a4cdcff9b9f465b71f931d6e88b64f8ede0bfea5b79d829d33e5"
+    },
+    {
+      "roundKey": "2027-single-image",
+      "title": "Sony World Photography Awards 2027 · Single Image competition",
+      "officialUrl": "https://worldphoto.org/swpa",
+      "applicationUrl": "https://worldphoto.org/open",
+      "categories": [
+        "prize-award"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": null,
+        "type": "direct",
+        "applicationFee": {
+          "amount": 0,
+          "currency": "AUD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "Free to enter. The organiser advertises a top prize of $5,000 without naming the currency. Prizes also include Sony digital imaging equipment.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Photographers worldwide, any device, any career stage",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "photography"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": null
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-06-01",
+        "opensAt": null,
+        "closingDate": "2027-01-05",
+        "closesAt": "2027-01-05T16:00:00+00:00",
+        "deadlineTimezone": "Europe/London",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Free global photography competition for single images, with a USD 5,000 overall prize and Sony equipment.",
+      "applicationRequirements": "Register and upload images online.",
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": "The prize currency is not stated on the page.",
+      "verificationStatus": "verified",
+      "id": "sony-world-photography-awards-2027-single-image",
+      "sourceId": "world-photography-organisation",
+      "organisation": "Creo / World Photography Organisation",
+      "discoverySources": [
+        {
+          "sourceId": "world-photography-organisation",
+          "url": "https://worldphoto.org/"
+        }
+      ],
+      "verificationUrl": "https://worldphoto.org/swpa",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "9dad4438c792540dfea3fe504fec25c3b9f0c56ebdfa0e66e569ec14b8e3a85f",
+      "contentHash": "41bb77556b26eab7362140f842f579b633e9a8c6c1a2fdebbfd763405685eb2f"
+    },
+    {
+      "roundKey": "2027-28",
+      "title": "Surf Coast Shire Creative Development Grant 2027-28",
+      "officialUrl": "https://www.surfcoast.vic.gov.au/Community/Grants/Creative-Development-Grant-program",
+      "applicationUrl": "https://surfcoast.smartygrants.com.au/cdgapplicationform2027",
+      "categories": [
+        "artist-grant",
+        "research-experimental",
+        "materials-equipment",
+        "professional-development"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 3000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": "Tools, equipment or resources that directly support creative development can be funded.",
+        "otherCosts": null,
+        "conditions": "$3,000 for an individual or $5,000 for a group/collective. Auspicing fees can be included.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "municipality",
+        "geography": "Surf Coast Shire residents",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "VIC"
+        ],
+        "municipalities": [
+          "surf-coast"
+        ],
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": [
+          "emerging",
+          "mid-career",
+          "established"
+        ],
+        "citizenship": null,
+        "residency": "Must be a Surf Coast Shire resident (proof required).",
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Individuals need an ABN or an auspicing body. A discussion with Council's Arts Development Lead is mandatory before applying.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Surf Coast creatives at any career stage, all disciplines. Not open to recent (past two years) Artists and Creatives Grant recipients."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": "2027-02-01",
+        "opensAt": "2027-02-01T00:00:00+11:00",
+        "closingDate": "2027-03-01",
+        "closesAt": "2027-03-01T15:00:00+11:00",
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": "2027-05-01",
+        "duration": "Up to 12 months",
+        "recurrence": "annual",
+        "rolling": false
+      },
+      "summary": "Grants of $3,000 for individual Surf Coast creatives to develop new work, experiment or buy tools that support their practice.",
+      "applicationRequirements": "Talk to the Arts Development Lead first, then apply through SmartyGrants. Proof of Shire residency needed.",
+      "selectionCriteria": null,
+      "restrictions": "Creatives based outside the Shire, Council staff and applicants with overdue acquittals are ineligible.",
+      "uncertainties": "Closing date conflicts: program page says Monday 1 March 2027 at 3pm; guidelines page says Monday 31 March 2027 at 3pm. The earlier date is used here.",
+      "verificationStatus": "verified",
+      "id": "surf-coast-creative-development-grant-2027-28",
+      "sourceId": "surf-coast",
+      "organisation": "Surf Coast Shire Council",
+      "discoverySources": [
+        {
+          "sourceId": "surf-coast",
+          "url": "https://www.surfcoast.vic.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://www.surfcoast.vic.gov.au/Community/Grants/Creative-Development-Grant-program",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "31b67938f19886575ed1b18fafa5ee60d457d5a07989f52daf28f9e7b0208ce2",
+      "contentHash": "a0073c3fa1a597e5a58db8b240a073a4e1a2f7f173f727ff8669d7d109d596eb"
     },
     {
       "roundKey": "2027",
@@ -2881,6 +4879,91 @@
     },
     {
       "roundKey": "2027",
+      "title": "24th International Biennial of Graphic Arts · Varna 2027",
+      "officialUrl": "https://www.printbiennial.com/rulesandregulations",
+      "applicationUrl": "https://www.printbiennial.com/submission-form",
+      "categories": [
+        "prize-award",
+        "exhibition-opportunity"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 2000,
+        "currency": "EUR",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 0,
+          "currency": "EUR"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": "Artists pay shipping to Bulgaria; organisers cover return shipping.",
+        "conditions": "Grand Prize EUR 2,000; Jury Special Prize EUR 1,500; three prizes of EUR 1,000; young artist award EUR 500.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "international",
+        "geography": "Artists from all countries",
+        "geographicConfidence": "confirmed",
+        "countries": null,
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "printmaking"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Traditional printmaking (relief, intaglio, planographic, stencil, mixed). Up to two works made after 1 Jan 2025; paper max 80 x 120 cm, image at least 20 x 20 cm. No AI-made work."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-11-19",
+        "opensAt": null,
+        "closingDate": "2027-02-15",
+        "closesAt": null,
+        "deadlineTimezone": "Europe/Sofia",
+        "commencementDate": "2027-08-13",
+        "duration": null,
+        "recurrence": "biennial",
+        "rolling": false
+      },
+      "summary": "Free-to-enter international print biennial in Bulgaria for traditional printmaking, with a EUR 2,000 Grand Prize.",
+      "applicationRequirements": "Register online by 15 Feb 2027, then post the original prints to arrive at the Gallery of Graphic Art Varna by 26 May 2027.",
+      "selectionCriteria": "International jury; participants notified by email by 30 June 2027.",
+      "restrictions": null,
+      "uncertainties": "Deadline time is 11:59 pm but no timezone is stated (assumed Bulgarian time).",
+      "verificationStatus": "verified",
+      "id": "varna-international-biennial-graphic-arts-2027",
+      "sourceId": "varna-international-biennial-graphic-arts",
+      "organisation": "Varna Municipality / Gallery of Graphic Art Varna",
+      "discoverySources": [
+        {
+          "sourceId": "varna-international-biennial-graphic-arts",
+          "url": "https://www.printbiennial.com/"
+        }
+      ],
+      "verificationUrl": "https://www.printbiennial.com/rulesandregulations",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "d38c70d14f9be08eccb05ce91118da7ff468e27277c8a2292a8001310279b2cb",
+      "contentHash": "f7e80ea88de6de4f961def0926fd72ea15e045840a3b1bfa50fcba9e59c0912e"
+    },
+    {
+      "roundKey": "2027",
       "title": "Vida Lahey Memorial Travelling Scholarship · 2027",
       "officialUrl": "https://www.qagoma.qld.gov.au/learn/scholarships/vida-lahey/",
       "applicationUrl": "https://share.hsforms.com/1pYCHsY_TRqSq_nCKfTGOaQ4mgwj",
@@ -2967,6 +5050,95 @@
       "staleAfterDays": 28,
       "evidenceHash": "e21d43e558646b0e7a51f5f4e8121771d5187819c6a72d2eeb2e3f52528bebf1",
       "contentHash": "f06066280e2aeecae1c7174be9ef010aa0603acf1df5b9d46159248d1f0e76e9"
+    },
+    {
+      "roundKey": "2026-27",
+      "title": "City of Whittlesea Individual Grants · Arts and culture · 2026-27 (monthly)",
+      "officialUrl": "https://www.whittlesea.vic.gov.au/Services/Support-for-people/Community-grants/Apply-for-a-community-grant",
+      "applicationUrl": "https://whittlesea.smartygrants.com.au/",
+      "categories": [
+        "artist-grant",
+        "professional-development",
+        "materials-equipment"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": 1500,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": "Travel and accommodation up to $500 combined.",
+        "accommodation": null,
+        "materials": "Materials and equipment up to $500 combined.",
+        "otherCosts": null,
+        "conditions": "Up to $1,500 per applicant. Eligible costs include creative costs, course fees from a registered training organisation, travel/accommodation and materials (capped).",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "municipality",
+        "geography": "City of Whittlesea residents",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": [
+          "VIC"
+        ],
+        "municipalities": [
+          "whittlesea"
+        ],
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Must live in the City of Whittlesea.",
+        "age": "18+ to apply yourself; a parent or guardian can apply for under-18s.",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Individual grants stream open to creative performers or artists who live in the City of Whittlesea."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": null,
+        "closesAt": null,
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": "monthly",
+        "rolling": true
+      },
+      "summary": "Small monthly grants of up to $1,500 for local artists to cover creative costs, courses, travel or materials.",
+      "applicationRequirements": "Apply online through SmartyGrants at least two months before your activity. Describe your practice and upload an artist CV or portfolio.",
+      "selectionCriteria": "Assessed monthly; outcomes about six weeks after the end of the month you apply.",
+      "restrictions": "Projects already funded elsewhere are not eligible. Local travel such as petrol is not funded.",
+      "uncertainties": "Rounds open on the 1st and close on the last day of each month; the form says applications are open 10 months of the year, and which months are skipped is not stated.",
+      "verificationStatus": "verified",
+      "id": "whittlesea-individual-grants-arts-2026-27",
+      "sourceId": "city-of-whittlesea",
+      "organisation": "City of Whittlesea",
+      "discoverySources": [
+        {
+          "sourceId": "city-of-whittlesea",
+          "url": "https://www.whittlesea.vic.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://www.whittlesea.vic.gov.au/Services/Support-for-people/Community-grants/Apply-for-a-community-grant",
+      "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
+      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "staleAfterDays": 28,
+      "evidenceHash": "c1b82eb63a7047e8cdfe6969ec767684568840a88af7a095dc5b13a2c6635457",
+      "contentHash": "1e12da91069fddd4fc0c71b4ba659fc0cce807edc44b9d6af8eb3760c226505e"
     },
     {
       "roundKey": "2027-creative-development",
