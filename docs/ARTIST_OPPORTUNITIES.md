@@ -76,6 +76,18 @@ The Opportunities view showed only two listings by 21 December. Every Australian
 - Some dates come from a published rule rather than a printed date: the regional NSW and Queensland quick response rounds close on the last day of each month, and artsACT's 28 February 2027 close moves to the next business day. Each record's uncertainties field says so.
 - Leads checked but not added because no 2027 dates were published: Archibald and Sulman, Swan Hill Print & Drawing, Fremantle Print Award, Banyule, Olive Cotton, Bundanon, the Paris studios, Copyright Agency Create, State Library Victoria fellowships and most Victorian council rounds, which ran mid to late 2026.
 
+## Coverage check, 21 December 2026
+
+A second pass checked every state and territory arts body, 45 Victorian and NSW councils, and international programmes open to Australian artists. It added 25 first-party-verified records from 20 new seed sources:
+
+- Western Australia: the Department of Creative Industries, Tourism and Sport (which now runs WA arts funding instead of DLGSC) Creative Projects and Travel and Trade rounds, and Regional Arts WA project grants, quick response grants and Next Level Fellowships.
+- Tasmania: RANT Arts Regional Arts Fund quick response grants.
+- National: Creative Australia's Arts Business First Nations Development Fund.
+- Victorian councils: Nillumbik Prize for Contemporary Art, Whittlesea individual grants, Bendigo Sprout Art Projects and the Surf Coast Creative Development Grant.
+- International: print exhibitions in Kraków, Varna and Ottawa, the Royal Academy Summer Exhibition, the Sony World Photography Awards, Cité internationale des arts, and residencies at Kala, MacDowell, the Rijksakademie, Saari, Schloss Wiepersdorf, Can Serrat and Maja Arte Contemporanea.
+
+Checked with nothing open and no 2027 dates published: Creative Victoria, Create NSW, Arts Tasmania (its residency programme has ended), RANT Arts project grants and most council arts rounds, which ran between May and October 2026. Sydney, Inner West, Parramatta and Wollongong had nothing open. Casey's quick response grants are for organisations only. International leads not yet checked: Prince Claus Fund, Pro Helvetia, Goethe-Institut, Japan Foundation, British Council, Tokyo Arts and Space, Hangar, Künstlerhaus Bethanien, Yaddo and the Bradford and Lessedra print exhibitions. The Elizabeth Greenshields Foundation only shows past cycle dates.
+
 ## Source activation and changes
 
 Before enabling a source, verify its canonical public pages, source terms, robots directives, applicant geography and programme relevance. Inspect APIs, feeds and structured metadata before implementing page extraction. The active pages exposed the necessary evidence in public HTML. The Wyndham, Createability and Down the Lane adapters discover dated round pages from official indexes. Most other adapters monitor reviewed programme URLs and create new records when those pages publish a new round. Inspect the source registry for reviewed dates, coverage and fetch cadence.
