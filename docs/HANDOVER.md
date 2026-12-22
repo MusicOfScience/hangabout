@@ -2,6 +2,15 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Talks and events recheck, 23 December 2026
+
+- Timed events leave the site 14 days after `lastVerified`, and nothing rechecked them, so 96 of 98 upcoming ones would have gone on 4 January 2027. The daily **scheduled source refresh** now rechecks `programme-events.json` too. To run it alone: `python3.13 scripts/reverify_programme.py --only timed` (add `--apply` to save).
+- A talk is confirmed only when its first-party page shows its title, date and start time together. A contradictory weekday, year or finish time, or a cancellation notice, leaves the record untouched and names it in the log. `sourceTitle` holds the wording the page prints when our title is more descriptive.
+- Result: 91 of 96 confirmed, 88 by the script and 3 read by eye because the page prints the date too loosely to match (Buxton's Chauka screening, Gertrude's 1pm artist talk, Firestation's Young Printmakers opening). Those 3 need reading again by 6 January.
+- Not confirmed: Central Goldfields' Jayne Newgreen talk (page says Saturday 17 January 2027, which is a Sunday), MUMA's Karla Dickens opening (site refuses automated checks), two Castlemaine cyanotype workshops (automation not allowed by `source-policy.json`) and The Substation's Public Relations opening (not reachable from the checking machine).
+- Corrected the finish time of NGV's Queer Reflections talk to 1pm and removed two duplicate MPRG workshop records.
+- robots.txt is now requested with Hangabout's own user agent. Python's default agent was refused by some sites, which the checker read as "disallow everything". This applies to exhibitions as well.
+
 ## Artist opportunities refresh, 21 December 2026
 
 - Opportunities looked empty because records had aged past their freshness limit, and the daily refresh could not propose updates while draft PR #55 stayed open. The workflow now replaces an older automated proposal; the empty default view explains how many listings await a check.
