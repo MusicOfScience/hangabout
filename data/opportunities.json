@@ -1052,7 +1052,7 @@
       "roundKey": "2027-round-1",
       "title": "Regional Arts Fund Project Grants · South Australia · Round 1, 2027",
       "officialUrl": "https://www.countryarts.org.au/available-grants/project-grants/",
-      "applicationUrl": "https://regionalarts.smartygrants.com.au/",
+      "applicationUrl": null,
       "categories": [
         "artist-grant",
         "professional-development"
@@ -1116,8 +1116,8 @@
       "applicationRequirements": "Read the guidelines, discuss the project with Country Arts SA and apply through its Regional Arts Fund portal.",
       "selectionCriteria": "Applications are assessed competitively. Country Arts SA asks for realistic budgets and value for money.",
       "restrictions": null,
-      "uncertainties": "Country Arts SA describes the dates as indicative. The cutoff time and fees are not published, and the application link is the general Regional Arts portal rather than a round-specific form.",
-      "evidenceHash": "8747f0c6f7217500e2ec44bfa9f3c70f7102c7899f3cf173115e507af1e9c6f8",
+      "uncertainties": "The cutoff time, round-specific application link and fees remain unconfirmed.",
+      "evidenceHash": "1115b23bd0106b8ebf544d493a73da978c9730438f9248f520f7f7a176ae58d4",
       "verificationStatus": "verified",
       "id": "country-arts-sa-project-2027-round-1",
       "sourceId": "country-arts-sa-project",
@@ -1130,10 +1130,10 @@
       ],
       "verificationUrl": "https://www.countryarts.org.au/available-grants/project-grants/",
       "firstDiscoveredAt": "2026-11-24T20:59:38+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 14,
-      "contentHash": "0979e5536066043ac87e8079f74a2b39f950c979a92fc91d5a9b9b69de2c8da4"
+      "contentHash": "f559a68f5f0f90075cf12194512b339cde714808cd6c0175ced58f1758708d08"
     },
     {
       "roundKey": "2026-27",
@@ -1507,6 +1507,90 @@
       },
       "eligibility": {
         "scope": "national",
+        "geography": "Australia-wide",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": "Australian citizen or permanent resident.",
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": "Access costs can be included in the application budget.",
+        "disabilitySpecific": null,
+        "criteria": "For practising artists and arts professionals applying as individuals or groups."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2027-03-02",
+        "closesAt": "2027-03-02T15:00:00+11:00",
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": "2027-06-07",
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "Creative Australia’s project grants for individual artists and groups across arts practices.",
+      "applicationRequirements": null,
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": null,
+      "evidenceHash": "5d7debddd2ef8685ffbcd772584509c91f6d52295674d68c0121fc7d9875e408",
+      "verificationStatus": "verified",
+      "id": "creative-australia-2027-03",
+      "sourceId": "creative-australia",
+      "organisation": "Creative Australia",
+      "discoverySources": [
+        {
+          "sourceId": "creative-australia",
+          "url": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups"
+        }
+      ],
+      "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
+      "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
+      "staleAfterDays": 21,
+      "contentHash": "8026881a72c81a843d5c37986148a5ed448e065b09c70c2f5e48c2478534ad1f"
+    },
+    {
+      "roundKey": "2027-08",
+      "title": "Arts Projects for Individuals and Groups · August 2027",
+      "officialUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": null,
+        "type": "unknown",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": null,
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
         "geography": "Australia-wide · confirm round eligibility",
         "geographicConfidence": "potential",
         "countries": [
@@ -1530,10 +1614,10 @@
         "observedStatus": "forthcoming",
         "openingDate": null,
         "opensAt": null,
-        "closingDate": "2027-03-02",
-        "closesAt": "2027-03-02T15:00:00+11:00",
+        "closingDate": "2027-08-31",
+        "closesAt": "2027-08-31T15:00:00+10:00",
         "deadlineTimezone": "Australia/Melbourne",
-        "commencementDate": "2027-06-07",
+        "commencementDate": null,
         "duration": null,
         "recurrence": null,
         "rolling": false
@@ -1542,10 +1626,10 @@
       "applicationRequirements": null,
       "selectionCriteria": null,
       "restrictions": null,
-      "uncertainties": "Creative Australia has published the closing date, amount range and application portal. The opening date is not published; its FAQ says applications open about six weeks before closing.",
+      "uncertainties": "The opening date, application link and terms for this round are awaiting publication.",
       "verificationStatus": "partially-verified",
-      "evidenceHash": "debc8a588a14ee675bc9988556288ec00cf58e17e9d66124b0e504551ffc1817",
-      "id": "creative-australia-2027-03",
+      "evidenceHash": "5d7debddd2ef8685ffbcd772584509c91f6d52295674d68c0121fc7d9875e408",
+      "id": "creative-australia-2027-08",
       "sourceId": "creative-australia",
       "organisation": "Creative Australia",
       "discoverySources": [
@@ -1555,11 +1639,11 @@
         }
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
-      "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "firstDiscoveredAt": "2026-12-22T01:01:48+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 21,
-      "contentHash": "e7a23faa8c21ec9d798681f0d020488024ce37ed80a0a4f573d55b68a0c225f2"
+      "contentHash": "5482b45ebada6868ebc1376577166bb6c3e4db23df98f57ff14cd8ffc96913d5"
     },
     {
       "roundKey": "2027-02",
@@ -1797,7 +1881,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "The programme does not publish application or participation fees or detailed accessibility provisions.",
-      "evidenceHash": "425c0e7a9d68a5de56a43e8135cce86537398b601e7c6157f5003d20ce288bfa",
+      "evidenceHash": "82c7437844a640b7d3779e8be4ec8c1f4d6deee5f28cd4d8d7d13755c98357e6",
       "supportingEvidenceUrl": "https://www.ecartistresidency.com/apply",
       "verificationStatus": "verified",
       "id": "emmanuel-college-2027",
@@ -1815,10 +1899,10 @@
       ],
       "verificationUrl": "https://www.ecartistresidency.com/",
       "firstDiscoveredAt": "2026-11-24T16:42:01+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 14,
-      "contentHash": "5432c8c40a8909011c2e164af780352d39aa2f066e11623444da76e3b34b4725"
+      "contentHash": "04723b9f772efbff41a2aa730be322495777009433187bd105398be36181bee6"
     },
     {
       "roundKey": "2027-02",
@@ -2145,7 +2229,7 @@
       "selectionCriteria": null,
       "restrictions": "The grant excludes chronic issues, projects, general debt and loss of employment.",
       "uncertainties": null,
-      "evidenceHash": "b2aff524cd124d6a005b23b14f830488634c975d820a4d83d230ae640d125b33",
+      "evidenceHash": "17d0a526f1a646180a16e93387e485630f1234b0984c23d566d27adb2064a75c",
       "supportingEvidenceUrl": "https://www.gottliebfoundation.org/isgrantfaq",
       "verificationStatus": "verified",
       "id": "gottlieb-rolling",
@@ -2159,10 +2243,10 @@
       ],
       "verificationUrl": "https://www.gottliebfoundation.org/emergency-grant",
       "firstDiscoveredAt": "2026-11-24T14:10:26+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 14,
-      "contentHash": "3caefd46af629bfdb0119b9d37bd5fcffac15e4aabace7485b8f46364422cae8"
+      "contentHash": "3c1b28debf7b845d000f412862cf106a4d633c33cdf9295d225175aba808142d"
     },
     {
       "roundKey": "2027",
@@ -5211,7 +5295,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "f41567bbb016b8d11b1c989db8885ef457fbb6a2337aa069b04b40e3b0c9f6b8",
+      "evidenceHash": "738b7a7ca7c23cf185a7f262b8985e6d319120138e6eb0a911d19cd57cdc1944",
       "verificationStatus": "verified",
       "id": "wyndham-2027-creative-development",
       "sourceId": "wyndham",
@@ -5224,10 +5308,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 10,
-      "contentHash": "7355b6686e7ea297f6a8d5f1fc52f8aad8a2aac0815c3498013bbb7102d760a4"
+      "contentHash": "a6d4db3a73aaf30db9af7353a2db8515f0b85dae06439070bb230d1dfbcd4e57"
     },
     {
       "roundKey": "2027-presentation",
@@ -5300,7 +5384,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "4dcd0b8c4c11f6ae5076a7f5610916389f43537011c0aee9f5dccf7a13c18b13",
+      "evidenceHash": "738b7a7ca7c23cf185a7f262b8985e6d319120138e6eb0a911d19cd57cdc1944",
       "verificationStatus": "verified",
       "id": "wyndham-2027-presentation",
       "sourceId": "wyndham",
@@ -5313,10 +5397,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 10,
-      "contentHash": "9d8cfeb487423f950026b8bde528340ab1e7a3212096fbcd12b0108f23e53313"
+      "contentHash": "79b58b9c245392aab36bbbe15905ae961d10cd3ab174d223d6e75ba73e752916"
     },
     {
       "roundKey": "2027-skills-development",
@@ -5389,7 +5473,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "50cdc4d0e60da18b14622e66d2566c65e8b399408089eb4d7f1fd1ddd0b94a7e",
+      "evidenceHash": "738b7a7ca7c23cf185a7f262b8985e6d319120138e6eb0a911d19cd57cdc1944",
       "verificationStatus": "verified",
       "id": "wyndham-2027-skills-development",
       "sourceId": "wyndham",
@@ -5402,10 +5486,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 10,
-      "contentHash": "5f2680b37baceaa86e030fdb3b3aec6b8aa1e0a249a2c9f2d88b9e5ffeeb9b97"
+      "contentHash": "5febaf6caad67525a055c72310e4018b17d8fa858c9a8d0bd5796ab3d463161f"
     },
     {
       "roundKey": "2027",
