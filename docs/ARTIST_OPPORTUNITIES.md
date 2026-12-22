@@ -113,7 +113,7 @@ These 40 records still depend on a manual recheck.
 | --- | --- |
 | robots.txt disallows automated access | Department of Creative Industries, Tourism and Sport (WA), 2 records |
 | robots.txt address returns a web page, so permission cannot be confirmed | CreateSA, 2 records |
-| The site serves hosted checks a bot-check or other web page instead of the requested file | Wynne Prize; Creative Australia, 2 records (Marten Bequest and the First Nations development fund) |
+| The site serves hosted checks a bot-check or other web page instead of the requested file | Wynne Prize; Creative Australia, 2 records (Marten Bequest and the First Nations development fund; intermittent, so worth retrying) |
 | Hosted checks were refused (HTTP 403) on this organisation's sites earlier | Arts Queensland; artsACT, 2 records (refused on other ACT Government sites, this one is untested) |
 | Entry fee is missing from the prize page, so a check would drop it | Muswellbrook Art Prize |
 | Closes by 21 January 2027, so a check adds little this round | Adelaide Perry, Arts House Warehouse, Cité internationale des arts, Kraków, Maja Arte Contemporanea, Nillumbik, Ottawa, Royal Academy, Sony World Photography Awards (2 records), Vida Lahey |
