@@ -271,7 +271,7 @@ class PublicFetcher:
                 request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
                 with self.opener.open(request, timeout=15) as response:
                     check(response.headers.get_content_type() in accept.split(","),
-                          f"unexpected response type for {url}")
+                          f"unexpected response type {response.headers.get_content_type()} for {url}")
                     data = response.read(MAX_BODY + 1)
                     check(len(data) <= MAX_BODY, f"response exceeds size limit: {url}")
                     return data.decode(response.headers.get_content_charset() or "utf-8", errors="replace")
@@ -343,7 +343,8 @@ def observe(source, fetch, now):
                 record["funding"].setdefault("fullyFunded", None)
                 observations.append(record)
         except (ValueError, KeyError) as error:
-            raise QuarantineError(f"{official_url}: {error}") from error
+            # The opening words show whether the site served the programme page or a bot-check page.
+            raise QuarantineError(f"{official_url}: {error}. Page began: {page_text(content)[:120]!r}") from error
     return observations
 
 

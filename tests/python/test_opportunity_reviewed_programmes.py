@@ -201,6 +201,10 @@ class ReviewedProgrammesTest(unittest.TestCase):
             with self.subTest(source=source_id), self.assertRaises(QuarantineError):
                 self.records(source_id, edit=[(removed, "")])
 
+    def test_quarantine_reports_what_the_site_served(self):
+        with self.assertRaisesRegex(QuarantineError, "Checking your browser"):
+            observe(self.sources["wynne-prize"], lambda _: "<body>Checking your browser</body>", NOW)
+
     def test_reviewed_pages_must_stay_on_the_source_host(self):
         registry = read_json(REGISTRY)
         source = next(s for s in registry["sources"] if s["id"] == "regional-arts-wa")
