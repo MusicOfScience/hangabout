@@ -8,7 +8,7 @@ Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workf
 - Published number has no confident match: East Gippsland (no 2 Nicholson Street record), Off the Kerb (66 and 66A Johnston Street are registered, 66B is not) and STATION (only a street-level point).
 - Published address does not fix one point: ACMI and Koorie Heritage Trust (Federation Square has several differing points), RMIT Design Hub Gallery and Post Office Gallery (corner address, no named record), Mornington Peninsula Regional Gallery (no street number) and MADA Gallery (the campus address covers the whole precinct).
 - Address page not readable on 22 December: City Gallery (site under maintenance), PCA Gallery (blocked automated access), The Potter Museum of Art (no street address in the page text) and La Trobe Art Institute (the browser needs the owner's go-ahead for the site). National Address Points has records for 110 Swanston Street, 152 Sturt Street, the Ian Potter Museum building at 815 Swanston Street and 113-121 View Street, so these four need only an address check.
-- Recheck the older Nicholas Building pins (Stephen McLaughlan Gallery and the venue record it was matched to). They sit about 200 m east of the National Address Points position now used for CAVES in the same building.
+- Corrected the Flinders Lane Gallery and Stephen McLaughlan Gallery pins, which sat about 200 m too far east. Both galleries publish 37 Swanston Street, so they now share the CAVES address record for the Nicholas Building.
 
 ## Artist opportunities refresh, 21 December 2026
 
