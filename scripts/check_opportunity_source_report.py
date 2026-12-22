@@ -34,6 +34,8 @@ def main():
         print(f"{source_id}: {status}")
         if status != "ok":
             failed = True
+            detail = " ".join(str(row.get("detail", "no detail recorded")).split())
+            print(f"::error title=Source check failed::{source_id}: {status} · {detail}")
     if failed:
         print("New or changed monitored sources must pass a hosted check. See the source health artifact for details.")
     return int(failed)
