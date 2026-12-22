@@ -92,29 +92,28 @@ Checked with nothing open and no 2027 dates published: Creative Victoria, Create
 
 Before this change, 48 of the 54 open or forthcoming records came from seed sources with no automatic check. 38 of those would still be running on 18 January 2027 but would pass their 28-day freshness limit that day and show as status unknown. The only planned recheck was a one-off on 11 January 2027.
 
-Eight sources covering 11 records now have adapters in `scripts/opportunity_programme_adapters.py`. Each is checked every three days, with a 28-day freshness limit. The daily job proposes renewed dates in a draft pull request, so **a person still has to merge that proposal** before the 28 days run out.
+Six sources covering 8 records now have adapters in `scripts/opportunity_programme_adapters.py`. Each is checked every three days, with a 28-day freshness limit. The daily job proposes renewed dates in a draft pull request, so **a person still has to merge that proposal** before the 28 days run out.
 
 | Source | Records | Entry fee on the page |
 | --- | --- | --- |
 | Regional Arts WA | Project Grants, Quick Response Grants, Next Level Fellowships | Not stated |
-| Creative Australia | First Nations Business and Digital Development Fund, Marten Bequest | Not stated |
 | Ravenswood Australian Women's Art Prize | 2027 prize | AUD 50 professional, AUD 30 emerging and Indigenous emerging |
-| Wynne Prize | 2027 prize | AUD 50 |
 | Telstra NATSIAA | 2027 awards | Free |
 | Glover Prize | 2027 prize | AUD 40 |
 | Jackson's Art Prize | 2027 prize | GBP 6.50, or GBP 5 to 10 January |
 | Wyndham Art Prize | 2027 prize | AUD 45 |
 
-A source can list up to five reviewed `pages` on its own host. If one page cannot be read, the whole source is held back and existing records are kept. A round is reported open only inside its published dates and with evidence for that round: its own application link, or the page's explicit open label. A link to a general login portal is not enough. Wynne and Regional Arts WA rounds can therefore show as unknown after their opening date until the organiser adds a form link. Jackson's page address is specific to 2027 and needs review for the next edition.
+A source can list up to five reviewed `pages` on its own host. If one page cannot be read, the whole source is held back and existing records are kept. A round is reported open only inside its published dates and with evidence for that round: its own application link, or the page's explicit open label. A link to a general login portal is not enough. Regional Arts WA rounds can therefore show as unknown after their opening date until an Apply Now link appears. Jackson's page address is specific to 2027 and needs review for the next edition.
 
 ### Sources left manual
 
-These 37 records still depend on a manual recheck.
+These 40 records still depend on a manual recheck.
 
 | Reason | Sources |
 | --- | --- |
 | robots.txt disallows automated access | Department of Creative Industries, Tourism and Sport (WA), 2 records |
 | robots.txt address returns a web page, so permission cannot be confirmed | CreateSA, 2 records |
+| The site serves hosted checks a bot-check or other web page instead of the requested file | Wynne Prize; Creative Australia, 2 records (Marten Bequest and the First Nations development fund) |
 | Hosted checks were refused (HTTP 403) on this organisation's sites earlier | Arts Queensland; artsACT, 2 records (refused on other ACT Government sites, this one is untested) |
 | Entry fee is missing from the prize page, so a check would drop it | Muswellbrook Art Prize |
 | Closes by 21 January 2027, so a check adds little this round | Adelaide Perry, Arts House Warehouse, Cité internationale des arts, Kraków, Maja Arte Contemporanea, Nillumbik, Ottawa, Royal Academy, Sony World Photography Awards (2 records), Vida Lahey |

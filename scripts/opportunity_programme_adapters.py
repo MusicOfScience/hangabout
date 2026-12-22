@@ -110,65 +110,6 @@ def regional_arts_wa(url, html, now, _supporting_html=None):
     )]
 
 
-def creative_australia_scheme(url, html, now, _supporting_html=None):
-    text = page_text(html)
-    first_nations = urlsplit(url).path.endswith("/arts-business-first-nations-business-and-digital-development-fund")
-    title = ("Arts Business: First Nations Business and Digital Development Fund" if first_nations
-             else "The Marten Bequest Travelling Scholarships")
-    label = "Closing date" if first_nations else "Applications close"
-    published = require(rf"{label}: {DAY},?(?: at)? (\d{{1,2}}(?::\d{{2}})?[ap]m) (AEDT|AEST)", text)
-    deadline = local_instant(local_date(published[1]), published[2], SYDNEY)
-    if deadline.tzname() != published[3].upper():
-        raise ValueError("published deadline zone conflicts with eastern Australia local time")
-    # The apply button is a general login page, so the page's own status label decides.
-    badge = re.search(rf"\b(Open|Closed)\s+{re.escape(title)}", text)
-    apply_url = labelled_link(html, url, r"apply now", "australiacouncil.fluxx.io")
-    opening = local_date(require(rf"Opening date: {DAY}", text)[1]) if first_nations else None
-    status = round_status(now, SYDNEY, deadline.date(), apply_url and badge and badge[1] == "Open",
-                          opening=opening, deadline=deadline)
-    if badge and badge[1] == "Closed" and status != "forthcoming":
-        status = "closed"
-    status = override_status(text, status)
-    register = "Register in Creative Australia’s Application Management System at least two business days before closing, then apply online."
-    if first_nations:
-        minimum, maximum = map(amount, require(rf"request between {MONEY} and {MONEY} in funding", text).groups())
-        require(r"be a First Nations artist or creative worker", text)
-        start = local_date(require(rf"Projects can start on or after ({MONTH_DATE})", text)[1])
-        return [entry(
-            f"{deadline:%Y-%m}", f"{title} · {deadline:%B %Y}", url, apply_url, ["professional-development", "artist-grant"],
-            money(maximum, "AUD") | {
-                "minimum": minimum, "materials": "Equipment only where it supports a development activity.",
-                "otherCosts": "Training, mentoring, marketing, business planning, digital skills and access costs."},
-            eligibility("national", "Australia", "Visual arts is an eligible art form. One application only.",
-                        disciplines=["all"], citizenship="Australian citizen or permanent resident", residency="Living in Australia",
-                        applicantTypes=["individual", "group", "organisation"],
-                        specialistCriteria="First Nations artists or creative workers who are sole traders; First Nations-led small organisations."),
-            timing(status, opening=opening, deadline=deadline, commencement=start, duration="Up to 12 months"),
-            f"${minimum:,}-${maximum:,} for First Nations artists, including visual artists, to build their practice, business and digital skills.",
-            applicationRequirements=register, restrictions="First Nations applicants only.",
-        )]
-    award = amount(require(rf"{MONEY} AUD, paid in quarterly instalments over two years", text)[1])
-    year = deadline.year
-    disciplines = re.split(r", | and ", require(
-        rf"In {year}, the scholarships will provide financial support for the disciplines of ([a-z, ]+)\.", text)[1])
-    require(r"Australian citizens only", text)
-    ballet = require(r"aged (\d+) – (\d+) years at the closing date for ballet only", text)
-    others = require(r"aged (\d+) – (\d+) at the closing date for all other disciplines", text)
-    visual = [name for name in disciplines if name in {"painting", "sculpture", "printmaking", "photography"}]
-    return [entry(
-        str(year), f"The Marten Bequest Scholarships · {year}" + (f" ({', '.join(visual)})" if visual else ""), url, apply_url,
-        ["scholarship-bursary", "professional-development", "travel-mobility"],
-        money(award, "AUD", conditions=f"${award:,} paid in quarterly instalments over two years."),
-        eligibility("national", "Australia", f"{year} categories are {', '.join(disciplines)}.", disciplines=disciplines,
-                    citizenship="Australian citizens only", applicantTypes=["individual"],
-                    age=f"{others[1]}-{others[2]} at the closing date ({ballet[1]}-{ballet[2]} for ballet)"),
-        timing(status, deadline=deadline, duration="Two years"),
-        f"${award:,} over two years for young Australian artists to study and develop through travel.",
-        applicationRequirements=register, restrictions="May close early if the application limit is reached.",
-        uncertainties="Application fee not stated.",
-    )]
-
-
 def ravenswood(url, html, now, _supporting_html=None):
     text = page_text(html)
     year = require(r"\b(\d{4}) Key Dates", text)[1]
@@ -195,31 +136,6 @@ def ravenswood(url, html, now, _supporting_html=None):
         f"Annual acquisitive prize for women artists in Australia, any medium including photography and print, with a ${prize:,} top prize.",
         applicationRequirements="Create or use an artist profile, then enter online with images, an artist statement and CV, and pay the fee.",
         uncertainties="Emerging artists can ask for a fee waiver. Check the full terms before entering.",
-    )]
-
-
-def wynne(url, html, now, _supporting_html=None):
-    text = page_text(html)
-    year = require(r"Enter the Wynne Prize (\d{4})", text)[1]
-    window = require(rf"Entry forms available online: (\d{{1,2}} [A-Za-z]+) – ({MONTH_DATE})", text)
-    closing = local_date(window[2])
-    opening = local_date(f"{window[1]} {closing.year}")
-    prize = amount(require(rf"Value {MONEY}", text)[1])
-    entry_fee = amount(require(rf"{MONEY} handling fee", text)[1])
-    resident = require(rf"resident in Australia ({MONTH_DATE}) – ({MONTH_DATE})", text)
-    # The gallery says a form link appears on this page once entries open.
-    apply_url = labelled_link(html, url, r"(?:.*\bentry form\b.*|enter (?:now|online))", "artgallery.nsw.gov.au")
-    status = round_status(now, SYDNEY, closing, apply_url, opening=opening)
-    return [entry(
-        year, f"Wynne Prize {year}", url, apply_url, ["prize-award"],
-        money(prize, "AUD", conditions=f"${prize:,} to the winner. ${entry_fee} handling fee paid by card on the online form.") | fee(entry_fee),
-        eligibility("national", "Australia", "Landscape painting (oil, watercolour, acrylic or mixed media, incl. seascapes and cityscapes) or figure sculpture.",
-                    disciplines=["painting", "sculpture"], applicantTypes=["individual"],
-                    residency=f"Resident in Australia {resident[1]} to {resident[2]} (citizen, permanent resident or other legal right to reside)"),
-        timing(override_status(text, status), opening=opening, closing=closing, local_zone=SYDNEY, recurrence="annual"),
-        "One of AGNSW's flagship prizes, for landscape painting or figure sculpture, shown alongside the Archibald and Sulman.",
-        applicationRequirements="Online entry form and fee, then deliver the original work to the Gallery on the published delivery dates.",
-        uncertainties="No closing time given for the online form.",
     )]
 
 
@@ -339,7 +255,6 @@ def wyndham_prize(url, html, now, _supporting_html=None):
 
 
 PROGRAMME_ADAPTERS = {
-    "regional-arts-wa": regional_arts_wa, "creative-australia-scheme": creative_australia_scheme,
-    "ravenswood": ravenswood, "wynne": wynne, "natsiaa": natsiaa, "glover": glover, "jacksons": jacksons,
+    "regional-arts-wa": regional_arts_wa, "ravenswood": ravenswood, "natsiaa": natsiaa, "glover": glover, "jacksons": jacksons,
     "wyndham-prize": wyndham_prize,
 }

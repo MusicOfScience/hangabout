@@ -620,17 +620,12 @@
     {
       "id": "wynne-prize",
       "name": "Art Gallery of New South Wales",
-      "url": "https://www.artgallery.nsw.gov.au/art/prizes/wynne/enter/",
+      "url": "https://www.artgallery.nsw.gov.au/",
       "group": "australia",
       "role": "funder",
-      "state": "active",
-      "reviewedOn": "2026-12-23",
-      "reviewNote": "The gallery adds a form link to this page when entries open. Status stays unknown until a form link is found.",
-      "adapter": "wynne",
-      "intervalDays": 3,
-      "staleDays": 28,
-      "remit": "Artists resident in Australia for the published 12-month period.",
-      "mechanism": "officialHTML"
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manual only. The site serves a bot-check page to hosted checks (23 December 2026)."
     },
     {
       "id": "jacksons-art-prize",
@@ -660,21 +655,12 @@
     {
       "id": "creative-australia-marten",
       "name": "Creative Australia",
-      "url": "https://creative.gov.au/investments-opportunities",
+      "url": "https://creative.gov.au/",
       "group": "australia",
       "role": "funder",
-      "state": "active",
-      "reviewedOn": "2026-12-23",
-      "reviewNote": "The apply button is a general login page. A round is open only while the page's own status label says Open.",
-      "adapter": "creative-australia-scheme",
-      "intervalDays": 3,
-      "staleDays": 28,
-      "remit": "Australia-wide. Each scheme sets its own citizenship, age and First Nations criteria.",
-      "mechanism": "officialHTML",
-      "pages": [
-        "https://creative.gov.au/investments-opportunities/arts-business-first-nations-business-and-digital-development-fund",
-        "https://creative.gov.au/investments-opportunities/marten-bequest-travelling-scholarships"
-      ]
+      "state": "seed",
+      "reviewedOn": "2026-12-21",
+      "reviewNote": "Manual only. The site served a web page in place of robots.txt to hosted checks on 23 December 2026, although it was readable the day before."
     },
     {
       "id": "artsact",

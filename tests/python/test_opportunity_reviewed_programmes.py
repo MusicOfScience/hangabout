@@ -9,9 +9,7 @@ from refresh_opportunities import (
     validate_catalogue, validate_registry,
 )
 
-PORTAL = '<a href="https://australiacouncil.fluxx.io/user_sessions/new">Apply now</a>'
 RAWA = "https://regionalartswa.org.au/funding/"
-CREATIVE = "https://creative.gov.au/investments-opportunities/"
 
 # Short extracts of the published facts, in the order and markup-free form the pages use.
 PAGES = {
@@ -28,28 +26,12 @@ PAGES = {
     RAWA + "nlg/": """<main><h1>Next Level Fellowships</h1><p>Funding Amount: Apply for $8,000</p>
 <p>Opens: 12 January 2027</p><p>Closes: 22 March 2027</p><p>For projects starting from 1 July 2027.</p>
 <p>Aged between 18-26, by the closing date of the application</p><p>Based in regional WA* for at least 12 months</p></main>""",
-    CREATIVE + "arts-business-first-nations-business-and-digital-development-fund": f"""<main><span>Open</span>
-<h1>Arts Business: First Nations Business and Digital Development Fund</h1><p>Opening date: Tuesday 1 December 2026</p>
-<p>Closing date: Tuesday 2 February 2027 at 3pm AEDT</p><p>Projects can start on or after 1 June 2027.</p>
-<p>be a First Nations artist or creative worker</p><p>request between $10,000 and $50,000 in funding</p>{PORTAL}</main>""",
-    CREATIVE + "marten-bequest-travelling-scholarships": f"""<main><span>Open</span>
-<h1>The Marten Bequest Travelling Scholarships</h1>
-<p>Applications close: Tuesday 2 February 2027, 3pm AEDT (or earlier if application limit is met)</p>
-<p>Amount</p><p>$50,000 AUD, paid in quarterly instalments over two years.</p>
-<p>In 2027, the scholarships will provide financial support for the disciplines of architecture, ballet, prose, sculpture and singing.</p>
-<p>Australian citizens only</p><p>aged 17 – 35 years at the closing date for ballet only</p>
-<p>aged 21 – 35 at the closing date for all other disciplines</p>{PORTAL}</main>""",
     "https://www.ravenswoodartprize.com.au/entry-details/": """<body><a href="/app/enter/">Enter Now</a>
 <p>2027 Key Dates:</p><p>Entries open Wednesday 4 November 2026</p>
 <p>Entries close Wednesday 10 February 2027 at 12.00pm AEDT</p>
 <p>Professional Artist Prize – $35,000 (acquisitive)</p><p>open to all women who are Australian Citizens, Permanent Residents</p>
 <p>All entrants must be 18 years or over as of 1 February 2027.</p>
 <p>$50 for Professional, $30 for Emerging and $30 for Indigenous Emerging artists.</p></body>""",
-    "https://www.artgallery.nsw.gov.au/art/prizes/wynne/enter/": """<main><h1>Enter the Wynne Prize 2027</h1>
-<p>Value $50,000</p><p>$50 handling fee to be paid by credit/debit card</p>
-<p>Entry forms available online: 27 January – 19 March 2027</p>
-<p>Eligibility period: resident in Australia 19 March 2026 – 19 March 2027</p>
-<a href="https://www.artgallery.nsw.gov.au/prize-entry-faqs/">prize entry FAQs</a></main>""",
     "https://www.magnt.net.au/telstra-natsiaa-entries": """<main><p>2027 Telstra NATSIAA Call for Entries are open!</p>
 <a href="https://magnt.smartygrants.com.au/2027TelstraNATSIAA">APPLY</a><p>Closing Midnight ACST Monday 22 February 2027</p>
 <p>Open to all Aboriginal and Torres Strait Islander artists, Telstra NATSIAA is a non-acquisitive Award that is free to enter</p>
@@ -76,11 +58,7 @@ EXPECTED = {  # source: {catalogue id: (status on 23 December 2026, application 
         "regional-arts-wa-raf-project-grants-2027": ("forthcoming", None),
         "regional-arts-wa-raf-quick-response-2027-02": ("forthcoming", None),
         "regional-arts-wa-next-level-fellowships-2027": ("forthcoming", None)},
-    "creative-australia-marten": {
-        "creative-australia-arts-business-first-nations-development-fund-2027": ("open", None),
-        "marten-bequest-scholarships-2027": ("open", None)},
     "ravenswood-australian-womens-art-prize": {"ravenswood-australian-womens-art-prize-2027": ("open", (50, "AUD"))},
-    "wynne-prize": {"wynne-prize-2027": ("forthcoming", (50, "AUD"))},
     "telstra-natsiaa": {"telstra-natsiaa-2027": ("open", (0, "AUD"))},
     "glover-prize": {"glover-prize-2027": ("open", (40, "AUD"))},
     "jacksons-art-prize": {"jacksons-art-prize-2027": ("open", (6.5, "GBP"))},
@@ -149,25 +127,9 @@ class ReviewedProgrammesTest(unittest.TestCase):
         apply_link = [("</main>", '<a href="https://regionalarts.smartygrants.com.au/RAFWA27">Apply Now</a></main>')]
         self.assertEqual(self.status("regional-arts-wa", url, during, apply_link), "open")
 
-    def test_login_link_does_not_open_a_creative_australia_round(self):
-        for name in ("marten-bequest-travelling-scholarships",
-                     "arts-business-first-nations-business-and-digital-development-fund"):
-            with self.subTest(page=name):
-                url = CREATIVE + name
-                self.assertEqual(self.status("creative-australia-marten", url, NOW, [("<span>Open</span>", "")]), "unknown")
-                self.assertEqual(self.status("creative-australia-marten", url, NOW,
-                                             [("<span>Open</span>", "<span>Closed</span>")]), "closed")
-
     def test_awards_platform_link_does_not_open_jacksons_prize(self):
         url = "https://www.jacksonsart.com/artprize/enter-2027/"
         self.assertEqual(self.status("jacksons-art-prize", url, NOW, [("Enter · Submissions open", "Enter")]), "unknown")
-
-    def test_wynne_stays_unknown_until_the_form_link_is_published(self):
-        url = "https://www.artgallery.nsw.gov.au/art/prizes/wynne/enter/"
-        self.assertEqual(self.status("wynne-prize", url, utc(2027, 1, 26, 12, 59)), "forthcoming")
-        self.assertEqual(self.status("wynne-prize", url, utc(2027, 1, 26, 13)), "unknown")
-        form = [("</main>", '<a href="https://www.artgallery.nsw.gov.au/wynne-form">Wynne Prize entry form</a></main>')]
-        self.assertEqual(self.status("wynne-prize", url, utc(2027, 1, 27), form), "open")
 
     def test_published_deadlines_close_in_local_time(self):
         for source_id, url, last_open, closed in (
@@ -194,16 +156,16 @@ class ReviewedProgrammesTest(unittest.TestCase):
     def test_missing_fee_or_dates_quarantine_the_check(self):
         for source_id, removed in (
             ("glover-prize", "administration fee"), ("wyndham-art-prize", "administration fee"),
-            ("wynne-prize", "handling fee"), ("telstra-natsiaa", "free to enter"),
+            ("telstra-natsiaa", "free to enter"),
             ("jacksons-art-prize", "Standard"), ("ravenswood-australian-womens-art-prize", "for Professional"),
-            ("regional-arts-wa", "Closes:"), ("creative-australia-marten", "3pm"),
+            ("regional-arts-wa", "Closes:"),
         ):
             with self.subTest(source=source_id), self.assertRaises(QuarantineError):
                 self.records(source_id, edit=[(removed, "")])
 
     def test_quarantine_reports_what_the_site_served(self):
         with self.assertRaisesRegex(QuarantineError, "Checking your browser"):
-            observe(self.sources["wynne-prize"], lambda _: "<body>Checking your browser</body>", NOW)
+            observe(self.sources["glover-prize"], lambda _: "<body>Checking your browser</body>", NOW)
 
     def test_reviewed_pages_must_stay_on_the_source_host(self):
         registry = read_json(REGISTRY)
