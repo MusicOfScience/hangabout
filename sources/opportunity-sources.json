@@ -27,10 +27,10 @@
       "adapter": "creative-australia",
       "intervalDays": 3,
       "staleDays": 21,
-      "reviewedOn": "2026-11-25",
+      "reviewedOn": "2026-12-22",
       "remit": "Australia-wide for eligible Australian citizens and permanent residents.",
       "mechanism": "officialHTML",
-      "reviewNote": "Public guidelines. Read the dated key and future deadlines separately; a future closing date does not establish the application opening date."
+      "reviewNote": "Public guidelines. Read the dated key and future deadlines separately; a future closing date does not establish the application opening date. The Apply now link is a general login page, so open status comes from the funder's status tag above the title."
     },
     {
       "id": "music-australia",
@@ -42,10 +42,10 @@
       "adapter": "music-australia",
       "intervalDays": 2,
       "staleDays": 14,
-      "reviewedOn": "2026-11-25",
+      "reviewedOn": "2026-12-22",
       "remit": "Australian contemporary music artists developing their practice overseas.",
       "mechanism": "officialHTML",
-      "reviewNote": "First-party Creative Australia guidelines with dated round and an explicit application link when available."
+      "reviewNote": "First-party Creative Australia guidelines with a dated round. The Apply now link is a general login page, so open status comes from the funder's status tag above the title."
     },
     {
       "id": "office-for-the-arts",
