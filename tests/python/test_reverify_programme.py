@@ -70,6 +70,28 @@ class ProgrammeReverifyTests(unittest.TestCase):
         self.assertEqual(results[0]["status"], "verified")
         self.assertEqual(results[1]["status"], "title-not-found")
 
+    def check_show(self, text, **changes):
+        show = {"id": "show", "title": "Light Weight", "sourceType": "official", "sourceUrl": "https://example.test/show",
+                "startDate": "2026-11-28", "endDate": "2027-02-28", "sourceDateText": "28 November 2026 - 28 February 2027",
+                "lastVerified": "2026-12-01", **changes}
+        result, = reverify([show], "2026-12-23", fetcher=lambda _: text, robots=lambda _: (True, "test"), blocked_hosts=set())
+        return result["status"]
+
+    def test_same_dates_written_differently_confirm_a_show(self):
+        for text in ("What's on: Light Weight Sat 28 Nov 2026 – Sun 28 Feb 2027", "What's on: Light Weight Nov 28th to Feb 28th",
+                     "What's on: Light Weight, now showing, closes 28 February 2027"):
+            self.assertEqual(self.check_show(text), "verified", text)
+
+    def test_changed_or_partial_show_dates_are_not_confirmed(self):
+        for text in ("What's on: Light Weight 28 Nov 2026 – 7 Mar 2027", "What's on: Light Weight 28 Nov 2025 – 28 Feb 2026",
+                     "What's on: Light Weight, closes 7 March 2027", "What's on: Light Weight opens 28 November"):
+            self.assertEqual(self.check_show(text), "dates-need-review", text)
+        self.assertEqual(self.check_show("What's on: Light Weight postponed, was 28 Nov 2026 – 28 Feb 2027"), "cancellation-needs-review")
+
+    def test_a_show_that_has_not_opened_needs_both_dates(self):
+        self.assertEqual(self.check_show("What's on: Light Weight until 28 February 2027", startDate="2027-01-28",
+                                         sourceDateText="28 January - 28 February 2027"), "dates-need-review")
+
 
 class TimedEventTests(unittest.TestCase):
     TALK = {"id": "talk", "title": "Floor Talk – Rick Amor", "sourceType": "official",
