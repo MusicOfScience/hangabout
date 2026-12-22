@@ -125,7 +125,7 @@ def validate() -> list[str]:
                     if field in registration and (not isinstance(registration[field], str) or not registration[field].strip()):
                         errors.append(f"{label}: registration.{field} must be a non-empty string")
 
-        for field in ("price", "audienceNote", "materialsNote", "locationNote"):
+        for field in ("price", "audienceNote", "materialsNote", "locationNote", "sourceTitle", "sourceDateText"):
             if field in event and (not isinstance(event[field], str) or not event[field].strip()):
                 errors.append(f"{label}: {field} must be a non-empty string")
 
