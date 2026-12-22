@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "officialUrlAliases": {},
+  "officialUrlAliases": {
+    "https://creative.gov.au/investments-opportunities/arts-business-first-nations-development-fund": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-business-and-digital-development-fund",
+    "https://creative.gov.au/investment-and-development/the-marten-bequest-scholarships": "https://creative.gov.au/investments-opportunities/marten-bequest-travelling-scholarships",
+    "https://www.magnt.net.au/natsiaa": "https://www.magnt.net.au/telstra-natsiaa-entries",
+    "https://www.wyndham.vic.gov.au/node/16800": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize"
+  },
   "opportunities": [
     {
       "roundKey": "2027",
