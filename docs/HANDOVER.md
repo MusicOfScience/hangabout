@@ -2,6 +2,21 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Shows recheck, 23 December 2026
+
+- Shows leave the site 28 days after `lastVerified`. The recheck only accepted the saved `sourceDateText` word for word, so notes such as "(under '2027 Exhibitions')" or a gallery adding a weekday made it fail. It now also accepts the same start and end dates in any common format beside the title. For a show already open, "until" or "closes" with the right last day is enough. Changed dates and cancellations still preserve the record.
+- On the 22 gallery sites tested, confirmed shows rose from 45 to 91 of 94. No show's `lastVerified` was changed by hand; the daily refresh advances them.
+- The daily run now shows one warning naming every listing it could not confirm.
+
+## Talks and events recheck, 23 December 2026
+
+- Timed events leave the site 14 days after `lastVerified`, and nothing rechecked them, so 96 of 98 upcoming ones would have gone on 4 January 2027. The daily **scheduled source refresh** now rechecks `programme-events.json` too. To run it alone: `python3.13 scripts/reverify_programme.py --only timed` (add `--apply` to save).
+- A talk is confirmed only when its first-party page shows its title, date and start time together. A contradictory weekday, year or finish time, or a cancellation notice, leaves the record untouched and names it in the log. `sourceTitle` holds the wording the page prints when our title is more descriptive.
+- Result: 91 of 96 confirmed, 88 by the script and 3 read by eye because the page prints the date too loosely to match (Buxton's Chauka screening, Gertrude's 1pm artist talk, Firestation's Young Printmakers opening). Those 3 need reading again by 6 January.
+- Not confirmed: Central Goldfields' Jayne Newgreen talk (page says Saturday 17 January 2027, which is a Sunday), MUMA's Karla Dickens opening (site refuses automated checks), two Castlemaine cyanotype workshops (automation not allowed by `source-policy.json`) and The Substation's Public Relations opening (not reachable from the checking machine).
+- Corrected the finish time of NGV's Queer Reflections talk to 1pm and removed two duplicate MPRG workshop records.
+- robots.txt is now requested with Hangabout's own user agent. Python's default agent was refused by some sites, which the checker read as "disallow everything". This applies to exhibitions as well.
+
 ## Victorian gallery address pins, 22 December 2026
 
 - 43 of the 56 galleries added on 20 December now have street-address pins from Geoscience Australia National Address Points, each linked to its persistent address ID. Their addresses were rechecked on first-party pages on 22 December. Most are frontage setbacks, so large sites such as Montsalvat, McClelland and Old Quad are pinned at their registered address, which can be away from the gallery door. Stockroom now carries its published number, 98 Piper Street.

@@ -144,6 +144,10 @@ export interface ProgrammeEvent {
   sourceName: string;
   sourceType: 'official' | 'directory' | 'calendar';
   sourceUrl: string;
+  /** Title as the source prints it, when ours adds words for clarity. Used by the recheck. */
+  sourceTitle?: string;
+  /** Date wording as published. */
+  sourceDateText?: string;
   lastVerified: string;
 }
 

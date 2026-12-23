@@ -257,6 +257,22 @@ def creative_portal_application(url, html):
                          for link, label in links(html, url)) else None
 
 
+def creative_australia_status(text, title, deadline, now, apply_url):
+    """Read the funder's status tag, shown directly before the programme title.
+
+    The "Apply now" button leads to a general login page shared by every
+    programme, so the link alone does not show that a round is open.
+    """
+    if now >= deadline:
+        return "closed"
+    tag = re.search(rf"\b((?i:opening soon|open|closing soon|closed)) {re.escape(title)}", text)
+    label = tag[1].casefold() if tag else None
+    if label == "opening soon":
+        return "forthcoming"
+    # A "Closed" tag before the deadline may mean not yet open or closed early.
+    return "open" if label in {"open", "closing soon"} and apply_url else "unknown"
+
+
 def creative_australia(url, html, now, _supporting_html=None):
     text = page_text(html)
     require(r"Arts Projects for Individuals and Groups", text)
@@ -276,12 +292,11 @@ def creative_australia(url, html, now, _supporting_html=None):
         if deadline.tzname() != match[3].upper():
             raise ValueError("published deadline zone conflicts with eastern Australia local time")
         future_round = match is future
-        if now >= deadline:
-            status = "closed"
-        elif future_round:
-            status = "forthcoming"
+        if future_round:
+            status = "closed" if now >= deadline else "forthcoming"
         else:
-            status = "open" if apply_url else "unknown"
+            status = creative_australia_status(
+                text, "Arts Projects for Individuals and Groups", deadline, now, apply_url)
         current_program = eligibility(
             "national", "Australia-wide",
             "For practising artists and arts professionals applying as individuals or groups.",
@@ -330,7 +345,8 @@ def music_australia(url, html, now, _supporting_html=None):
     require(r"You cannot use other federal, state or local government grant sources for matched funding", text)
     require(r"registered in our application management system a minimum of two business days prior", text)
     apply_url = creative_portal_application(url, html)
-    status = "closed" if now >= deadline else "open" if apply_url else "unknown"
+    status = creative_australia_status(
+        text, "MUSIC AUSTRALIA EXPORT DEVELOPMENT FUND", deadline, now, apply_url)
     return [entry(
         deadline.strftime("%Y-%m"), f"International Professional and Artistic Development · {deadline:%B %Y}",
         url, apply_url, ["artist-grant", "professional-development", "travel-mobility"],

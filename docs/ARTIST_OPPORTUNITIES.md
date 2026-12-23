@@ -8,7 +8,7 @@ The first-party checks on 25 November 2026 (Melbourne time) produced eight recor
 
 | First-party programme | Launch records | Material evidence and gaps |
 | --- | --- | --- |
-| [Creative Australia Arts Projects](https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups) | September 2026 archive and March 2027 announced deadline | Archived AUD 10,000–50,000 round and access-cost provisions. The funder publishes a March deadline ahead of the new application link, opening date and round terms. |
+| [Creative Australia Arts Projects](https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups) | September 2026 archive, open March 2027 round and August 2027 announced deadline | Archived AUD 10,000–50,000 round and access-cost provisions. The March round is open. The Apply now link is a general login page, so the adapter reads open status from the funder's own status tag. [Its FAQ](https://creative.gov.au/investments-opportunities/application-process/faq) says closed programmes are marked closed and have no apply button. |
 | [Music Australia professional development](https://creative.gov.au/investments-opportunities/music-australia-export-development-fund-international-professional-and-artistic-development) | December 2026 round | AUD 3,000–15,000 matched funding. Applicants need eligible cash funding equal to the grant request. |
 | [Ian Potter Cultural Trust Emerging Artist Grants](https://www.ianpotterculturaltrust.org.au/opportunities/emerging-artist-grants/how-to-apply/) | Round 1, 2027 | Up to AUD 15,000 for eligible emerging artists, mainly for development overseas. The individual contribution has no published fixed amount. |
 | [Wyndham City Arts Grants](https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants) | Creative Development, Skills Development and Presentation | Caps of AUD 3,000, 3,000 and 5,000. Development applicants must live in Wyndham. Presentation projects must take place there and can be proposed by artists who live outside the area. |
@@ -87,6 +87,37 @@ A second pass checked every state and territory arts body, 45 Victorian and NSW 
 - International: print exhibitions in Kraków, Varna and Ottawa, the Royal Academy Summer Exhibition, the Sony World Photography Awards, Cité internationale des arts, and residencies at Kala, MacDowell, the Rijksakademie, Saari, Schloss Wiepersdorf, Can Serrat and Maja Arte Contemporanea.
 
 Checked with nothing open and no 2027 dates published: Creative Victoria, Create NSW, Arts Tasmania (its residency programme has ended), RANT Arts project grants and most council arts rounds, which ran between May and October 2026. Sydney, Inner West, Parramatta and Wollongong had nothing open. Casey's quick response grants are for organisations only. International leads not yet checked: Prince Claus Fund, Pro Helvetia, Goethe-Institut, Japan Foundation, British Council, Tokyo Arts and Space, Hangar, Künstlerhaus Bethanien, Yaddo and the Bradford and Lessedra print exhibitions. The Elizabeth Greenshields Foundation only shows past cycle dates.
+
+## Automatic checks for key grants and prizes, 23 December 2026
+
+Before this change, 48 of the 54 open or forthcoming records came from seed sources with no automatic check. 38 of those would still be running on 18 January 2027 but would pass their 28-day freshness limit that day and show as status unknown. The only planned recheck was a one-off on 11 January 2027.
+
+Six sources covering 8 records now have adapters in `scripts/opportunity_programme_adapters.py`. Each is checked every three days, with a 28-day freshness limit. The daily job proposes renewed dates in a draft pull request, so **a person still has to merge that proposal** before the 28 days run out.
+
+| Source | Records | Entry fee on the page |
+| --- | --- | --- |
+| Regional Arts WA | Project Grants, Quick Response Grants, Next Level Fellowships | Not stated |
+| Ravenswood Australian Women's Art Prize | 2027 prize | AUD 50 professional, AUD 30 emerging and Indigenous emerging |
+| Telstra NATSIAA | 2027 awards | Free |
+| Glover Prize | 2027 prize | AUD 40 |
+| Jackson's Art Prize | 2027 prize | GBP 6.50, or GBP 5 to 10 January |
+| Wyndham Art Prize | 2027 prize | AUD 45 |
+
+A source can list up to five reviewed `pages` on its own host. If one page cannot be read, the whole source is held back and existing records are kept. A round is reported open only inside its published dates and with evidence for that round: its own application link, or the page's explicit open label. A link to a general login portal is not enough. Regional Arts WA rounds can therefore show as unknown after their opening date until an Apply Now link appears. Jackson's page address is specific to 2027 and needs review for the next edition.
+
+### Sources left manual
+
+These 40 records still depend on a manual recheck.
+
+| Reason | Sources |
+| --- | --- |
+| robots.txt disallows automated access | Department of Creative Industries, Tourism and Sport (WA), 2 records |
+| robots.txt address returns a web page, so permission cannot be confirmed | CreateSA, 2 records |
+| The site serves hosted checks a bot-check or other web page instead of the requested file | Wynne Prize; Creative Australia, 2 records (Marten Bequest and the First Nations development fund; intermittent, so worth retrying) |
+| Hosted checks were refused (HTTP 403) on this organisation's sites earlier | Arts Queensland; artsACT, 2 records (refused on other ACT Government sites, this one is untested) |
+| Entry fee is missing from the prize page, so a check would drop it | Muswellbrook Art Prize |
+| Closes by 21 January 2027, so a check adds little this round | Adelaide Perry, Arts House Warehouse, Cité internationale des arts, Kraków, Maja Arte Contemporanea, Nillumbik, Ottawa, Royal Academy, Sony World Photography Awards (2 records), Vida Lahey |
+| One record each and not yet reviewed for automatic access | Arts NT, Baldessin Press, Bendigo Sprout, Can Serrat, Flying Arts, Kala, MacDowell, Monash, RANT Arts, Regional Arts NSW, Regional Arts Victoria, Rijksakademie, Saari, Schloss Wiepersdorf, Surf Coast, The Urbach, Varna, Whittlesea |
 
 ## Source activation and changes
 

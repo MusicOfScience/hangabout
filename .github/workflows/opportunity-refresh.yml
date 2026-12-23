@@ -10,6 +10,7 @@ on:
       - .github/workflows/opportunity-refresh.yml
       - scripts/check_opportunity_source_report.py
       - scripts/opportunity_adapters.py
+      - scripts/opportunity_programme_adapters.py
       - scripts/refresh_opportunities.py
       - sources/opportunity-sources.json
 
