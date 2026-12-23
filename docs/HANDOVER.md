@@ -2,6 +2,12 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Shows recheck, 23 December 2026
+
+- Shows leave the site 28 days after `lastVerified`. The recheck only accepted the saved `sourceDateText` word for word, so notes such as "(under '2027 Exhibitions')" or a gallery adding a weekday made it fail. It now also accepts the same start and end dates in any common format beside the title. For a show already open, "until" or "closes" with the right last day is enough. Changed dates and cancellations still preserve the record.
+- On the 22 gallery sites tested, confirmed shows rose from 45 to 91 of 94. No show's `lastVerified` was changed by hand; the daily refresh advances them.
+- The daily run now shows one warning naming every listing it could not confirm.
+
 ## Talks and events recheck, 23 December 2026
 
 - Timed events leave the site 14 days after `lastVerified`, and nothing rechecked them, so 96 of 98 upcoming ones would have gone on 4 January 2027. The daily **scheduled source refresh** now rechecks `programme-events.json` too. To run it alone: `python3.13 scripts/reverify_programme.py --only timed` (add `--apply` to save).

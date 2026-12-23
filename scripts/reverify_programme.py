@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import time
 import unicodedata
@@ -182,7 +183,7 @@ def _finish_contradicts(text: str, end_time: str | None) -> bool:
     return f"{hour:02d}:{published[2] or '00'}" != end_time
 
 
-def timed_event_evidence(page_text: str, event: dict) -> str:
+def timed_event_evidence(page_text: str, event: dict, checked: str = "") -> str:
     """Classify what a first-party page currently says about one timed event."""
     page = normalise_text(page_text)
     title = normalise_text(event.get("sourceTitle") or event.get("title", ""))
@@ -226,11 +227,30 @@ def reverify_timed(events: list[dict], checked: str, **kwargs) -> list[dict]:
     return reverify(events, checked, evidence=timed_event_evidence, **kwargs)
 
 
-def exhibition_evidence(page_text: str, event: dict) -> str:
-    if not page_contains_title(page_text, event.get("title", "")):
+def exhibition_evidence(page_text: str, event: dict, checked: str = "") -> str:
+    """Confirm a show from its saved date wording, or from the same dates written another way."""
+    page = normalise_text(page_text)
+    title = normalise_text(event.get("sourceTitle") or event.get("title", ""))
+    positions = [match.start() for match in re.finditer(rf"\b{re.escape(title)}\b", page)] if title else []
+    if not positions:
         return "title-not-found"
-    if not page_contains_title(page_text, event["sourceDateText"]):
+
+    confirmed = page_contains_title(page_text, event.get("sourceDateText") or "")
+    start, end = str(event.get("startDate", "")), str(event.get("endDate", ""))
+    if not confirmed and len(start) == len(end) == 10:
+        patterns = _date_patterns(date.fromisoformat(start), date.fromisoformat(end))
+        if start <= checked:  # Once a show is open, many galleries publish only its last day.
+            weekday = WEEKDAYS[date.fromisoformat(end).weekday()]
+            patterns.append(rf"\b(?:until|closes|closing|ends) (?:on )?(?:{weekday} |{weekday[:3]} )?{_day_pattern(date.fromisoformat(end))}")
+        for position in positions:
+            window = page if position == 0 else \
+                page[max(0, position - TIMED_WINDOW_BEFORE):position + len(title) + TIMED_WINDOW_AFTER]
+            confirmed = confirmed or any(re.search(pattern, window) for pattern in patterns)
+    if not confirmed:
         return "dates-need-review"
+    if any(re.search(r"\b(?:cancelled|canceled|postponed|rescheduled)\b",
+                     page[max(0, position - 80):position + len(title) + 200]) for position in positions):
+        return "cancellation-needs-review"
     return "verified"
 
 
@@ -271,7 +291,9 @@ def reverify(
             continue
 
         source_date_text = event.get("sourceDateText")
-        if evidence is exhibition_evidence and (not isinstance(source_date_text, str) or not source_date_text.strip()):
+        has_wording = isinstance(source_date_text, str) and source_date_text.strip()
+        has_exact_dates = len(str(event.get("startDate", ""))) == len(str(event["endDate"])) == 10
+        if evidence is exhibition_evidence and not has_wording and not has_exact_dates:
             result["status"] = "missing-date-evidence"
             results.append(result)
             continue
@@ -301,7 +323,7 @@ def reverify(
             results.append(result)
             continue
 
-        result["status"] = evidence(payload, event)
+        result["status"] = evidence(payload, event, checked)
         if result["status"] != "verified":
             results.append(result)
             continue
@@ -361,6 +383,11 @@ def main() -> int:
         for item in rows:
             if item["status"] != "verified":
                 print(f"  - {item['status']}: {item['id']} {item['sourceUrl']} {item.get('error', '')}".rstrip())
+    unconfirmed = [item for item in results if item["status"] != "verified"]
+    if os.environ.get("GITHUB_ACTIONS") and unconfirmed:
+        # One annotation puts the full list on the run's summary page.
+        listing = "%0A".join(f"{item['status']}: {item['id']}" for item in unconfirmed)
+        print(f"::warning title={len(unconfirmed)} listings not confirmed::{listing}")
     print(
         f"programme reverify: {payload['summary']['verified']}/{payload['summary']['checked']} verified, "
         f"{payload['summary']['changed']} verification dates advanced, {payload['summary']['preserved']} preserved"
