@@ -5298,7 +5298,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "f41567bbb016b8d11b1c989db8885ef457fbb6a2337aa069b04b40e3b0c9f6b8",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-creative-development",
       "sourceId": "wyndham",
@@ -5311,10 +5311,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-23T23:32:09+00:00",
+      "lastVerifiedAt": "2026-12-23T23:32:09+00:00",
       "staleAfterDays": 10,
-      "contentHash": "7355b6686e7ea297f6a8d5f1fc52f8aad8a2aac0815c3498013bbb7102d760a4"
+      "contentHash": "4bf498b77680b8e5b5a709f26f9950115606c38fcc6e1cfd23462757910c95e2"
     },
     {
       "roundKey": "2027-presentation",
@@ -5387,7 +5387,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "4dcd0b8c4c11f6ae5076a7f5610916389f43537011c0aee9f5dccf7a13c18b13",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-presentation",
       "sourceId": "wyndham",
@@ -5400,10 +5400,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-23T23:32:09+00:00",
+      "lastVerifiedAt": "2026-12-23T23:32:09+00:00",
       "staleAfterDays": 10,
-      "contentHash": "9d8cfeb487423f950026b8bde528340ab1e7a3212096fbcd12b0108f23e53313"
+      "contentHash": "a7f8dde2edcc40bd8116a35e7ee6957f392bd15786bd2e2f7fb21cbd59c16dc8"
     },
     {
       "roundKey": "2027-skills-development",
@@ -5476,7 +5476,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "50cdc4d0e60da18b14622e66d2566c65e8b399408089eb4d7f1fd1ddd0b94a7e",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-skills-development",
       "sourceId": "wyndham",
@@ -5489,10 +5489,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-23T23:32:09+00:00",
+      "lastVerifiedAt": "2026-12-23T23:32:09+00:00",
       "staleAfterDays": 10,
-      "contentHash": "5f2680b37baceaa86e030fdb3b3aec6b8aa1e0a249a2c9f2d88b9e5ffeeb9b97"
+      "contentHash": "05598f404091400af14e0a8044ba3a3ba3ea9fa828eada6852d024feb32d252b"
     },
     {
       "roundKey": "2027",
