@@ -629,7 +629,7 @@
     "sourceName": "Heide Museum of Modern Art",
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/personal-effects/",
-    "lastVerified": "2026-12-17"
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "heide-feed-8135",
@@ -643,7 +643,7 @@
     "sourceName": "Heide Museum of Modern Art",
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/david-jolly/",
-    "lastVerified": "2026-12-17"
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "heide-feed-8098",
@@ -657,7 +657,7 @@
     "sourceName": "Heide Museum of Modern Art",
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/love-letters/",
-    "lastVerified": "2026-12-17"
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "heide-feed-8745",
@@ -685,7 +685,7 @@
     "sourceName": "Heide Museum of Modern Art",
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/exhibitions/the-antipodeans/",
-    "lastVerified": "2026-12-17"
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "heide-feed-8901",
@@ -732,7 +732,7 @@
     "sourceName": "ACCA",
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/exhibition/kent-monkman-miss-chiefs-picture-show/",
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-24"
   },
   {
     "id": "ngv-triennial-2026",
@@ -750,6 +750,6 @@
     "sourceName": "NGV",
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/ngv-triennial-2026-exhibition-access-guide/",
-    "lastVerified": "2026-12-15"
+    "lastVerified": "2026-12-24"
   }
 ]
