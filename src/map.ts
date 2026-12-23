@@ -27,6 +27,14 @@ function divIcon(label: string, className: string) {
   });
 }
 
+/**
+ * Leaflet focuses the map on the first press. Safari then scrolls a partly visible map
+ * into view mid-tap, so the tap misses its pin. Focus first, without the scroll.
+ */
+function focusWithoutScrolling(container: HTMLElement) {
+  container.addEventListener('mousedown', () => container.focus({ preventScroll: true }), { capture: true });
+}
+
 export class SeeMap {
   private map: LeafletMap;
   private knownLayer: LayerGroup;
@@ -46,6 +54,7 @@ export class SeeMap {
   ) {
     this.onMoved = onMoved;
     this.map = L.map(element, { scrollWheelZoom: false, zoomControl: true }).setView(MELBOURNE, 11);
+    focusWithoutScrolling(element);
     L.tileLayer(TILE_URL, {
       maxZoom: 19,
       attribution: '&copy; OpenStreetMap contributors',
@@ -337,6 +346,7 @@ export class MakeMap {
 
   constructor(element: HTMLElement, private readonly onSuburb: (suburb: string) => void) {
     this.map = L.map(element, { scrollWheelZoom: false, zoomControl: true }).setView(MELBOURNE, 11);
+    focusWithoutScrolling(element);
     L.tileLayer(TILE_URL, {
       maxZoom: 19,
       attribution: '&copy; OpenStreetMap contributors',
