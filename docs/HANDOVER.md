@@ -322,6 +322,10 @@ Production-path local preview: `http://127.0.0.1:4174/hangabout/`. Restart comma
 
 No structural validators or deployment permissions were relaxed. Freshness is now an artifact-backed warning in normal CI; `--strict` remains the deliberate data-maintenance gate. The owner reviews and merges PRs in GitHub; do not merge, auto-merge, push main or manually deploy.
 
+## See-art map pins
+
+`src/map-groups.ts` merges pins that would collide at the current zoom and names the group after its suburb, city or main town. Every number on the see-art map counts shows. Tapping a group lists its galleries under the map; choosing one zooms in and opens its details. Address-level pins look the same as building pins, and the distinction is stated in the pin's popup. On phones the map comes before "happening soon", using CSS order only.
+
 ## Next steps
 
 1. Review the freshness artifact and resolve stale source-backed catalogue records. Expired opportunities need genuine review; unknown availability must remain unknown.

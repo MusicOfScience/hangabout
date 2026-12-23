@@ -1,4 +1,10 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+/** Crowded galleries share one labelled pin; open it and move in on a single gallery. */
+async function openFromGroup(page: Page, area: string, gallery: string) {
+  await page.locator(`#map .leaflet-marker-icon[title^="${area}"][title*="galleries"]`).click();
+  await page.locator('#mapGroup').getByRole('button', { name: gallery }).click();
+}
 
 test.beforeEach(async ({ page }) => {
   await page.clock.install({ time: new Date('2026-11-03T01:19:00+11:00') });
@@ -161,7 +167,6 @@ test('national coverage maps verified gallery addresses and keeps unpinned galle
   await expect(galleries.getByRole('link', { name: /3057 Caves Road/ })).toBeVisible();
   await expect(galleries.getByRole('link', { name: /Gunyulgup Valley Drive/ })).toBeVisible();
   const addressPin = page.locator('#map .leaflet-overlay-pane path.leaflet-interactive');
-  await expect(addressPin).toHaveAttribute('stroke-dasharray', '3 2');
   await expect(page.locator('#map [title="Yallingup Galleries"]')).toHaveCount(0);
   await addressPin.click();
   const popup = page.locator('#map .leaflet-popup');
@@ -185,6 +190,7 @@ test('Tasmania and the ACT surface new public programmes at the right galleries'
   const royalParkPin = page.locator('#map [title="QVMAG — Art Gallery at Royal Park"]');
   await expect(royalParkPin.locator('.venue-pin--address')).toBeVisible();
   await expect(page.locator('[data-venue="contemporary-art-tasmania"]')).toContainText('696 hours');
+  await openFromGroup(page, 'Hobart', 'Contemporary Art Tasmania');
   const catPin = page.locator('#map [title="Contemporary Art Tasmania"]');
   await expect(catPin.locator('.venue-pin')).toBeVisible();
   await expect(catPin.locator('.venue-pin--address')).toHaveCount(0);
@@ -220,6 +226,9 @@ test('Cairns exhibitions link to the building that hosts each show', async ({ pa
   await page.clock.setSystemTime(new Date('2026-11-29T00:00:00Z'));
   await page.goto('/');
   await page.getByLabel('state or territory').selectOption('QLD');
+  await openFromGroup(page, 'Brisbane', 'Jan Murphy Gallery');
+  await page.locator('#map .leaflet-popup-close-button').click();
+  await expect(page.locator('#map .leaflet-popup')).toHaveCount(0);
   const janMurphyPin = page.locator('#map [title="Jan Murphy Gallery"]');
   await expect(janMurphyPin).toBeVisible();
   await expect(janMurphyPin.locator('.venue-pin--address')).toHaveCount(0);

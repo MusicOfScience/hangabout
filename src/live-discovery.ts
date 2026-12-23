@@ -58,14 +58,6 @@ function boot(attempt = 0) {
   discoveryStatus.className = 'live-discovery-status';
   status.insertAdjacentElement('afterend', discoveryStatus);
 
-  const key = document.createElement('div');
-  key.className = 'discovery-key';
-  key.innerHTML = `
-    <span><span class="known-key-dot" aria-hidden="true"></span> outlined grey = known gallery/art place; hangabout has not yet ingested its current programme</span>
-    <span><span class="discovery-key-dot" aria-hidden="true"></span> hollow lime = live OpenStreetMap discovery; not yet verified by hangabout</span>
-  `;
-  webDiscovery.appendChild(key);
-
   let currentAreaLabel: string | null = 'Melbourne';
   let searchSequence = 0;
   let lastSearchBoundsKey: string | null = null;
