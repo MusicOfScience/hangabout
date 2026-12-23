@@ -299,3 +299,15 @@ test('a manually reviewed programme link works without a current exhibition', as
   await expect(link).toBeVisible();
   await expect(link).toHaveAttribute('href', 'https://flg.com.au/pages/exhibitions');
 });
+
+test('a regional Victorian gallery shows its street address pin', async ({ page }) => {
+  await page.clock.setSystemTime(new Date('2026-12-22T00:00:00Z'));
+  await page.goto('/');
+  await page.getByLabel('state or territory').selectOption('VIC');
+  await page.locator('#searchInput').fill('Gippsland Art Gallery');
+
+  const pin = page.locator('#map [title="Gippsland Art Gallery"]');
+  await expect(pin.locator('.venue-pin--address')).toBeVisible();
+  await pin.click();
+  await expect(page.locator('#map .leaflet-popup')).toContainText('Street address pin');
+});

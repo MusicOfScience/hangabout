@@ -4395,11 +4395,11 @@
     "name": "Stockroom",
     "kind": "commercial",
     "suburb": "Kyneton",
-    "address": "Piper Street, Kyneton VIC",
+    "address": "98 Piper Street, Kyneton VIC 3444",
     "website": "https://stockroom.squarespace.com/",
     "sourceUrl": "https://stockroom.squarespace.com/about",
-    "addressSourceUrl": "https://stockroom.squarespace.com/about",
-    "addressLastVerified": "2026-12-20",
+    "addressSourceUrl": "https://stockroom.squarespace.com/contact",
+    "addressLastVerified": "2026-12-22",
     "programmeUrl": "https://stockroom.squarespace.com/next",
     "hours": {
       "0": [
@@ -4431,6 +4431,7 @@
     "countryCode": "AU",
     "stateCode": "VIC",
     "locality": "Kyneton",
+    "postcode": "3444",
     "region": "Regional VIC",
     "timeZone": "Australia/Melbourne"
   },

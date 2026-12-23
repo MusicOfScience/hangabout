@@ -17,6 +17,14 @@ Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workf
 - Corrected the finish time of NGV's Queer Reflections talk to 1pm and removed two duplicate MPRG workshop records.
 - robots.txt is now requested with Hangabout's own user agent. Python's default agent was refused by some sites, which the checker read as "disallow everything". This applies to exhibitions as well.
 
+## Victorian gallery address pins, 22 December 2026
+
+- 43 of the 56 galleries added on 20 December now have street-address pins from Geoscience Australia National Address Points, each linked to its persistent address ID. Their addresses were rechecked on first-party pages on 22 December. Most are frontage setbacks, so large sites such as Montsalvat, McClelland and Old Quad are pinned at their registered address, which can be away from the gallery door. Stockroom now carries its published number, 98 Piper Street.
+- Published number has no confident match: East Gippsland (no 2 Nicholson Street record), Off the Kerb (66 and 66A Johnston Street are registered, 66B is not) and STATION (only a street-level point).
+- Published address does not fix one point: ACMI and Koorie Heritage Trust (Federation Square has several differing points), RMIT Design Hub Gallery and Post Office Gallery (corner address, no named record), Mornington Peninsula Regional Gallery (no street number) and MADA Gallery (the campus address covers the whole precinct).
+- Address page not readable on 22 December: City Gallery (site under maintenance), PCA Gallery (blocked automated access), The Potter Museum of Art (no street address in the page text) and La Trobe Art Institute (the browser needs the owner's go-ahead for the site). National Address Points has records for 110 Swanston Street, 152 Sturt Street, the Ian Potter Museum building at 815 Swanston Street and 113-121 View Street, so these four need only an address check.
+- Corrected the Flinders Lane Gallery and Stephen McLaughlan Gallery pins, which sat about 200 m too far east. Both galleries publish 37 Swanston Street, so they now share the CAVES address record for the Nicholas Building.
+
 ## Artist opportunities refresh, 21 December 2026
 
 - Opportunities looked empty because records had aged past their freshness limit, and the daily refresh could not propose updates while draft PR #55 stayed open. The workflow now replaces an older automated proposal; the empty default view explains how many listings await a check.
@@ -31,7 +39,7 @@ Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workf
 - Rechecked the last 10 Victorian venues past their 90-day review. Glen Eira, Bus Projects and Heide now have first-party verified hours. Glen Eira and Charles Nodrum no longer cite Art Almanac for hours; Charles Nodrum's own site publishes none, so its hours are marked unverified. Craft Victoria's hours are December holiday hours and stay unverified. BLINDSIDE says it is closed with no reopening date. Sullivan+Strumpf and Bayside were left unchanged because only undated cached copies of their pages could be read.
 - Some pages print a day and month without a year. Where the weekday or the page's own year heading fixes the year, the record keeps the printed text in `sourceDateText` (Glen Eira, Frankston, Platform Arts, NGV January–March events, West Space, Heide's 28 February workshop). Records were dropped where the weekday contradicts the date (an APW monoprint class) or two pages disagree (the VAS Christmas Salon).
 - Not added: Trocadero, Port Jackson Press and arcYinnar (sites did not load); Rearview, Negative Press, MACE, Qdos and Queenscliff Gallery & Workshop (no official site found); Tinning Street (domain now unrelated) and Testing Grounds (site stale since 2021); c3, Hatch, Tacit and Chapter House Lane (closed); CCP (no space since 2024; its current show is listed at Bunjil Place); Anna Schwartz Projects, Langford120, James Makin and Murray White Room (no public gallery hours); Colour Factory (conflicting evidence on whether it still exhibits). Arts Centre Melbourne and MAPh pages could not be read by the checker and need a browser check.
-- Leads for a next pass: Art Gallery 275 (Ivanhoe), Artrise and Gee Lee-Wik Doleen Gallery (Hume), and coordinates for the 56 new venues.
+- Leads for a next pass: Art Gallery 275 (Ivanhoe), Artrise and Gee Lee-Wik Doleen Gallery (Hume), and the 13 new venues still without a pin (see the 22 December entry).
 
 ## Victorian hours recheck and regional ingestion, 19 December 2026
 

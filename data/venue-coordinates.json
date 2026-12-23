@@ -61,13 +61,13 @@
   },
   {
     "venueId": "stephen-mclaughlan-gallery",
-    "lat": -37.8162,
-    "lng": 144.9691,
-    "precision": "building",
-    "method": "same canonical Nicholas Building address as existing verified venue point",
-    "sourceName": "hangabout canonical Nicholas Building match",
-    "sourceUrl": "https://www.flg.com.au/pages/contact",
-    "lastVerified": "2026-08-19"
+    "lat": -37.81672783,
+    "lng": 144.96682113,
+    "precision": "address",
+    "method": "frontage centre setback matched to 37 Swanston Street (Nicholas Building); the Level 8 room is not separately registered",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27SWANSTON%27+AND+NUMBER_FIRST%3D37+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421329609%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
   },
   {
     "venueId": "arts-project-australia-gallery",
@@ -468,5 +468,445 @@
     "sourceName": "Geoscience Australia National Address Points (G-NAF)",
     "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27NT%27+AND+LOCALITY_NAME%3D%27THE+GARDENS%27+AND+STREET_NAME%3D%27CONACHER%27+AND+NUMBER_FIRST%3D19+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GANT_703849813%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
     "lastVerified": "2026-11-30"
+  },
+  {
+    "venueId": "alcaston-gallery",
+    "lat": -37.81810929,
+    "lng": 144.96086051,
+    "precision": "address",
+    "method": "frontage centre setback matched to 50 Market Street; the Level 3 tenancy is not separately registered",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27MARKET%27+AND+NUMBER_FIRST%3D50+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421603781%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "arc-one-gallery",
+    "lat": -37.81481762,
+    "lng": 144.97308456,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27FLINDERS%27+AND+NUMBER_FIRST%3D45+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421649759%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "d-lan-galleries",
+    "lat": -37.81506155,
+    "lng": 144.97220297,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27EXHIBITION%27+AND+NUMBER_FIRST%3D40+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC423535111%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "gallerysmith",
+    "lat": -37.84863703,
+    "lng": 144.99033096,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27PRAHRAN%27+AND+STREET_NAME%3D%27PORTER%27+AND+NUMBER_FIRST%3D40+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421237685%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "neon-parc-brunswick",
+    "lat": -37.75962184,
+    "lng": 144.96226494,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BRUNSWICK%27+AND+STREET_NAME%3D%27TINNING%27+AND+NUMBER_FIRST%3D15+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420445240%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "nicholas-thompson-gallery",
+    "lat": -37.80716684,
+    "lng": 144.99047893,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27COLLINGWOOD%27+AND+STREET_NAME%3D%27LANGRIDGE%27+AND+NUMBER_FIRST%3D155+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420708632%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "sophie-gannon-gallery",
+    "lat": -37.82849884,
+    "lng": 144.99793293,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27RICHMOND%27+AND+STREET_NAME%3D%27ALBERT%27+AND+NUMBER_FIRST%3D2+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421693105%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "daine-singer",
+    "lat": -37.77523247,
+    "lng": 144.96688269,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BRUNSWICK%27+AND+STREET_NAME%3D%27WESTON%27+AND+NUMBER_FIRST%3D83+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420601634%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "lauraine-diggins-fine-art",
+    "lat": -37.86863124,
+    "lng": 145.02643247,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address, registered under Caulfield North",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27CAULFIELD+NORTH%27+AND+STREET_NAME%3D%27MALAKOFF%27+AND+NUMBER_FIRST%3D5+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC419944652%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "libby-edwards-galleries",
+    "lat": -37.84779874,
+    "lng": 145.0030305,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27SOUTH+YARRA%27+AND+STREET_NAME%3D%27WILLIAMS%27+AND+NUMBER_FIRST%3D163+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC424259007%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "lennox-st-gallery",
+    "lat": -37.82482484,
+    "lng": 144.99324477,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27RICHMOND%27+AND+STREET_NAME%3D%27LENNOX%27+AND+NUMBER_FIRST%3D322+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC422447194%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "beinart-gallery",
+    "lat": -37.76665895,
+    "lng": 144.96037485,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BRUNSWICK%27+AND+STREET_NAME%3D%27VICTORIA%27+AND+NUMBER_FIRST%3D307+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420690206%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "lon-gallery",
+    "lat": -37.81825565,
+    "lng": 144.99497953,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27RICHMOND%27+AND+STREET_NAME%3D%27BRIDGE%27+AND+NUMBER_FIRST%3D136+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC413336706%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "mars-gallery",
+    "lat": -37.85464535,
+    "lng": 144.99350376,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27WINDSOR%27+AND+STREET_NAME%3D%27JAMES%27+AND+NUMBER_FIRST%3D7+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC413835434%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "magnet-galleries-melbourne",
+    "lat": -37.81412496,
+    "lng": 144.93873383,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27DOCKLANDS%27+AND+STREET_NAME%3D%27WHARF%27+AND+NUMBER_FIRST%3D15+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC424285474%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "seventh-gallery",
+    "lat": -37.80741523,
+    "lng": 144.98573366,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27COLLINGWOOD%27+AND+STREET_NAME%3D%27WELLINGTON%27+AND+NUMBER_FIRST%3D27+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC720956058%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "caves-melbourne",
+    "lat": -37.81672783,
+    "lng": 144.96682113,
+    "precision": "address",
+    "method": "frontage centre setback matched to 37 Swanston Street (Nicholas Building); the Level 8 room is not separately registered",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27SWANSTON%27+AND+NUMBER_FIRST%3D37+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421329609%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "no-vacancy",
+    "lat": -37.81034113,
+    "lng": 144.96553028,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27JANE+BELL%27+AND+NUMBER_FIRST%3D34+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC422445840%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "footscray-community-arts",
+    "lat": -37.80297713,
+    "lng": 144.90708095,
+    "precision": "address",
+    "method": "property access point setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27FOOTSCRAY%27+AND+STREET_NAME%3D%27MORELAND%27+AND+NUMBER_FIRST%3D45+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC412739437%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "gasworks-arts-park",
+    "lat": -37.84314562,
+    "lng": 144.9462149,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27ALBERT+PARK%27+AND+STREET_NAME%3D%27GRAHAM%27+AND+NUMBER_FIRST%3D21+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414041984%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "victorian-artists-society",
+    "lat": -37.80938051,
+    "lng": 144.97630315,
+    "precision": "address",
+    "method": "property access point setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27EAST+MELBOURNE%27+AND+STREET_NAME%3D%27ALBERT%27+AND+NUMBER_FIRST%3D430+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC419873433%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "djaa-djuwima",
+    "lat": -36.75803228,
+    "lng": 144.28022535,
+    "precision": "address",
+    "method": "frontage centre setback matched to the named Visitor Information Centre address, 51-67 Pall Mall",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BENDIGO%27+AND+STREET_NAME%3D%27PALL+MALL%27+AND+NUMBER_FIRST%3D51+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414414605%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "apy-gallery-melbourne",
+    "lat": -37.7993391,
+    "lng": 144.98645511,
+    "precision": "address",
+    "method": "frontage centre setback matched to unit 5 at 35 Johnston Street, published as Shop 5",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27COLLINGWOOD%27+AND+STREET_NAME%3D%27JOHNSTON%27+AND+NUMBER_FIRST%3D35+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC720474856%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "state-library-victoria",
+    "lat": -37.81004335,
+    "lng": 144.96432102,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27SWANSTON%27+AND+NUMBER_FIRST%3D328+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC721455653%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "old-quad-unimelb",
+    "lat": -37.7976972,
+    "lng": 144.96110423,
+    "precision": "address",
+    "method": "frontage centre setback matched by the published name and number, Old Quad Building 150",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27PARKVILLE%27+AND+STREET_NAME%3D%27MASSON%27+AND+NUMBER_FIRST%3D51+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC721710961%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "the-dax-centre",
+    "lat": -37.79825751,
+    "lng": 144.95855725,
+    "precision": "address",
+    "method": "frontage centre setback matched to the named Kenneth Myer Building at 30 Royal Parade",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27PARKVILLE%27+AND+STREET_NAME%3D%27ROYAL%27+AND+NUMBER_FIRST%3D30+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC425027469%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "the-torch-gallery",
+    "lat": -37.79715605,
+    "lng": 144.96958364,
+    "precision": "address",
+    "method": "frontage centre setback matched to the registered range 146-154 Elgin Street, which contains the published number",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27CARLTON%27+AND+STREET_NAME%3D%27ELGIN%27+AND+NUMBER_FIRST%3D146+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC413020195%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "manningham-art-gallery",
+    "lat": -37.7871987,
+    "lng": 145.13144203,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27DONCASTER%27+AND+STREET_NAME%3D%27DONCASTER%27+AND+NUMBER_FIRST%3D687+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC419613321%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "town-hall-broadmeadows-gallery",
+    "lat": -37.68278353,
+    "lng": 144.9186844,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27BROADMEADOWS%27+AND+STREET_NAME%3D%27DIMBOOLA%27+AND+NUMBER_FIRST%3D10+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC720130368%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "carlisle-street-arts-space",
+    "lat": -37.86828419,
+    "lng": 144.98871786,
+    "precision": "address",
+    "method": "property access point setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27ST+KILDA%27+AND+STREET_NAME%3D%27CARLISLE%27+AND+NUMBER_FIRST%3D99+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421046018%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "frankston-arts-centre",
+    "lat": -38.14641001,
+    "lng": 145.12320465,
+    "precision": "address",
+    "method": "frontage centre setback matched to the named Frankston Arts Centre at 35 Davey Street, within the published range 27-37",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27FRANKSTON%27+AND+STREET_NAME%3D%27DAVEY%27+AND+NUMBER_FIRST%3D35+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC720648557%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "mcclelland-sculpture-park-gallery",
+    "lat": -38.14618985,
+    "lng": 145.17523086,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27LANGWARRIN%27+AND+STREET_NAME%3D%27MCCLELLAND%27+AND+NUMBER_FIRST%3D390+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420989676%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "tarrawarra-museum-of-art",
+    "lat": -37.658298,
+    "lng": 145.4672612,
+    "precision": "address",
+    "method": "property access point setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27HEALESVILLE%27+AND+STREET_NAME%3D%27HEALESVILLE-YARRA+GLEN%27+AND+NUMBER_FIRST%3D313+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC423923306%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "montsalvat",
+    "lat": -37.72780416,
+    "lng": 145.15370505,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27ELTHAM%27+AND+STREET_NAME%3D%27HILLCREST%27+AND+NUMBER_FIRST%3D7+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC411340132%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "central-goldfields-art-gallery",
+    "lat": -37.04569056,
+    "lng": 143.73669063,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MARYBOROUGH%27+AND+STREET_NAME%3D%27NEILL%27+AND+NUMBER_FIRST%3D1+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420271199%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "gippsland-art-gallery",
+    "lat": -38.11177575,
+    "lng": 147.0637081,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27SALE%27+AND+STREET_NAME%3D%27FOSTER%27+AND+NUMBER_FIRST%3D70+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC419731929%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "latrobe-regional-gallery",
+    "lat": -38.23670563,
+    "lng": 146.39432917,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MORWELL%27+AND+STREET_NAME%3D%27COMMERCIAL%27+AND+NUMBER_FIRST%3D138+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC423302448%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "stockroom-kyneton",
+    "lat": -37.24363685,
+    "lng": 144.4460197,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27KYNETON%27+AND+STREET_NAME%3D%27PIPER%27+AND+NUMBER_FIRST%3D98+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414357751%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "convent-gallery-daylesford",
+    "lat": -37.34228349,
+    "lng": 144.14805148,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27DAYLESFORD%27+AND+STREET_NAME%3D%27DALY%27+AND+NUMBER_FIRST%3D7+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420870787%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "west-gippsland-arts-centre",
+    "lat": -38.15934676,
+    "lng": 145.93381071,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27WARRAGUL%27+AND+STREET_NAME%3D%27CIVIC%27+AND+NUMBER_FIRST%3D1+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC414667105%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "platform-arts",
+    "lat": -38.14770045,
+    "lng": 144.35742759,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27GEELONG%27+AND+STREET_NAME%3D%27LITTLE+MALOP%27+AND+NUMBER_FIRST%3D60+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421476703%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "meeniyan-art-gallery",
+    "lat": -38.57753197,
+    "lng": 146.01418702,
+    "precision": "address",
+    "method": "frontage centre setback matched to the registered range 82-94 Whitelaw Street, which contains the published number",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MEENIYAN%27+AND+STREET_NAME%3D%27WHITELAW%27+AND+NUMBER_FIRST%3D82+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC424249223%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "queenscliffe-neighbourhood-house-gallery",
+    "lat": -38.26785263,
+    "lng": 144.66376769,
+    "precision": "address",
+    "method": "frontage centre setback matched to the published street address",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27QUEENSCLIFF%27+AND+STREET_NAME%3D%27TOBIN%27+AND+NUMBER_FIRST%3D3+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC420308794%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "venueId": "flinders-lane-gallery",
+    "lat": -37.81672783,
+    "lng": 144.96682113,
+    "precision": "address",
+    "method": "frontage centre setback matched to 37 Swanston Street (Nicholas Building); the Level 1 tenancy is not separately registered",
+    "sourceName": "Geoscience Australia National Address Points (G-NAF)",
+    "sourceUrl": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/national_address_points/FeatureServer/0/query?where=STATE%3D%27VIC%27+AND+LOCALITY_NAME%3D%27MELBOURNE%27+AND+STREET_NAME%3D%27SWANSTON%27+AND+NUMBER_FIRST%3D37+AND+DATE_RETIRED+IS+NULL+AND+ADDRESS_DETAIL_PID%3D%27GAVIC421329609%27&outFields=ADDRESS_DETAIL_PID%2CCOMPLETE_ADDRESS%2CBUILDING_NAME%2CFLAT_NUMBER%2CLEVEL_NUMBER%2CGEOCODE_TYPE%2CLATITUDE%2CLONGITUDE&returnGeometry=false&f=json&resultRecordCount=1",
+    "lastVerified": "2026-12-22"
   }
 ]
