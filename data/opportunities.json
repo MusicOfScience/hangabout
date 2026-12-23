@@ -1507,6 +1507,90 @@
       },
       "eligibility": {
         "scope": "national",
+        "geography": "Australia-wide",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "all"
+        ],
+        "careerStages": null,
+        "citizenship": "Australian citizen or permanent resident.",
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual",
+          "group"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": "Access costs can be included in the application budget.",
+        "disabilitySpecific": null,
+        "criteria": "For practising artists and arts professionals applying as individuals or groups."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": "2027-03-02",
+        "closesAt": "2027-03-02T15:00:00+11:00",
+        "deadlineTimezone": "Australia/Melbourne",
+        "commencementDate": "2027-06-07",
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "summary": "Creative Australia’s project grants for individual artists and groups across arts practices.",
+      "applicationRequirements": null,
+      "selectionCriteria": null,
+      "restrictions": null,
+      "uncertainties": null,
+      "evidenceHash": "5d7debddd2ef8685ffbcd772584509c91f6d52295674d68c0121fc7d9875e408",
+      "verificationStatus": "verified",
+      "id": "creative-australia-2027-03",
+      "sourceId": "creative-australia",
+      "organisation": "Creative Australia",
+      "discoverySources": [
+        {
+          "sourceId": "creative-australia",
+          "url": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups"
+        }
+      ],
+      "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
+      "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
+      "staleAfterDays": 21,
+      "contentHash": "8026881a72c81a843d5c37986148a5ed448e065b09c70c2f5e48c2478534ad1f"
+    },
+    {
+      "roundKey": "2027-08",
+      "title": "Arts Projects for Individuals and Groups · August 2027",
+      "officialUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
+      "applicationUrl": null,
+      "categories": [
+        "artist-grant"
+      ],
+      "funding": {
+        "minimum": null,
+        "maximum": null,
+        "currency": null,
+        "type": "unknown",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": null,
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
         "geography": "Australia-wide · confirm round eligibility",
         "geographicConfidence": "potential",
         "countries": [
@@ -1530,10 +1614,10 @@
         "observedStatus": "forthcoming",
         "openingDate": null,
         "opensAt": null,
-        "closingDate": "2027-03-02",
-        "closesAt": "2027-03-02T15:00:00+11:00",
+        "closingDate": "2027-08-31",
+        "closesAt": "2027-08-31T15:00:00+10:00",
         "deadlineTimezone": "Australia/Melbourne",
-        "commencementDate": "2027-06-07",
+        "commencementDate": null,
         "duration": null,
         "recurrence": null,
         "rolling": false
@@ -1542,10 +1626,10 @@
       "applicationRequirements": null,
       "selectionCriteria": null,
       "restrictions": null,
-      "uncertainties": "Creative Australia has published the closing date, amount range and application portal. The opening date is not published; its FAQ says applications open about six weeks before closing.",
+      "uncertainties": "The opening date, application link and terms for this round are awaiting publication.",
       "verificationStatus": "partially-verified",
-      "evidenceHash": "debc8a588a14ee675bc9988556288ec00cf58e17e9d66124b0e504551ffc1817",
-      "id": "creative-australia-2027-03",
+      "evidenceHash": "5d7debddd2ef8685ffbcd772584509c91f6d52295674d68c0121fc7d9875e408",
+      "id": "creative-australia-2027-08",
       "sourceId": "creative-australia",
       "organisation": "Creative Australia",
       "discoverySources": [
@@ -1555,11 +1639,11 @@
         }
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
-      "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "firstDiscoveredAt": "2026-12-22T01:01:48+00:00",
+      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
+      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
       "staleAfterDays": 21,
-      "contentHash": "e7a23faa8c21ec9d798681f0d020488024ce37ed80a0a4f573d55b68a0c225f2"
+      "contentHash": "5482b45ebada6868ebc1376577166bb6c3e4db23df98f57ff14cd8ffc96913d5"
     },
     {
       "roundKey": "2027-02",
