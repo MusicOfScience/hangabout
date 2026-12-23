@@ -88,6 +88,37 @@ A second pass checked every state and territory arts body, 45 Victorian and NSW 
 
 Checked with nothing open and no 2027 dates published: Creative Victoria, Create NSW, Arts Tasmania (its residency programme has ended), RANT Arts project grants and most council arts rounds, which ran between May and October 2026. Sydney, Inner West, Parramatta and Wollongong had nothing open. Casey's quick response grants are for organisations only. International leads not yet checked: Prince Claus Fund, Pro Helvetia, Goethe-Institut, Japan Foundation, British Council, Tokyo Arts and Space, Hangar, Künstlerhaus Bethanien, Yaddo and the Bradford and Lessedra print exhibitions. The Elizabeth Greenshields Foundation only shows past cycle dates.
 
+## Automatic checks for key grants and prizes, 23 December 2026
+
+Before this change, 48 of the 54 open or forthcoming records came from seed sources with no automatic check. 38 of those would still be running on 18 January 2027 but would pass their 28-day freshness limit that day and show as status unknown. The only planned recheck was a one-off on 11 January 2027.
+
+Six sources covering 8 records now have adapters in `scripts/opportunity_programme_adapters.py`. Each is checked every three days, with a 28-day freshness limit. The daily job proposes renewed dates in a draft pull request, so **a person still has to merge that proposal** before the 28 days run out.
+
+| Source | Records | Entry fee on the page |
+| --- | --- | --- |
+| Regional Arts WA | Project Grants, Quick Response Grants, Next Level Fellowships | Not stated |
+| Ravenswood Australian Women's Art Prize | 2027 prize | AUD 50 professional, AUD 30 emerging and Indigenous emerging |
+| Telstra NATSIAA | 2027 awards | Free |
+| Glover Prize | 2027 prize | AUD 40 |
+| Jackson's Art Prize | 2027 prize | GBP 6.50, or GBP 5 to 10 January |
+| Wyndham Art Prize | 2027 prize | AUD 45 |
+
+A source can list up to five reviewed `pages` on its own host. If one page cannot be read, the whole source is held back and existing records are kept. A round is reported open only inside its published dates and with evidence for that round: its own application link, or the page's explicit open label. A link to a general login portal is not enough. Regional Arts WA rounds can therefore show as unknown after their opening date until an Apply Now link appears. Jackson's page address is specific to 2027 and needs review for the next edition.
+
+### Sources left manual
+
+These 40 records still depend on a manual recheck.
+
+| Reason | Sources |
+| --- | --- |
+| robots.txt disallows automated access | Department of Creative Industries, Tourism and Sport (WA), 2 records |
+| robots.txt address returns a web page, so permission cannot be confirmed | CreateSA, 2 records |
+| The site serves hosted checks a bot-check or other web page instead of the requested file | Wynne Prize; Creative Australia, 2 records (Marten Bequest and the First Nations development fund; intermittent, so worth retrying) |
+| Hosted checks were refused (HTTP 403) on this organisation's sites earlier | Arts Queensland; artsACT, 2 records (refused on other ACT Government sites, this one is untested) |
+| Entry fee is missing from the prize page, so a check would drop it | Muswellbrook Art Prize |
+| Closes by 21 January 2027, so a check adds little this round | Adelaide Perry, Arts House Warehouse, Cité internationale des arts, Kraków, Maja Arte Contemporanea, Nillumbik, Ottawa, Royal Academy, Sony World Photography Awards (2 records), Vida Lahey |
+| One record each and not yet reviewed for automatic access | Arts NT, Baldessin Press, Bendigo Sprout, Can Serrat, Flying Arts, Kala, MacDowell, Monash, RANT Arts, Regional Arts NSW, Regional Arts Victoria, Rijksakademie, Saari, Schloss Wiepersdorf, Surf Coast, The Urbach, Varna, Whittlesea |
+
 ## Source activation and changes
 
 Before enabling a source, verify its canonical public pages, source terms, robots directives, applicant geography and programme relevance. Inspect APIs, feeds and structured metadata before implementing page extraction. The active pages exposed the necessary evidence in public HTML. The Wyndham, Createability and Down the Lane adapters discover dated round pages from official indexes. Most other adapters monitor reviewed programme URLs and create new records when those pages publish a new round. Inspect the source registry for reviewed dates, coverage and fetch cadence.

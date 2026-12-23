@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
-  "officialUrlAliases": {},
+  "officialUrlAliases": {
+    "https://www.magnt.net.au/natsiaa": "https://www.magnt.net.au/telstra-natsiaa-entries",
+    "https://www.wyndham.vic.gov.au/node/16800": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize"
+  },
   "opportunities": [
     {
       "roundKey": "2027",

@@ -17,7 +17,11 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
-from opportunity_adapters import ADAPTERS, DIRECTORY_ADAPTERS, SOURCE_DETAIL_PATHS, links, page_text, ramsay_terms_url
+from opportunity_adapters import ADAPTERS as ROUND_ADAPTERS
+from opportunity_adapters import DIRECTORY_ADAPTERS, SOURCE_DETAIL_PATHS, links, page_text, ramsay_terms_url
+from opportunity_programme_adapters import PROGRAMME_ADAPTERS
+
+ADAPTERS = ROUND_ADAPTERS | PROGRAMME_ADAPTERS
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "sources/opportunity-sources.json"
@@ -115,6 +119,11 @@ def validate_registry(registry):
                 supporting = url_key(source["supportingUrl"])
                 check(urlsplit(supporting).hostname == urlsplit(source["url"]).hostname
                       and supporting != url_key(source["url"]), "supporting page must be a separate first-party URL")
+            if "pages" in source:
+                pages = source["pages"]
+                check(isinstance(pages, list) and 1 <= len(pages) <= 5 and len({url_key(page) for page in pages}) == len(pages)
+                      and all(urlsplit(page).hostname == urlsplit(source["url"]).hostname for page in pages),
+                      "reviewed pages must be up to five distinct first-party URLs")
         if source.get("termsUrl"):
             url_key(source["termsUrl"])
         sources[source_id] = source
@@ -262,7 +271,7 @@ class PublicFetcher:
                 request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
                 with self.opener.open(request, timeout=15) as response:
                     check(response.headers.get_content_type() in accept.split(","),
-                          f"unexpected response type for {url}")
+                          f"unexpected response type {response.headers.get_content_type()} for {url}")
                     data = response.read(MAX_BODY + 1)
                     check(len(data) <= MAX_BODY, f"response exceeds size limit: {url}")
                     return data.decode(response.headers.get_content_charset() or "utf-8", errors="replace")
@@ -299,8 +308,11 @@ class QuarantineError(ValueError):
 
 def observe(source, fetch, now):
     url = source["url"]
-    html = fetch(url)
-    pages = [(url, html)]
+    if source.get("pages"):
+        pages = [(page, fetch(page)) for page in source["pages"]]
+    else:
+        html = fetch(url)
+        pages = [(url, html)]
     detail_path = SOURCE_DETAIL_PATHS.get(source["adapter"])
     if detail_path:
         urls = {url_key(link): link for link, _ in links(html, url)
@@ -331,7 +343,8 @@ def observe(source, fetch, now):
                 record["funding"].setdefault("fullyFunded", None)
                 observations.append(record)
         except (ValueError, KeyError) as error:
-            raise QuarantineError(f"{official_url}: {error}") from error
+            # The opening words show whether the site served the programme page or a bot-check page.
+            raise QuarantineError(f"{official_url}: {error}. Page began: {page_text(content)[:120]!r}") from error
     return observations
 
 

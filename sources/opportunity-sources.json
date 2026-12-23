@@ -540,22 +540,32 @@
     {
       "id": "wyndham-art-prize",
       "name": "Wyndham City Council",
-      "url": "https://www.wyndham.vic.gov.au/",
+      "url": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
       "group": "australia",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "The council page publishes the terms, dates and entry fee.",
+      "adapter": "wyndham-prize",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Australian citizens and permanent residents.",
+      "mechanism": "officialHTML"
     },
     {
       "id": "glover-prize",
       "name": "John Glover Society",
-      "url": "https://www.johnglover.com.au/",
+      "url": "https://www.johnglover.com.au/conditions-of-entry/",
       "group": "internationalFunding",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "The conditions page publishes dates, times and the entry fee.",
+      "adapter": "glover",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Artists worldwide, for landscape paintings of Tasmania.",
+      "mechanism": "officialHTML"
     },
     {
       "id": "adelaide-perry-prize-for-drawing",
@@ -575,27 +585,37 @@
       "role": "funder",
       "state": "seed",
       "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "reviewNote": "Manual only. The entry fee is not on the prize page, so an automatic check would drop it (checked 23 December 2026)."
     },
     {
       "id": "ravenswood-australian-womens-art-prize",
       "name": "Ravenswood School for Girls",
-      "url": "https://www.ravenswoodartprize.com.au/",
+      "url": "https://www.ravenswoodartprize.com.au/entry-details/",
       "group": "australia",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "Dates and tiered entry fees are on the entry details page. robots.txt disallows the uploads folder, so the terms PDF is not fetched.",
+      "adapter": "ravenswood",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Women artists in Australia.",
+      "mechanism": "officialHTML"
     },
     {
       "id": "telstra-natsiaa",
       "name": "Museum and Art Gallery of the Northern Territory",
-      "url": "https://www.magnt.net.au/",
+      "url": "https://www.magnt.net.au/telstra-natsiaa-entries",
       "group": "australia",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "The page gives two closing dates. The earlier is used and the conflict is recorded.",
+      "adapter": "natsiaa",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Aboriginal and Torres Strait Islander artists.",
+      "mechanism": "officialHTML"
     },
     {
       "id": "wynne-prize",
@@ -605,17 +625,22 @@
       "role": "funder",
       "state": "seed",
       "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "reviewNote": "Manual only. The site serves a bot-check page to hosted checks (23 December 2026)."
     },
     {
       "id": "jacksons-art-prize",
       "name": "Jackson's Art Supplies",
-      "url": "https://www.jacksonsart.com/",
+      "url": "https://www.jacksonsart.com/artprize/enter-2027/",
       "group": "internationalFunding",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "The page URL is specific to the 2027 edition; review the 2028 URL when published. The awards platform link is a general sign-in page, so the page's open label is required.",
+      "adapter": "jacksons",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Artists worldwide.",
+      "mechanism": "officialHTML"
     },
     {
       "id": "qagoma-vida-lahey",
@@ -635,7 +660,7 @@
       "role": "funder",
       "state": "seed",
       "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "reviewNote": "Manual only. Hosted access is intermittent: repeated checks on 23 December 2026 got a web page in place of robots.txt, while another run that morning read the site."
     },
     {
       "id": "artsact",
@@ -655,7 +680,7 @@
       "role": "funder",
       "state": "seed",
       "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "reviewNote": "Manual only. robots.txt returns an HTML page, so automated access rules cannot be confirmed (checked 23 December 2026)."
     },
     {
       "id": "arts-nt",
@@ -695,17 +720,27 @@
       "role": "funder",
       "state": "seed",
       "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "reviewNote": "Manual only. robots.txt disallows all automated access (checked 23 December 2026)."
     },
     {
       "id": "regional-arts-wa",
       "name": "Regional Arts WA",
-      "url": "https://regionalartswa.org.au/",
+      "url": "https://regionalartswa.org.au/funding/",
       "group": "australia",
       "role": "funder",
-      "state": "seed",
-      "reviewedOn": "2026-12-21",
-      "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+      "state": "active",
+      "reviewedOn": "2026-12-23",
+      "reviewNote": "Three programme pages with published opening and closing dates. A round opens only with an Apply Now link on its page; the general SmartyGrants portal link is not evidence.",
+      "adapter": "regional-arts-wa",
+      "intervalDays": 3,
+      "staleDays": 28,
+      "remit": "Artists and organisations in regional Western Australia.",
+      "mechanism": "officialHTML",
+      "pages": [
+        "https://regionalartswa.org.au/funding/raf-project-grants/",
+        "https://regionalartswa.org.au/funding/quick-response-grant/",
+        "https://regionalartswa.org.au/funding/nlg/"
+      ]
     },
     {
       "id": "rant-arts",
