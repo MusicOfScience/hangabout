@@ -12,6 +12,7 @@ import { closesWithin, DEFAULT_TIME_ZONE, formatDateRange, intersectsThisWeekend
 import { haversine, MELBOURNE, nearestSuburb, venueGeography, resourcePoint, venuePoint, mappedVenuePoint, type Point } from './geo';
 import { googleCrawlUrl, googleDirectionsUrl, googleSearchUrl, mapsUrl, pointInsideBounds, type WebDiscoveryKind } from './discovery';
 import { MakeMap, SeeMap } from './map';
+import type { PinGroup } from './map-groups';
 import { dismissLocationPrompt, forgetLocation, locationPromptAnswered, readRememberedLocation, rememberLocation, writeIds } from './storage';
 import { eventFreshness, hasCurrentAvailability, resourceFreshness } from './freshness';
 import { matchesStudioQuery, studioMonthlyAmount, studioRelevance } from './studio-search';
@@ -72,7 +73,7 @@ const els = {
 const seeMap = new SeeMap(q<HTMLElement>('#map'), () => {
   els.searchArea.hidden = false;
   els.webSuburb.textContent = nearestSuburb(seeMap.center(), dataset);
-});
+}, renderMapGroup);
 const makeMap = new MakeMap(q<HTMLElement>('#makeMap'), suburb => {
   state.makeSuburb = suburb;
   renderMake();
@@ -108,7 +109,7 @@ function shell(data: Dataset): string {
       <section id="seeHero" class="hero">
         <div class="hero-title">
           <p class="eyebrow">Across Australia</p>
-          <h1>what's hanging,<br>where.</h1>
+          <h1>what's hanging, <br>where.</h1>
         </div>
         <p class="lede">Find exhibitions and openings at artist-run spaces, public galleries and commercial galleries.</p>
       </section>
@@ -162,6 +163,12 @@ function shell(data: Dataset): string {
         <section class="explorer">
           <div class="map-shell">
             <div id="map" role="region" aria-label="map of exhibition venues"></div>
+            <ul class="map-key" aria-label="map key">
+              <li><span class="key-shows" aria-hidden="true"></span>number = shows</li>
+              <li><span class="key-unlisted" aria-hidden="true"></span>no shows listed</li>
+              <li><span class="key-unchecked" aria-hidden="true">?</span>unchecked</li>
+            </ul>
+            <section id="mapGroup" class="map-group" aria-live="polite" hidden></section>
             <div class="map-actions">
               <button id="searchArea" class="map-button" hidden>search this area</button>
               <button id="clearArea" class="map-button" hidden>show all areas</button>
@@ -672,6 +679,28 @@ function renderSee(focusMap = false) {
   seeMap.render(rows, dataset.venues, directoryVenues, knownPlacesForState(), {
     focus: focusMap, fallbackBounds: regionByCode.get(state.venueState)?.mapBounds,
   });
+}
+
+function renderMapGroup(group: PinGroup | null) {
+  const panel = q<HTMLElement>('#mapGroup');
+  panel.hidden = !group;
+  if (!group) {
+    panel.innerHTML = '';
+    return;
+  }
+  panel.innerHTML = `
+    <h3>${esc(group.name)}</h3>
+    <p>${group.pins.length} galleries · ${group.shows} shows</p>
+    <ul>${group.pins.map(({ venue, shows }) => `
+      <li><button type="button" data-map-venue="${esc(venue.id)}"><span>${esc(venue.name)}</span><span>${shows} ${shows === 1 ? 'show' : 'shows'}</span></button></li>`).join('')}
+    </ul>`;
+  for (const button of panel.querySelectorAll<HTMLButtonElement>('[data-map-venue]')) {
+    button.addEventListener('click', () => {
+      seeMap.showVenue(button.dataset.mapVenue!);
+      q<HTMLElement>('#map').scrollIntoView({ block: 'nearest' });
+    });
+  }
+  panel.scrollIntoView({ block: 'nearest' });
 }
 
 function renderAreaDiscovery() {

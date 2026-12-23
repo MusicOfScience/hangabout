@@ -1,6 +1,7 @@
 import L, { Map as LeafletMap, LayerGroup, Marker } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Dataset, Event, KnownArtPlace, MakeResource, Venue } from './types';
+import { groupPins, LABEL_HEIGHT, type PinGroup, type VenuePin } from './map-groups';
 import { mappedVenuePoint, venuePoint, haversine, MELBOURNE, resourcePoint, type Point } from './geo';
 
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
@@ -13,6 +14,9 @@ export interface DiscoveredPlace {
   website?: string;
   address?: string;
 }
+
+/** A gallery hangabout knows about but has no matching shows to list for. */
+const UNLISTED_PLACE = { radius: 7, weight: 3, color: '#5f5d57', fillColor: '#f2efe7', fillOpacity: 1 };
 
 function divIcon(label: string, className: string) {
   return L.divIcon({
@@ -31,8 +35,15 @@ export class SeeMap {
   private locationMarker: Marker | null = null;
   private onMoved: () => void;
   private canonicalVenues: Array<{ name: string; point: Point }> = [];
+  private pins: VenuePin[] = [];
+  private popups = new Map<string, string>();
+  private pinMarkers = new Map<string, { marker: Marker; look: string }>();
+  private selectedKey: string | null = null;
 
-  constructor(element: HTMLElement, onMoved: () => void) {
+  constructor(
+    element: HTMLElement, onMoved: () => void,
+    private readonly onGroupSelected: (group: PinGroup | null) => void,
+  ) {
     this.onMoved = onMoved;
     this.map = L.map(element, { scrollWheelZoom: false, zoomControl: true }).setView(MELBOURNE, 11);
     L.tileLayer(TILE_URL, {
@@ -45,6 +56,8 @@ export class SeeMap {
     this.knownLayer = L.layerGroup().addTo(this.map);
     this.layer = L.layerGroup().addTo(this.map);
     this.discoveryLayer = L.layerGroup().addTo(this.map);
+    this.map.on('zoomend', () => this.layoutPins());
+    this.map.on('click', () => this.clearSelection());
     this.map.on('moveend', () => {
       this.onMoved();
       window.dispatchEvent(new CustomEvent('hangabout:see-map-moved', {
@@ -60,6 +73,11 @@ export class SeeMap {
   ) {
     this.layer.clearLayers();
     this.knownLayer.clearLayers();
+    this.map.closePopup();
+    this.pins = [];
+    this.popups.clear();
+    this.pinMarkers.clear();
+    this.clearSelection();
     const venueById = new Map(allVenues.map(v => [v.id, v]));
     const venues = new Map<string, Venue>();
     const eventsByVenue = new Map<string, Event[]>();
@@ -86,10 +104,6 @@ export class SeeMap {
       const venueEvents = eventsByVenue.get(venue.id) ?? [];
       const count = venueEvents.length;
       const addressPin = venue.coordinatePrecision === 'address';
-      const marker = L.marker(point, {
-        icon: divIcon(String(count), addressPin ? 'venue-pin venue-pin--address' : 'venue-pin'),
-        title: venue.name,
-      }).addTo(this.layer);
       const listings = venueEvents.map(event => {
         const source = safeExternalUrl(event.sourceUrl);
         return [
@@ -102,14 +116,16 @@ export class SeeMap {
           '</li>',
         ].join('');
       }).join('');
-      marker.bindPopup([
+      this.popups.set(venue.id, [
         `<strong>${escapeHtml(venue.name)}</strong>`,
         `<span>${escapeHtml(venue.suburb)} · ${count} ${count === 1 ? 'show' : 'shows'}</span>`,
         addressPin ? '<small>Street address pin · location within the property may vary</small>' : '',
         `<ul class="popup-listings">${listings}</ul>`,
-      ].filter(Boolean).join('<br>'), { maxWidth: 330, minWidth: 240 });
+      ].filter(Boolean).join('<br>'));
+      this.pins.push({ venue, point, shows: count });
       points.push(point);
     }
+    this.layoutPins();
 
     for (const venue of directoryVenues) {
       const point = venuePoint(venue);
@@ -118,7 +134,7 @@ export class SeeMap {
       if (venues.has(venue.id) || !mappedVenuePoint(venue)) continue;
       const url = safeExternalUrl(venue.programmeUrl ?? venue.website);
       const addressPin = venue.coordinatePrecision === 'address';
-      L.circleMarker(point, { radius: 5, weight: 2, color: '#5f5d57', fillOpacity: .3, dashArray: addressPin ? '3 2' : undefined })
+      L.circleMarker(point, UNLISTED_PLACE)
         .addTo(this.layer)
         .bindPopup(`<strong>${escapeHtml(venue.name)}</strong><br>${escapeHtml(venue.suburb)}<br>` +
           (addressPin ? '<small>Street address pin</small><br>' : '') +
@@ -139,21 +155,82 @@ export class SeeMap {
     }
   }
 
+  /** Redraw only the pins whose grouping or label changed, so an open popup survives a zoom. */
+  private layoutPins() {
+    const groups = groupPins(
+      this.pins,
+      point => this.map.project(point),
+      (x, y) => {
+        const { lat, lng } = this.map.unproject([x, y]);
+        return [lat, lng];
+      },
+    );
+    const keys = new Set(groups.map(group => group.key));
+    for (const [key, { marker }] of this.pinMarkers) {
+      if (keys.has(key)) continue;
+      marker.remove();
+      this.layer.removeLayer(marker);
+      this.pinMarkers.delete(key);
+    }
+    if (this.selectedKey && !keys.has(this.selectedKey)) this.clearSelection();
+
+    for (const group of groups) {
+      const look = JSON.stringify([group.label, group.key === this.selectedKey]);
+      const existing = this.pinMarkers.get(group.key);
+      if (existing) {
+        existing.marker.setLatLng(group.point);
+        if (existing.look !== look) existing.marker.setIcon(pinIcon(group, group.key === this.selectedKey));
+        existing.look = look;
+        continue;
+      }
+      const only = group.pins.length === 1 ? group.pins[0] : undefined;
+      const marker = L.marker(group.point, {
+        icon: pinIcon(group, group.key === this.selectedKey),
+        title: only ? group.name : `${group.name}: ${group.pins.length} galleries, ${group.shows} shows`,
+      }).addTo(this.layer);
+      if (only) marker.bindPopup(this.popups.get(only.venue.id) ?? '', this.popupOptions()).on('click', () => this.clearSelection());
+      else marker.on('click', () => this.selectGroup(group));
+      this.pinMarkers.set(group.key, { marker, look });
+    }
+  }
+
+  /** Keep a popup inside a phone-width map and clear of the zoom buttons. */
+  private popupOptions(): L.PopupOptions {
+    const room = this.map.getSize().x - 110;
+    return { maxWidth: Math.max(200, Math.min(330, room)), minWidth: Math.max(200, Math.min(240, room)), autoPanPaddingTopLeft: [50, 10], autoPanPaddingBottomRight: [10, 10] };
+  }
+
+  private selectGroup(group: PinGroup) {
+    this.map.closePopup();
+    this.selectedKey = group.key;
+    this.layoutPins();
+    this.onGroupSelected(group);
+  }
+
+  clearSelection() {
+    if (!this.selectedKey) return;
+    this.selectedKey = null;
+    this.layoutPins();
+    this.onGroupSelected(null);
+  }
+
+  /** Move in on one gallery from a group and open its details, even if it shares a building. */
+  showVenue(venueId: string) {
+    const pin = this.pins.find(item => item.venue.id === venueId);
+    if (!pin) return;
+    this.map.setView(pin.point, Math.max(this.map.getZoom(), 17), { animate: false });
+    this.clearSelection();
+    const own = this.pinMarkers.get(venueId);
+    if (own) own.marker.openPopup();
+    else L.popup(this.popupOptions()).setLatLng(pin.point).setContent(this.popups.get(venueId) ?? '').openOn(this.map);
+  }
+
   private renderKnownPlaces(places: KnownArtPlace[], venues: ReadonlyMap<string, Venue>) {
     for (const place of places) {
       const point: Point = [place.lat, place.lng];
       if (this.matchesCanonicalNameOrPoint(place.name, point)) continue;
 
-      const marker = L.circleMarker(point, {
-        radius: 6,
-        color: '#5f5d57',
-        weight: 2,
-        fillColor: '#f2efe7',
-        fillOpacity: .92,
-        opacity: .95,
-        dashArray: '3 2',
-        className: 'known-place-marker',
-      }).addTo(this.knownLayer);
+      const marker = L.circleMarker(point, { ...UNLISTED_PLACE, className: 'known-place-marker' }).addTo(this.knownLayer);
 
       const programme = safeExternalUrl(venues.get(place.id)?.programmeUrl ?? '');
       const source = safeExternalUrl(place.sourceUrl);
@@ -170,17 +247,12 @@ export class SeeMap {
   setDiscoveries(places: DiscoveredPlace[]): number {
     this.discoveryLayer.clearLayers();
     const rendered = places.filter(place => !this.matchesCanonicalNameOrPoint(place.name, place.point));
-    const accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#b8ff2c';
 
     for (const place of rendered) {
-      const marker = L.circleMarker(place.point, {
-        radius: 8,
-        color: accent,
-        weight: 5,
-        fillColor: '#f2efe7',
-        fillOpacity: .18,
-        opacity: 1,
-        className: 'discovery-marker',
+      const marker = L.marker(place.point, {
+        icon: divIcon('?', 'discovery-marker'),
+        title: `${place.name}: unchecked`,
+        zIndexOffset: -1000,
       }).addTo(this.discoveryLayer);
 
       const website = safeExternalUrl(place.website);
@@ -364,6 +436,26 @@ export class MakeMap {
     const bounds = L.featureGroup(layers).getBounds();
     if (bounds.isValid()) this.map.fitBounds(bounds.pad(.15), { maxZoom: 12, animate: false });
   }
+}
+
+function pinIcon(group: PinGroup, selected: boolean) {
+  const state = selected ? ' is-selected' : '';
+  if (group.label) {
+    return L.divIcon({
+      className: '',
+      html: `<span class="venue-group${state}"><span>${escapeHtml(group.label.text)}</span><b>${group.shows}</b></span>`,
+      iconSize: [group.label.width, LABEL_HEIGHT],
+      iconAnchor: [group.label.anchorX, group.label.anchorY],
+    });
+  }
+  const kind = group.pins.length > 1 ? ' venue-pin--group'
+    : group.pins[0]?.venue.coordinatePrecision === 'address' ? ' venue-pin--address' : '';
+  return L.divIcon({
+    className: 'venue-pin-target',
+    html: `<span class="venue-pin${kind}${state}">${group.shows}</span>`,
+    iconSize: [40, 40],
+    iconAnchor: [20, 20],
+  });
 }
 
 function normaliseName(value: string): string {
