@@ -2017,7 +2017,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "Winner gets $80,000 plus a bronze maquette valued at $5,000; acquisitive. People's Choice $3,000, Children's Choice $500, Hangers' Choice $500 (non-acquisitive).",
+        "conditions": "Winner gets $80,000 plus a bronze maquette; acquisitive. The $40 fee is per entry and non-refundable.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -2041,7 +2041,7 @@
         "specialistCriteria": null,
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": "A titled landscape painting of Tasmania in any 2D medium, made in the last 12 months, never shown, max 190 x 190 cm framed. No AI. Photography and digital work without a painterly element excluded."
+        "criteria": "A titled landscape painting of Tasmania in any 2D medium, made in the last 12 months and never shown. No AI. Photography and digital work without a painterly element excluded."
       },
       "timing": {
         "observedStatus": "open",
@@ -2055,11 +2055,12 @@
         "recurrence": "annual",
         "rolling": false
       },
-      "summary": "Australia's richest landscape painting prize, for a painting of Tasmania. Finalists exhibit at Evandale in March 2027.",
-      "applicationRequirements": "Online entry only: form, $40 fee, one JPEG (max 5 MB), artist statement (max 200 words) and one-page CV.",
-      "selectionCriteria": "Finalists announced by 5 February 2027; winner announced 5 March 2027.",
+      "summary": "Major Australian landscape painting prize, for a painting of Tasmania. Finalists exhibit at Evandale.",
+      "applicationRequirements": "Online entry only: form, $40 fee, one JPEG, artist statement and one-page CV.",
+      "selectionCriteria": null,
       "restrictions": "Late or incomplete entries not accepted.",
       "uncertainties": null,
+      "evidenceHash": "4c10a20646737a15b8e5dea4f1b0f67e6861db871b8b56147d61d02d938bfd7c",
       "verificationStatus": "verified",
       "id": "glover-prize-2027",
       "sourceId": "glover-prize",
@@ -2068,15 +2069,18 @@
         {
           "sourceId": "glover-prize",
           "url": "https://www.johnglover.com.au/"
+        },
+        {
+          "sourceId": "glover-prize",
+          "url": "https://www.johnglover.com.au/conditions-of-entry/"
         }
       ],
       "verificationUrl": "https://www.johnglover.com.au/conditions-of-entry/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "34c8c1604587a84909e77a0a4de1a0e448d714913f1a00fedc41140235c07c16",
-      "contentHash": "90256881d868a5298588c0034e3e152fcd47ae3ee4f8b91ace965898a082cb47"
+      "contentHash": "ef00ce2b694232dd40c9819bcdd720add66985b2d7120d1bd7bec4e8354ae4f9"
     },
     {
       "roundKey": "2027",
@@ -2145,7 +2149,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "The funder describes previous award amounts. The amount for this cycle is unpublished.",
-      "evidenceHash": "4013931fead10aba2eade004c71fc669b1a4384a09ad349de053d5b4ade2b634",
+      "evidenceHash": "bfe37bee479e4abbcf99551779fc02522d9e62d9c26b688bd2a75b95f97b69c0",
       "supportingEvidenceUrl": "https://www.gottliebfoundation.org/isgrantfaq",
       "verificationStatus": "verified",
       "id": "gottlieb-individual-2027",
@@ -2159,10 +2163,10 @@
       ],
       "verificationUrl": "https://www.gottliebfoundation.org/individual-support-grant-1",
       "firstDiscoveredAt": "2026-11-24T14:10:26+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "contentHash": "cfa8e6fcd53e3200edbc2923ec8d31cdf018b6562189ee84036a5ea39d79e469"
+      "contentHash": "7b311dec84825b5b1bdb78cf5aba644c4233d40c15e2cc9cbcfc8b48ac7fc9eb"
     },
     {
       "roundKey": "rolling",
@@ -2432,7 +2436,7 @@
       "roundKey": "2027",
       "title": "Jackson's Art Prize 2027",
       "officialUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
-      "applicationUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
+      "applicationUrl": "https://jacksonsart.awardsplatform.com/",
       "categories": [
         "prize-award"
       ],
@@ -2451,7 +2455,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "First Prize GBP 6,000 plus GBP 2,000 in materials; 31 awards, mostly art-materials prizes, incl. Intaglio, Relief and Planographic print awards (GBP 750 each). Fee GBP 5 early bird to 10 Jan 2027, then GBP 6.50 per entry; five entries for the price of four.",
+        "conditions": "First Prize GBP 6,000 plus art materials; most other awards are art materials. Entry costs GBP 5 early bird to 10 Jan, then GBP 6.50 per entry; five entries for the price of four.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -2500,6 +2504,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Most prizes are art-materials vouchers rather than cash; shipping of finalist works from Australia not checked.",
+      "evidenceHash": "6768bc32bced48ada7bc99080cae3615c8f0fd48b45d917cac479388936f15a2",
       "verificationStatus": "verified",
       "id": "jacksons-art-prize-2027",
       "sourceId": "jacksons-art-prize",
@@ -2508,15 +2513,18 @@
         {
           "sourceId": "jacksons-art-prize",
           "url": "https://www.jacksonsart.com/"
+        },
+        {
+          "sourceId": "jacksons-art-prize",
+          "url": "https://www.jacksonsart.com/artprize/enter-2027/"
         }
       ],
       "verificationUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "7ed75a088a0e8379e9bd90da61f0fd930b34a82d2e3b04be8f1f4e988d5e96c7",
-      "contentHash": "6db21d3b0737165b8c6e5ea52d760a240305e8e5693773cae9d1010160d7a524"
+      "contentHash": "a9e8c16c76357a92537bcf912ba2b9481e12ad6f7c166ca1b55b1a76f88af33a"
     },
     {
       "roundKey": "2027-28",
@@ -3462,7 +3470,7 @@
       "selectionCriteria": "The panel considers professional exhibition and award history and places weight on the submitted images.",
       "restrictions": "Primary media are painting, sculpture and works on paper. Review the funder’s excluded practices and student rules.",
       "uncertainties": null,
-      "evidenceHash": "652597c289339dae2ad9f1ae4f2a7e289fce176d2805807a8683475513a28dda",
+      "evidenceHash": "a645d5b6940b08fc5379ae9464b40841fae147eb85e7a71e534a08359ad18c3d",
       "verificationStatus": "verified",
       "id": "pollock-krasner-rolling",
       "sourceId": "pollock-krasner",
@@ -3475,10 +3483,10 @@
       ],
       "verificationUrl": "https://www.pkf.org/how-to-apply/",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 35,
-      "contentHash": "dc0d1d68f8dc814abdf754800a452b97a0c9ecad728982b43d262bd9bf4d904c"
+      "contentHash": "1cc9521e3f2cff336ca9367f47906a85a1c6ef976dc876d03b9f6ab5dd072d05"
     },
     {
       "roundKey": "2027-round-4",
@@ -3763,7 +3771,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "Acquisitive: Professional $35,000, Emerging $7,500, Indigenous Emerging $7,500. People's Choice $2,000 plus art pack. Fee $50 Professional, $30 Emerging and Indigenous Emerging. $58,000 total.",
+        "conditions": "Three acquisitive category prizes, with $35,000 for the Professional Artist Prize. Entry costs $50 for Professional, $30 for Emerging and $30 for Indigenous Emerging artists.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -3792,7 +3800,7 @@
         "specialistCriteria": "For women artists.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": "One category, up to two works, all for sale. Max 20 kg and 2 x 2 m framed. Video up to 10 minutes as a link."
+        "criteria": "One category, up to two works, all for sale. Any medium within the size limits."
       },
       "timing": {
         "observedStatus": "open",
@@ -3807,10 +3815,11 @@
         "rolling": false
       },
       "summary": "Annual acquisitive prize for women artists in Australia, any medium including photography and print, with a $35,000 top prize.",
-      "applicationRequirements": "Create or use an artist profile, then enter online with up to three JPEGs (max 3 MB each) and pay the fee.",
+      "applicationRequirements": "Create or use an artist profile, then enter online with images, an artist statement and CV, and pay the fee.",
       "selectionCriteria": null,
       "restrictions": null,
-      "uncertainties": "Full terms PDF could not be read; eligibility taken from the entry details page.",
+      "uncertainties": "Emerging artists can ask for a fee waiver. Check the full terms before entering.",
+      "evidenceHash": "1adb855dde2cfa2a7bf8f6319afbe3a825c50bfc6b9cc77c9ffffbcd9686062b",
       "verificationStatus": "verified",
       "id": "ravenswood-australian-womens-art-prize-2027",
       "sourceId": "ravenswood-australian-womens-art-prize",
@@ -3819,15 +3828,18 @@
         {
           "sourceId": "ravenswood-australian-womens-art-prize",
           "url": "https://www.ravenswoodartprize.com.au/"
+        },
+        {
+          "sourceId": "ravenswood-australian-womens-art-prize",
+          "url": "https://www.ravenswoodartprize.com.au/entry-details/"
         }
       ],
       "verificationUrl": "https://www.ravenswoodartprize.com.au/entry-details/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "6fa49f14ea00efad9ec6fd11cc4c7505a073ee19993380f9d8b88f1d9d8a4344",
-      "contentHash": "829d63bdf55a1565dc5c01bfd547c126dad4885bb34412076354cc5f1395425a"
+      "contentHash": "eafe54a6d7aeaa26a58843354ece8ef871071e34dd0d4209fea5a63396b60c06"
     },
     {
       "roundKey": "2027-02",
@@ -3935,7 +3947,7 @@
         "coContribution": null,
         "travel": null,
         "accommodation": null,
-        "materials": "Equipment purchases up to $1,000 per item where buying is cheaper than hiring.",
+        "materials": null,
         "otherCosts": null,
         "conditions": null,
         "fullyFunded": null
@@ -3968,7 +3980,7 @@
         "specialistCriteria": "ABN registered in regional WA. Groups of 1-3 collaborators.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": null
+        "criteria": "For regionally based young artists and arts workers."
       },
       "timing": {
         "observedStatus": "forthcoming",
@@ -3987,6 +3999,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "No opening or closing times published.",
+      "evidenceHash": "f8ad60afe0cc74c241c213291acdd40ee9bac21fedcfc31e61afaa73d81a51e8",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-next-level-fellowships-2027",
       "sourceId": "regional-arts-wa",
@@ -3995,15 +4008,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/nlg/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "4ba12a026f2b8d22b736b82b6ce1829a7a8d3eb648f683fb3f2964e7099ac31c",
-      "contentHash": "47705a93abd358433653099ca4acaecf85d9962d2d2bd9d00505474fce7ca3dd"
+      "contentHash": "7ea1e3533770ce05a2c6001cf69a1bc34a0348a6a8ed183c3fcec4fcb44a49bd"
     },
     {
       "roundKey": "2027-round-1",
@@ -4070,10 +4086,11 @@
         "rolling": false
       },
       "summary": "Federal Regional Arts Fund grants of up to $30,000 for arts projects benefitting regional or remote WA artists and communities.",
-      "applicationRequirements": "Talk to the Project Officer first; drafts reviewed if sent by 1 March 2027; apply via the Regional Arts Australia SmartyGrants portal.",
+      "applicationRequirements": "Talk to the Project Officer first, then apply through the Regional Arts Fund SmartyGrants portal.",
       "selectionCriteria": null,
       "restrictions": null,
-      "uncertainties": "Closing time not published.",
+      "uncertainties": "Closing time not published. The page links to a general grants portal until a round-specific link appears.",
+      "evidenceHash": "c1bb2544daf7331445fe92901861539ffca33728a1bf545fa645e54cdf3d2aa4",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-raf-project-grants-2027",
       "sourceId": "regional-arts-wa",
@@ -4082,15 +4099,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/raf-project-grants/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "35aac2c312790b7acb4f166756ba1031dab188a2cb7b102800bb1bedc55dbb0b",
-      "contentHash": "2775dbdd30fd28b0134fe6f1bd8560278e88e416b4b9bba90942dd5fc5045d09"
+      "contentHash": "24fa91469c0ef604bc1e34359ce8ef227fd4193ea9addd4aa9735e6922933a73"
     },
     {
       "roundKey": "2027-02",
@@ -4143,7 +4163,7 @@
         "specialistCriteria": "Active ABN registered to your name and location.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": null
+        "criteria": "For regional WA artists, groups, incorporated not-for-profits and local governments."
       },
       "timing": {
         "observedStatus": "forthcoming",
@@ -4157,11 +4177,12 @@
         "recurrence": "Monthly rounds February to November",
         "rolling": false
       },
-      "summary": "Small grants for regional WA artists for professional development, small projects and urgent opportunities; monthly rounds from February 2027.",
+      "summary": "Small grants for regional WA artists for professional development, small projects and urgent opportunities.",
       "applicationRequirements": "Read guidelines, contact the Investment team, then apply via the Apply Now link while the round is open.",
       "selectionCriteria": null,
       "restrictions": null,
-      "uncertainties": "Only the February 2027 round dates are published; later 2027 months and exact times not yet listed.",
+      "uncertainties": "Exact opening and closing times are not published.",
+      "evidenceHash": "d7fcba834b04f28fae9ec54daa5987a8791e1495d719424eef95ee198b552667",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-raf-quick-response-2027-02",
       "sourceId": "regional-arts-wa",
@@ -4170,15 +4191,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/quick-response-grant/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "4676bd0e93d1bad0174ecbfa5a86e597619fd830720cd76626ae1f62359550d4",
-      "contentHash": "cfcdb76b824323caa8bf0cbd2f0baa3ea1e6c6b12795cc419ca55b6911e59846"
+      "contentHash": "81af9039cac3383087850bc97dd3ff00836cfec44daf1efd1c7d2e7cdf026bd7"
     },
     {
       "roundKey": "2028",
@@ -4877,7 +4901,7 @@
     {
       "roundKey": "2027",
       "title": "Telstra National Aboriginal and Torres Strait Islander Art Awards 2027",
-      "officialUrl": "https://www.magnt.net.au/natsiaa",
+      "officialUrl": "https://www.magnt.net.au/telstra-natsiaa-entries",
       "applicationUrl": "https://magnt.smartygrants.com.au/2027TelstraNATSIAA",
       "categories": [
         "prize-award"
@@ -4897,7 +4921,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "Telstra Art Award $100,000; six category awards of $15,000 (General Painting, Bark Painting, Work on Paper, 3D, Multimedia, Emerging Artist). $190,000 total.",
+        "conditions": "Telstra Art Award $100,000; category awards of $15,000 each.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -4921,17 +4945,18 @@
         "residency": null,
         "age": null,
         "applicantTypes": [
-          "individual"
+          "individual",
+          "group"
         ],
         "qualifications": null,
         "specialistCriteria": "Aboriginal and/or Torres Strait Islander artists only, individuals or collectives.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": "Up to two entries (one individual, one collaborative). Works made within 12 months of closing, not shown publicly before, max 300 cm each way."
+        "criteria": "One individual work, one collaborative work, or both. Works must be made within 12 months of closing."
       },
       "timing": {
         "observedStatus": "open",
-        "openingDate": "2026-08-10",
+        "openingDate": null,
         "opensAt": null,
         "closingDate": "2027-02-22",
         "closesAt": null,
@@ -4945,7 +4970,8 @@
       "applicationRequirements": "Apply through the SmartyGrants portal.",
       "selectionCriteria": null,
       "restrictions": "Panel members and Telstra and MAGNT staff and their relatives cannot enter.",
-      "uncertainties": "Page gives midnight ACST 22 February 2027 in one place and 23 February in another, so no exact cutoff is set here.",
+      "uncertainties": "Entries close at midnight Darwin time without saying which end of the day. The page also gives 23 February 2027; the earlier date is used here.",
+      "evidenceHash": "3f78e47ee9ce94319f338756898624f2007929a3d569e89652fb2a1f7fc3fe34",
       "verificationStatus": "verified",
       "id": "telstra-natsiaa-2027",
       "sourceId": "telstra-natsiaa",
@@ -4954,15 +4980,18 @@
         {
           "sourceId": "telstra-natsiaa",
           "url": "https://www.magnt.net.au/"
+        },
+        {
+          "sourceId": "telstra-natsiaa",
+          "url": "https://www.magnt.net.au/telstra-natsiaa-entries"
         }
       ],
-      "verificationUrl": "https://www.magnt.net.au/natsiaa",
+      "verificationUrl": "https://www.magnt.net.au/telstra-natsiaa-entries",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "50cc68e9fd8f9e4badfe47757e66e0819844c64d2b2d400539fbbaf7e06ef6c4",
-      "contentHash": "812e28ec5f2e84375d3c2754172cf5abeae1795303aa5d11ebd647277acbad98"
+      "contentHash": "354d447d9e741ccd3556fa655959f3b5fd225dea313c6ce963ea482d216dfa70"
     },
     {
       "roundKey": "2027",
@@ -5497,7 +5526,7 @@
     {
       "roundKey": "2027",
       "title": "Wyndham Art Prize 2027",
-      "officialUrl": "https://www.wyndham.vic.gov.au/node/16800",
+      "officialUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
       "applicationUrl": "https://events.humanitix.com/2027-wyndham-art-prize-entry",
       "categories": [
         "prize-award",
@@ -5518,7 +5547,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "First $15,000, second $10,000, third $8,000, People's Choice $2,500 (non-acquisitive). Local Emerging Artist Prize $5,000 is acquisitive and only for Wyndham residents. Total pool $40,500.",
+        "conditions": "First prize $15,000, with further prizes including one for emerging Wyndham artists. The $45 fee is non-refundable.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -5549,7 +5578,7 @@
         "specialistCriteria": null,
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": "Up to two works, each no larger than 1.5 m x 1 m and 10 kg. 2026 winners can enter but cannot win."
+        "criteria": "Up to two works within the published size and weight limits. Previous-year winners can enter but cannot win."
       },
       "timing": {
         "observedStatus": "open",
@@ -5563,11 +5592,12 @@
         "recurrence": "annual",
         "rolling": false
       },
-      "summary": "National open-media art prize run by Wyndham Art Gallery in Werribee, with a $15,000 first prize and an exhibition from 7 May to 18 July 2027.",
+      "summary": "National open-media art prize run by Wyndham Art Gallery in Werribee, with a $15,000 first prize and a finalists' exhibition.",
       "applicationRequirements": "Pay the $45 fee and submit entry details through the Humanitix entry page. Video works need a URL.",
-      "selectionCriteria": "Judged; People's Choice decided by public vote.",
+      "selectionCriteria": null,
       "restrictions": "Council staff, Councillors, judges and their families cannot enter.",
-      "uncertainties": "Humanitix listing shows a conflicting midnight time; the council page says 4pm.",
+      "uncertainties": "Humanitix has shown a conflicting closing time; the council page's time is used here.",
+      "evidenceHash": "231390e16df99464bebd511935f39691c07b79be8db6ebb9aa690c0fac617ad3",
       "verificationStatus": "verified",
       "id": "wyndham-art-prize-2027",
       "sourceId": "wyndham-art-prize",
@@ -5576,15 +5606,18 @@
         {
           "sourceId": "wyndham-art-prize",
           "url": "https://www.wyndham.vic.gov.au/"
+        },
+        {
+          "sourceId": "wyndham-art-prize",
+          "url": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize"
         }
       ],
-      "verificationUrl": "https://www.wyndham.vic.gov.au/node/16800",
+      "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-24T23:15:50+00:00",
+      "lastVerifiedAt": "2026-12-24T23:15:50+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "7a5ee3330ea9c47373a24e2455a45b01d90d8334792e92706b13de4e6d9ee06c",
-      "contentHash": "0d72de5e4519388fca3a44d681b74a4189c199e932976265f62de901f2a7886e"
+      "contentHash": "c96a2de4e93e2d86ea50465702b2c3690b12382fc59903e54bc37b087d3202f0"
     },
     {
       "roundKey": "2027",
