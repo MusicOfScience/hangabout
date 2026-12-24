@@ -47,7 +47,7 @@ test('filters combine using published currency, eligibility and fee evidence', a
   await expect(results.getByRole('article')).toHaveCount(1);
   await expect(results).toContainText(/USD\s*50,000/);
   await expect(results).toContainText('Application fee');
-  await expect(results).toContainText('Not published');
+  await expect(results).toContainText('No fee mentioned');
   await page.getByText('More filters', { exact: true }).click();
   await page.getByLabel('Minimum advertised funding').fill('40000');
   await expect(results.getByRole('article')).toHaveCount(0);
@@ -55,8 +55,9 @@ test('filters combine using published currency, eligibility and fee evidence', a
   await page.getByRole('combobox', { name: 'Artistic discipline', exact: true }).selectOption('printmaking');
   await page.getByRole('combobox', { name: 'Career stage', exact: true }).selectOption('established');
   await expect(results.getByRole('article')).toHaveCount(1);
-  await page.getByLabel('Free to apply').check();
-  await expect(results.getByRole('article')).toHaveCount(0);
+  // An unstated fee stays in the results and is labelled, so grants are not hidden.
+  await page.getByLabel('Free, or no fee mentioned').check();
+  await expect(results.getByRole('article')).toHaveCount(1);
   await page.getByRole('button', { name: 'Clear filters' }).click();
   await page.getByRole('combobox', { name: 'Municipality', exact: true }).selectOption('Wyndham');
   await page.getByLabel('Deadline by').fill('2026-11-27');
@@ -119,7 +120,7 @@ test('a prize shows its entry fee, local deadline and official terms', async ({ 
   await detail.getByText('Funding conditions and support', { exact: true }).click();
   await expect(detail).toContainText('The winner must obtain independent legal advice at their own expense.');
   await page.getByText('More filters', { exact: true }).click();
-  await page.getByLabel('Free to apply').check();
+  await page.getByLabel('Free, or no fee mentioned').check();
   await expect(results.getByRole('article')).toHaveCount(0);
 });
 
@@ -155,7 +156,7 @@ test('residencies keep free applications separate from participation costs', asy
   await expect(results.getByRole('article')).toHaveCount(2);
   await expect(results.getByRole('article', { name: /Down the Lane/ })).toContainText('20 Dec 2026 · time not published');
   await page.getByText('More filters', { exact: true }).click();
-  await page.getByLabel('Free to apply').check();
+  await page.getByLabel('Free, or no fee mentioned').check();
   await expect(results.getByRole('article')).toHaveCount(1);
   await expect(results).toContainText('Participation fee');
   await expect(results).toContainText(/AUD\s*470/);
@@ -166,4 +167,27 @@ test('residencies keep free applications separate from participation costs', asy
   await expect(detail.getByRole('link', { name: 'Apply with the funder' })).toBeHidden();
   await detail.getByText('Funding conditions and support', { exact: true }).click();
   await expect(detail.getByText(/refundable AUD 160/)).toBeVisible();
+});
+
+test('grants, competitions and residencies can be shown separately', async ({ page }) => {
+  await page.goto('/?mode=opportunities');
+  const results = page.locator('#opportunityResults');
+  const count = page.locator('#opportunityCount');
+  const kinds = page.getByRole('group', { name: 'Show' });
+  await expect(kinds.getByRole('radio', { name: 'All' })).toBeChecked();
+  await kinds.getByRole('radio', { name: 'Competitions' }).check();
+  await expect(count).toHaveText('1 competition');
+  await expect(results).toContainText('Ramsay Art Prize 2027');
+  await expect(results).toContainText('Entry fee');
+  await kinds.getByRole('radio', { name: 'Residencies' }).check();
+  await expect(count).toHaveText('1 residency');
+  await expect(results).toContainText('Down the Lane');
+  await kinds.getByRole('radio', { name: 'Grants & funding' }).check();
+  await expect(results).toContainText('Pollock-Krasner');
+  await expect(results).not.toContainText('Ramsay');
+  await page.getByRole('button', { name: 'Clear filters' }).click();
+  await expect(kinds.getByRole('radio', { name: 'All' })).toBeChecked();
+  await page.getByRole('searchbox', { name: 'Search opportunities' }).fill('competition');
+  await expect(count).toHaveText('1 opportunity');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });

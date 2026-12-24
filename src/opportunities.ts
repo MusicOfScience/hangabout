@@ -12,12 +12,18 @@ export const categories = {
   'studio-workspace': 'Studio and workspace funding',
   commission: 'Commissions',
   'exhibition-opportunity': 'Exhibition opportunities',
-  'prize-award': 'Artist prizes and awards',
+  'prize-award': 'Competitions, prizes and awards',
   'cultural-exchange': 'International cultural exchange',
   'travel-mobility': 'Travel and mobility funding',
   'research-experimental': 'Research and experimental practice funding',
   'emergency-assistance': 'Emergency assistance',
   'disability-specific': 'Accessible and disability-specific funding',
+} as const;
+
+export const kinds = {
+  grant: { label: 'Grants & funding', one: 'grant or funding listing', many: 'grants and funding listings' },
+  competition: { label: 'Competitions', one: 'competition', many: 'competitions' },
+  residency: { label: 'Residencies', one: 'residency', many: 'residencies' },
 } as const;
 
 export const verificationLabels = {
@@ -125,6 +131,13 @@ export interface Opportunity {
 export const opportunities = catalogue.opportunities as Opportunity[];
 const day = 86_400_000;
 
+// Each listing has one kind. Funding programmes can cover residency costs without being residencies.
+export function kindOf({ categories }: Opportunity): keyof typeof kinds {
+  if (categories.includes('prize-award')) return 'competition';
+  const funds = categories.includes('artist-grant') || categories.includes('professional-development');
+  return categories.includes('residency') && !funds ? 'residency' : 'grant';
+}
+
 export function verificationOf(record: Opportunity, now: Date): Verification {
   if (!['verified', 'partially-verified'].includes(record.verificationStatus)) return record.verificationStatus;
   return now.getTime() - Date.parse(record.lastVerifiedAt) >= record.staleAfterDays * day
@@ -192,10 +205,11 @@ export function fundingLabel({ minimum, maximum, currency, type }: Opportunity['
 }
 
 export function feeLabel(fee: Fee | null): string {
-  return fee ? (fee.amount === 0 ? 'Free' : money(fee.amount, fee.currency)) : unknown;
+  return fee ? (fee.amount === 0 ? 'Free' : money(fee.amount, fee.currency)) : 'No fee mentioned';
 }
 
 export interface OpportunityFilters {
+  kind: string;
   status: string;
   region: string;
   municipality: string;
@@ -205,7 +219,7 @@ export interface OpportunityFilters {
   fundingAmount: number;
   fundingCurrency: string;
   deadline: string;
-  free: boolean;
+  noFee: boolean;
   fullyFunded: boolean;
   accessible: boolean;
   verification: string;
@@ -217,6 +231,7 @@ export function matchesOpportunity(record: Opportunity, filters: OpportunityFilt
   const eligibility = record.eligibility;
   const funding = record.funding;
   const status = lifecycleOf(record, now);
+  if (filters.kind && kindOf(record) !== filters.kind) return false;
   if (filters.status === 'active' && !['open', 'closing-soon', 'forthcoming'].includes(status)) return false;
   if (filters.status === 'open' && !['open', 'closing-soon'].includes(status)) return false;
   if (!['active', 'open', 'all'].includes(filters.status) && status !== filters.status) return false;
@@ -232,7 +247,7 @@ export function matchesOpportunity(record: Opportunity, filters: OpportunityFilt
   if (filters.fundingAmount > 0 && (funding.currency !== filters.fundingCurrency
     || (funding.maximum ?? funding.minimum ?? -1) < filters.fundingAmount)) return false;
   if (filters.deadline && (!record.timing.closingDate || record.timing.closingDate > filters.deadline)) return false;
-  if (filters.free && funding.applicationFee?.amount !== 0) return false;
+  if (filters.noFee && (funding.applicationFee?.amount ?? 0) > 0) return false;
   if (filters.fullyFunded && funding.fullyFunded !== true) return false;
   if (filters.accessible && !eligibility.accessibility && eligibility.disabilitySpecific !== true
       && !record.categories.includes('disability-specific')) return false;

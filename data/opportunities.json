@@ -178,6 +178,87 @@
       "contentHash": "6b9d6e5d3b035c7a1b088b3d1dc5b9e17bb60265be946bb82d2aa562e4eedb5f"
     },
     {
+      "roundKey": "2027",
+      "applicationRequirements": "Complete the form on the page and upload one high-resolution artwork file (up to 100 MB) with an artwork description.",
+      "selectionCriteria": null,
+      "restrictions": "Artwork made wholly or substantially with AI tools is not eligible. AIATSIS employees involved in selection cannot apply.",
+      "uncertainties": "The page does not mention an entry fee or a citizenship or residency rule.",
+      "verificationStatus": "verified",
+      "title": "International Women's Day 2027 Poster · call for artwork",
+      "categories": [
+        "prize-award"
+      ],
+      "officialUrl": "https://aiatsis.gov.au/whats-new/news/call-artwork-international-womens-day-2027-poster",
+      "applicationUrl": "https://aiatsis.gov.au/whats-new/news/call-artwork-international-womens-day-2027-poster",
+      "summary": "A call for Aboriginal and Torres Strait Islander women to create the AIATSIS International Women's Day 2027 poster, with a $5,000 award.",
+      "funding": {
+        "minimum": 5000,
+        "maximum": 5000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "$5,000 award for the selected artwork. The artist keeps copyright and gives AIATSIS a non-exclusive, royalty-free licence to use it for the poster and promotion.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": null,
+        "careerStages": null,
+        "citizenship": null,
+        "residency": null,
+        "age": "18+",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": "Applicants must identify as Aboriginal and/or Torres Strait Islander, and as a woman.",
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Portrait artwork suited to an A1 poster, at least 7016 by 9933 pixels and 300 dpi. The theme is Progress Parity."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-12-16",
+        "opensAt": null,
+        "closingDate": "2027-01-21",
+        "closesAt": "2027-01-21T23:59:00+11:00",
+        "deadlineTimezone": "Australia/Sydney",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "evidenceHash": "ea683b1b629b310049bf2869458a6f40662d1d8f0bfe788d99b4f6648e396d3f",
+      "id": "aiatsis-iwd-poster-2027",
+      "sourceId": "aiatsis",
+      "organisation": "Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS)",
+      "discoverySources": [
+        {
+          "sourceId": "aiatsis",
+          "url": "https://aiatsis.gov.au/"
+        }
+      ],
+      "verificationUrl": "https://aiatsis.gov.au/whats-new/news/call-artwork-international-womens-day-2027-poster",
+      "firstDiscoveredAt": "2026-12-24T21:49:56+00:00",
+      "lastCheckedAt": "2026-12-24T21:49:56+00:00",
+      "lastVerifiedAt": "2026-12-24T21:49:56+00:00",
+      "staleAfterDays": 28,
+      "contentHash": "4736a44640475ee89727da2477163004d328d61d5f8a2a64fd3d496e101984da"
+    },
+    {
       "id": "arts-house-warehouse-2027-28",
       "roundKey": "2027-28",
       "sourceId": "arts-house-warehouse",
@@ -1050,6 +1131,90 @@
       "staleAfterDays": 28,
       "evidenceHash": "48efa67ca03fbec860faad50d19d169cd9ff833e0bd219436acbc5c361b97247",
       "contentHash": "65aa72e9de20a7645564a566e531446bbe4f1f978e437fa8a9ca5d3668f4832e"
+    },
+    {
+      "roundKey": "2027",
+      "applicationRequirements": "The 2026 round asked for a project description, one-page CV, work samples, and contracts or letters of interest from Australian publishers, presenters or galleries.",
+      "selectionCriteria": null,
+      "restrictions": "One application per round. Overdue Cultural Fund grants must be acquitted first.",
+      "uncertainties": "The 2027 opening date, exact closing date, amount and eligibility are awaiting publication. Details here come from the 2026 round.",
+      "verificationStatus": "partially-verified",
+      "title": "Create Grants · 2027 round",
+      "categories": [
+        "artist-grant"
+      ],
+      "officialUrl": "https://www.copyright.com.au/culturalfund/individual-grants/create-grants/",
+      "applicationUrl": null,
+      "summary": "Grants for visual artists and writers to create new work. The funder expects the 2027 round to close in early March 2027, with the exact date to be confirmed.",
+      "funding": {
+        "minimum": null,
+        "maximum": 20000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": null,
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": null,
+        "conditions": "$20,000 per grant in the 2026 round. The funder says eligibility may change for 2027.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia-wide",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "visual-arts",
+          "writing"
+        ],
+        "careerStages": null,
+        "citizenship": "Australian citizens or permanent residents",
+        "residency": null,
+        "age": null,
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "Visual artists needed three solo exhibitions in Australia in the 2026 round."
+      },
+      "timing": {
+        "observedStatus": "forthcoming",
+        "openingDate": null,
+        "opensAt": null,
+        "closingDate": null,
+        "closesAt": null,
+        "deadlineTimezone": null,
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "evidenceHash": "4125173b4d43c996d8b5d4ddb4569c359d20c248268011616857d4595ab3f34d",
+      "id": "copyright-agency-create-grants-2027",
+      "sourceId": "copyright-agency",
+      "organisation": "Copyright Agency Cultural Fund",
+      "discoverySources": [
+        {
+          "sourceId": "copyright-agency",
+          "url": "https://www.copyright.com.au/culturalfund/"
+        }
+      ],
+      "verificationUrl": "https://www.copyright.com.au/culturalfund/individual-grants/create-grants/",
+      "firstDiscoveredAt": "2026-12-24T21:49:56+00:00",
+      "lastCheckedAt": "2026-12-24T21:49:56+00:00",
+      "lastVerifiedAt": "2026-12-24T21:49:56+00:00",
+      "staleAfterDays": 28,
+      "contentHash": "abe305e885ed364d1149561299e121cb5c51a197cabc455e6052499495d030f5"
     },
     {
       "roundKey": "2027-round-1",
@@ -5137,6 +5302,94 @@
       "staleAfterDays": 28,
       "evidenceHash": "e21d43e558646b0e7a51f5f4e8121771d5187819c6a72d2eeb2e3f52528bebf1",
       "contentHash": "f06066280e2aeecae1c7174be9ef010aa0603acf1df5b9d46159248d1f0e76e9"
+    },
+    {
+      "roundKey": "2027",
+      "applicationRequirements": "Enter online with up to three JPEG images, a 100-word biography, a 100-word artist statement and up to 150 words about the work.",
+      "selectionCriteria": "Selected artists are notified by 3 March 2027. Winners are announced on 29 April 2027.",
+      "restrictions": "Emailed entries are not accepted.",
+      "uncertainties": null,
+      "verificationStatus": "verified",
+      "title": "Walyalup Fremantle Arts Centre Print Award 2027",
+      "categories": [
+        "prize-award",
+        "exhibition-opportunity"
+      ],
+      "officialUrl": "https://wfac.org.au/whats-on/post/wfac-print-award-2027-call-for-entries/",
+      "applicationUrl": "https://wfac.org.au/print-awards/",
+      "supportingEvidenceUrl": "https://wfac.org.au/wp-content/uploads/2026/10/WFACPA27_Terms-and-Conditions_Final.pdf",
+      "summary": "The 48th Print Award, open to artists across Australia working in any printing process. Finalists exhibit in Fremantle from 1 May to 1 August 2027.",
+      "funding": {
+        "minimum": 5000,
+        "maximum": 20000,
+        "currency": "AUD",
+        "type": "direct",
+        "applicationFee": {
+          "amount": 50,
+          "currency": "AUD"
+        },
+        "participationFee": null,
+        "coContribution": null,
+        "travel": null,
+        "accommodation": null,
+        "materials": null,
+        "otherCosts": "Selected artists pay freight to the arts centre.",
+        "conditions": "$30,000 prize pool: $20,000 acquisitive Print Award, $5,000 First Nations Print Award and $5,000 Young Emerging Print Prize. The entry fee is non-refundable. Exhibited work must be available for sale, with 35% commission plus GST on sales.",
+        "fullyFunded": null
+      },
+      "eligibility": {
+        "scope": "national",
+        "geography": "Australia",
+        "geographicConfidence": "confirmed",
+        "countries": [
+          "AU"
+        ],
+        "states": null,
+        "municipalities": null,
+        "disciplines": [
+          "printmaking"
+        ],
+        "careerStages": null,
+        "citizenship": null,
+        "residency": "Living and working in Australia",
+        "age": "16 or older as at 1 January 2025",
+        "applicantTypes": [
+          "individual"
+        ],
+        "qualifications": null,
+        "specialistCriteria": null,
+        "accessibility": null,
+        "disabilitySpecific": null,
+        "criteria": "One artwork per person, made using any printing process no earlier than 1 January 2025. A multi-part work counts as one."
+      },
+      "timing": {
+        "observedStatus": "open",
+        "openingDate": "2026-10-15",
+        "opensAt": null,
+        "closingDate": "2027-01-11",
+        "closesAt": "2027-01-11T17:00:00+08:00",
+        "deadlineTimezone": "Australia/Perth",
+        "commencementDate": null,
+        "duration": null,
+        "recurrence": null,
+        "rolling": false
+      },
+      "evidenceHash": "0709c842fc065c781b71764385dfb6d59d4f1c278f58c4876233c973741c92bc",
+      "id": "wfac-print-award-2027",
+      "sourceId": "wfac-print-award",
+      "organisation": "Walyalup Fremantle Arts Centre",
+      "discoverySources": [
+        {
+          "sourceId": "wfac-print-award",
+          "url": "https://wfac.org.au/"
+        }
+      ],
+      "verificationUrl": "https://wfac.org.au/whats-on/post/wfac-print-award-2027-call-for-entries/",
+      "firstDiscoveredAt": "2026-12-24T21:49:56+00:00",
+      "lastCheckedAt": "2026-12-24T21:49:56+00:00",
+      "lastVerifiedAt": "2026-12-24T21:49:56+00:00",
+      "staleAfterDays": 28,
+      "contentHash": "1f1586cd9b788409c00c3e79cfa254bf8afbd29580a28bb868923769f56ec39e"
     },
     {
       "roundKey": "2026-27",
