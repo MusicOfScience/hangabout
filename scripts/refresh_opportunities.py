@@ -45,6 +45,7 @@ REVIEWABLE_FIELDS = {
     *(f"eligibility.{field}" for field in ("geography", "criteria", "citizenship", "residency", "age", "qualifications",
                                            "specialistCriteria", "accessibility")),
 }
+SITE_TIMEZONE = ZoneInfo("Australia/Melbourne")
 
 
 def read_json(path):
@@ -404,6 +405,27 @@ def observe_directory(source, fetch):
         raise QuarantineError(f"{url}: {error}") from error
 
 
+def shows_unknown_from(record):
+    """When the site starts showing this listing as status unknown because its last check is too old.
+
+    Mirrors verificationOf and lifecycleOf in src/opportunities.ts: a listing is stale once
+    lastVerifiedAt + staleAfterDays has passed. A listing that is closed or suspended, or closes
+    before that moment, shows as closed instead, so it has no deadline here.
+    """
+    if record["verificationStatus"] not in {"verified", "partially-verified"}:
+        return None
+    timing = record["timing"]
+    if timing["observedStatus"] in {"closed", "suspended"}:
+        return None
+    stale = timestamp(record["lastVerifiedAt"]) + timedelta(days=record["staleAfterDays"])
+    if timing.get("closesAt"):
+        return None if timestamp(timing["closesAt"]) <= stale else stale
+    if timing.get("closingDate") and timing.get("deadlineTimezone"):
+        if stale.astimezone(ZoneInfo(timing["deadlineTimezone"])).date().isoformat() > timing["closingDate"]:
+            return None
+    return stale
+
+
 def merge_observations(records, observations, source, sources, aliases, now):
     checked = now.isoformat(timespec="seconds")
     proposed = records.copy()
@@ -445,6 +467,10 @@ def merge_observations(records, observations, source, sources, aliases, now):
         proposed[key] = record
         kind = ("new" if not prior else "verified-again" if prior["contentHash"] == content_hash else "changed")
         change = {"id": record["id"], "change": kind, "url": record["officialUrl"]}
+        # Until this proposal merges, the site keeps the check date on main.
+        unknown_from = shows_unknown_from(prior) if prior else None
+        if unknown_from:
+            change["mainShowsUnknownFrom"] = unknown_from.isoformat(timespec="seconds")
         if to_check:
             change["reviewedTextToCheck"] = to_check
         changes.append(change)
@@ -520,8 +546,41 @@ def code_span(text):
     return f"`` {text[:400] + '…' if len(text) > 400 else text} ``"
 
 
-def pr_body(report, run_url):
-    lines = ["Review the changes against the official funder links before merging.", "",
+def melbourne_time(moment):
+    local = moment.astimezone(SITE_TIMEZONE)
+    clock = f"{local.hour % 12 or 12}:{local.minute:02d} {'am' if local.hour < 12 else 'pm'}"
+    return f"{clock}, {local:%A} {local.day} {local:%B %Y}"
+
+
+def merge_by(report, now):
+    """The merge-by line: when the first listing in this proposal would show as status unknown on the site."""
+    deadlines = sorted((timestamp(change["mainShowsUnknownFrom"]), change["id"])
+                       for change in report["changes"] if change.get("mainShowsUnknownFrom"))
+    if not deadlines:
+        return ["**No merge-by date.** No listing in this proposal goes stale on the site while it waits."]
+    first = deadlines[0][0]
+    first_day = first.astimezone(SITE_TIMEZONE).date()
+    earliest = [record_id for moment, record_id in deadlines if moment.astimezone(SITE_TIMEZONE).date() == first_day]
+    count = len(deadlines)
+    listings = f"{count} listing{'s' * (count != 1)}"
+    if first <= now:
+        headline = (f"**Merge now.** Since {melbourne_time(first)} (Melbourne time), listings in this proposal "
+                    "have shown as status unknown on the site.")
+    else:
+        headline = (f"**Merge by {melbourne_time(first)} (Melbourne time).** After that, listings in this proposal "
+                    "start showing as status unknown on the site.")
+    return [headline, "",
+            f"First to go stale: {', '.join(f'`{record_id}`' for record_id in earliest)}. "
+            f"This proposal renews the check date on {listings} that would otherwise go stale. "
+            "The date is the earliest last check on main plus that listing's `staleAfterDays`, the site's "
+            "freshness rule, leaving out listings that close first. A newer daily proposal replaces this one "
+            "with its own date."]
+
+
+def pr_body(report, run_url, now=None):
+    now = now or datetime.now(timezone.utc)
+    lines = [*merge_by(report, now), "",
+             "Review the changes against the official funder links before merging.", "",
              f"[Source observations and data patch]({run_url})"]
     flagged = [change for change in report["changes"] if change.get("reviewedTextToCheck")]
     if flagged:
