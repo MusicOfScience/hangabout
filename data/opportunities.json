@@ -2241,7 +2241,17 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "34c8c1604587a84909e77a0a4de1a0e448d714913f1a00fedc41140235c07c16",
-      "contentHash": "90256881d868a5298588c0034e3e152fcd47ae3ee4f8b91ace965898a082cb47"
+      "contentHash": "90256881d868a5298588c0034e3e152fcd47ae3ee4f8b91ace965898a082cb47",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "applicationRequirements": "0dec52caffa9a1e3408b4eaffae4430cdf7dccd0eecb21e52e34f66492cf7928",
+          "eligibility.criteria": "b49043ba17d39b3ce7493f262c82e05df79d92705c975be7fd7d8022b8d30686",
+          "funding.conditions": "ceb6910680f56af1f2e7f07dba08a9ec62c2e338fe9399b6e3f0dbd54e552ffd",
+          "selectionCriteria": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "summary": "6fbf605716e8548fc58c3c0fd023159dc88e40e7f510c50c12b99ea2f078700a"
+        }
+      }
     },
     {
       "roundKey": "2027",
@@ -2681,7 +2691,13 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "7ed75a088a0e8379e9bd90da61f0fd930b34a82d2e3b04be8f1f4e988d5e96c7",
-      "contentHash": "6db21d3b0737165b8c6e5ea52d760a240305e8e5693773cae9d1010160d7a524"
+      "contentHash": "6db21d3b0737165b8c6e5ea52d760a240305e8e5693773cae9d1010160d7a524",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "funding.conditions": "efa31ba5c93536496e2ef9d833b7097e67ff625f905265369ddd41a55f9f4064"
+        }
+      }
     },
     {
       "roundKey": "2027-28",
@@ -3992,7 +4008,16 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "6fa49f14ea00efad9ec6fd11cc4c7505a073ee19993380f9d8b88f1d9d8a4344",
-      "contentHash": "829d63bdf55a1565dc5c01bfd547c126dad4885bb34412076354cc5f1395425a"
+      "contentHash": "829d63bdf55a1565dc5c01bfd547c126dad4885bb34412076354cc5f1395425a",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "applicationRequirements": "74b5a5d1aa4c4dd4454140cb1da4af29bf6383a08959fd285005594ac8f0aecb",
+          "eligibility.criteria": "f0b98f433b6035649b8504784eeb16df0d4563a6a5fd3ebe6d96ad77516345ef",
+          "funding.conditions": "0d011f1ba27b9b1c5f903943d7db5c18dccbfd56c42dd628f66be126f5cca300",
+          "uncertainties": "2ee3f95ca8ca50069632c7e95debcbd2d289a73a4c12bfead2939d2295a4f5c8"
+        }
+      }
     },
     {
       "roundKey": "2027-02",
@@ -4168,7 +4193,13 @@
       "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "4ba12a026f2b8d22b736b82b6ce1829a7a8d3eb648f683fb3f2964e7099ac31c",
-      "contentHash": "47705a93abd358433653099ca4acaecf85d9962d2d2bd9d00505474fce7ca3dd"
+      "contentHash": "47705a93abd358433653099ca4acaecf85d9962d2d2bd9d00505474fce7ca3dd",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "funding.materials": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+        }
+      }
     },
     {
       "roundKey": "2027-round-1",
@@ -4255,7 +4286,14 @@
       "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "35aac2c312790b7acb4f166756ba1031dab188a2cb7b102800bb1bedc55dbb0b",
-      "contentHash": "2775dbdd30fd28b0134fe6f1bd8560278e88e416b4b9bba90942dd5fc5045d09"
+      "contentHash": "2775dbdd30fd28b0134fe6f1bd8560278e88e416b4b9bba90942dd5fc5045d09",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "applicationRequirements": "b36c6ee3dbf57ff33b7b97282d02e233a769ec9a5bedfab2c7f555808559e876",
+          "uncertainties": "4d21cede17751c28c0955123cab8980806f1854f12f9e13adab3f809d91224f5"
+        }
+      }
     },
     {
       "roundKey": "2027-02",
@@ -4343,7 +4381,14 @@
       "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "4676bd0e93d1bad0174ecbfa5a86e597619fd830720cd76626ae1f62359550d4",
-      "contentHash": "cfcdb76b824323caa8bf0cbd2f0baa3ea1e6c6b12795cc419ca55b6911e59846"
+      "contentHash": "cfcdb76b824323caa8bf0cbd2f0baa3ea1e6c6b12795cc419ca55b6911e59846",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "summary": "80ec3940bed563382a6d5e41cb9cd4d7be02968589f91dd977640855023dec08",
+          "uncertainties": "d7ab08019cfd0c902d1d05cb71657b17d9c8b1b998534be56eb41e2e7f9749fd"
+        }
+      }
     },
     {
       "roundKey": "2028",
@@ -5127,7 +5172,15 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "50cc68e9fd8f9e4badfe47757e66e0819844c64d2b2d400539fbbaf7e06ef6c4",
-      "contentHash": "812e28ec5f2e84375d3c2754172cf5abeae1795303aa5d11ebd647277acbad98"
+      "contentHash": "812e28ec5f2e84375d3c2754172cf5abeae1795303aa5d11ebd647277acbad98",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "eligibility.criteria": "6a64c2836b377290282d32cf818400c99c4cbb2beb8c94057897ea5e27691b2d",
+          "funding.conditions": "4397606a7a6d403ca6ebf2006a21bab6906f9556c332a5ee017fe55ff9f5e300",
+          "uncertainties": "a179a893de232c2a2d7d753a9d83bc31d13853a1698843e56109d05322ddb03e"
+        }
+      }
     },
     {
       "roundKey": "2027",
@@ -5837,7 +5890,17 @@
       "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "7a5ee3330ea9c47373a24e2455a45b01d90d8334792e92706b13de4e6d9ee06c",
-      "contentHash": "0d72de5e4519388fca3a44d681b74a4189c199e932976265f62de901f2a7886e"
+      "contentHash": "0d72de5e4519388fca3a44d681b74a4189c199e932976265f62de901f2a7886e",
+      "review": {
+        "reviewedOn": "2026-12-21",
+        "fields": {
+          "eligibility.criteria": "b42b47c6b7088053176eef1df23b9e07e10f6a07b3fdeb6668f217da82252e34",
+          "funding.conditions": "21b7f7d7a2e20b206735887347b8db932f7ddc2764fabf34423327cf75b57e77",
+          "selectionCriteria": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "summary": "2796b2ee0cdaa14d75aa681ce006a185c358d3df40f17af75781a4cdd94126a5",
+          "uncertainties": "65b73f6d43888095171105d59a9b56cfaf1e39b09b0693ab2b3191473806f92d"
+        }
+      }
     },
     {
       "roundKey": "2027",

@@ -81,6 +81,9 @@ jobs:
               for source, row in report["sources"].items():
                   print(f"| {source} | {row['status']} | {row.get('observed', '—')} | {row['lastSuccessfulFetchAt'] or '—'} |")
               print(f"\n{len(report['changes'])} catalogue changes proposed.")
+              kept = sum(len(change.get("reviewedTextToCheck", [])) for change in report["changes"])
+              if kept:
+                  print(f"\n{kept} reviewed fields kept although the source wording changed. See the proposal PR.")
               leads = report.get("discoveryLeads", [])
               if leads:
                   unmatched = sum(not lead["catalogueIds"] for lead in leads)
@@ -164,9 +167,8 @@ jobs:
             git commit -m 'Propose verified artist opportunity updates'
             git push origin "HEAD:refs/heads/$branch"
           fi
-          {
-            printf '%s\n\n' 'Review the changes against the official funder links before merging.'
-            printf '[Source observations and data patch](%s/%s/actions/runs/%s)\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID"
-          } > generated/opportunity-refresh-pr.md
+          # Lists reviewed listing text that the refresh kept although the source wording changed.
+          python3 scripts/refresh_opportunities.py --report generated/opportunity-refresh.json \
+            --pr-body "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > generated/opportunity-refresh-pr.md
           gh pr create --draft --base main --head "$branch" --title 'Review artist opportunity updates' \
             --body-file generated/opportunity-refresh-pr.md >> "$GITHUB_STEP_SUMMARY"
