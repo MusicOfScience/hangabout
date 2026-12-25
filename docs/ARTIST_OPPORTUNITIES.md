@@ -127,6 +127,17 @@ Three listings were added from the organisers' own pages, all manual: the Walyal
 
 Five grant pages (Pollock-Krasner, Gottlieb, Ian Potter, artsACT and the Queensland Arts Project Fund) were reread for application fees. None mentions one, so their fees stay unknown.
 
+## Manual recheck, 25 December 2026
+
+The 30 manual listings that were still open or forthcoming after 18 January 2027 were checked again on the organisers' own pages, with three more that also pass their freshness limit before they close: Arts House's Warehouse Residency (overdue from 4 January 2027), the Copyright Agency Create Grants and the AIATSIS poster call. 32 of the 33 were confirmed and now go overdue around 22 January 2027.
+
+- Copyright Agency published its 2027 round: closes 1 pm AEDT on 8 March 2027, up to five $20,000 grants, and visual artists now need exactly one major solo exhibition (three in 2026). The opening is given only as mid-December 2026 and no open label or application link was showing, so the listing stays forthcoming and is now fully verified.
+- Baldessin Studio moved its self-funded residency page to `/self-funded-residency`. Studio access is now $80 a day on its studio access page. The old address is kept as a URL alias.
+- Creative Australia's Marten Bequest page says applications can close before 2 February 2027 if an application limit is met.
+- Regional Arts Victoria's project grants page refused the check from this environment, so that listing keeps its 21 December verification and goes overdue on 18 January 2027.
+
+These listings still have no automatic check. The 11 January 2027 recheck routine is the next planned pass.
+
 ## Source activation and changes
 
 Before enabling a source, verify its canonical public pages, source terms, robots directives, applicant geography and programme relevance. Inspect APIs, feeds and structured metadata before implementing page extraction. The active pages exposed the necessary evidence in public HTML. The Wyndham, Createability and Down the Lane adapters discover dated round pages from official indexes. Most other adapters monitor reviewed programme URLs and create new records when those pages publish a new round. Inspect the source registry for reviewed dates, coverage and fetch cadence.

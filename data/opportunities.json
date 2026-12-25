@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "officialUrlAliases": {
     "https://www.magnt.net.au/natsiaa": "https://www.magnt.net.au/telstra-natsiaa-entries",
-    "https://www.wyndham.vic.gov.au/node/16800": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize"
+    "https://www.wyndham.vic.gov.au/node/16800": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
+    "https://baldessinpress.com.au/self-funded-residencies": "https://baldessinpress.com.au/self-funded-residency"
   },
   "opportunities": [
     {
@@ -253,8 +254,8 @@
       ],
       "verificationUrl": "https://aiatsis.gov.au/whats-new/news/call-artwork-international-womens-day-2027-poster",
       "firstDiscoveredAt": "2026-12-24T21:49:56+00:00",
-      "lastCheckedAt": "2026-12-24T21:49:56+00:00",
-      "lastVerifiedAt": "2026-12-24T21:49:56+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "contentHash": "4736a44640475ee89727da2477163004d328d61d5f8a2a64fd3d496e101984da"
     },
@@ -336,8 +337,8 @@
       ],
       "verificationUrl": "https://www.artshouse.com.au/artist-opportunities/the-warehouse-residency/",
       "firstDiscoveredAt": "2026-12-15T01:28:21+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 14,
       "verificationStatus": "verified",
       "evidenceHash": "d61dc901074672dd6bc77dc718a93e5b49806bc902e6b9bcdb9af1074545d637",
@@ -426,8 +427,8 @@
       ],
       "verificationUrl": "https://nt.gov.au/leisure/arts-culture-heritage/grants/arts-projects-grant",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "9e8d248d74ac923b25cd2df381c8697f7ec2b19ffba880d04b8fe5aeb50b1066",
       "contentHash": "0e655be0062ffed6c99ca818ec934376a8996d48d5f5638fb3186c1d3d2357e8"
@@ -517,8 +518,8 @@
       ],
       "verificationUrl": "https://www.arts.act.gov.au/funding/arts-activities-funding",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "a92d0113da2c85de9574258726839e7743f367c79b9f09a4a51b87e0223f2f63",
       "contentHash": "ec4575c05b27ba9c1b99f9652ca445ed69c4c81797f52c8d5accfefb96ebbe47"
@@ -608,17 +609,17 @@
       ],
       "verificationUrl": "https://www.arts.act.gov.au/funding/arts-activities-funding",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "1887d5cc80a2e751a0bbaf65d6f5ad7cceacbde8fb9a42e1fc6b0cfcbc3b3543",
       "contentHash": "1a8c5f0c3d5082ccb5e8d225cb8207d770863fd17819ec2c6ad16bbea8f92802"
     },
     {
       "roundKey": "rolling",
-      "title": "Self-funded artist residencies at the Baldessin Press & Studio",
-      "officialUrl": "https://baldessinpress.com.au/self-funded-residencies",
-      "applicationUrl": "https://baldessinpress.com.au/self-funded-residencies",
+      "title": "Self-funded artist residencies at Baldessin Studio",
+      "officialUrl": "https://baldessinpress.com.au/self-funded-residency",
+      "applicationUrl": "https://baldessinpress.com.au/self-funded-residency",
       "categories": [
         "residency",
         "studio-workspace",
@@ -634,8 +635,8 @@
         "coContribution": null,
         "travel": null,
         "accommodation": "Three on-site accommodation options; priced separately.",
-        "materials": "Bring your own; basic printmaking materials can be bought on site.",
-        "otherCosts": "Technical assistance $93.50 per hour and one-on-one tuition $545 per day, by arrangement. Studio access fee per day (published as $70, with $60 also shown), plus a $93.50 OH&S induction for new users.",
+        "materials": "Bring your own; some materials can be bought on site (check first).",
+        "otherCosts": "Studio access $80 a day ($240 for full-studio access) and a $93.50 OH&S induction for new users. Technical assistance $93.50 an hour or $545 a day, by arrangement.",
         "conditions": "Self-directed and self-funded.",
         "fullyFunded": null
       },
@@ -674,11 +675,11 @@
         "recurrence": null,
         "rolling": true
       },
-      "summary": "Year-round, self-funded printmaking residencies with studio access and on-site accommodation at Baldessin Press in St Andrews.",
+      "summary": "Year-round, self-funded printmaking residencies with studio access and on-site accommodation at Baldessin Studio in St Andrews.",
       "applicationRequirements": "Contact the studio to discuss your project and requirements.",
       "selectionCriteria": null,
       "restrictions": "Not funded: you pay access, induction and accommodation costs.",
-      "uncertainties": "The page shows both $70 and $60 per day for access. Accommodation prices are on a separate page.",
+      "uncertainties": "Accommodation prices are on a separate page. A car is recommended because of the bush location.",
       "verificationStatus": "verified",
       "id": "baldessin-press-self-funded-residency-rolling",
       "sourceId": "baldessin-press",
@@ -689,13 +690,14 @@
           "url": "https://baldessinpress.com.au/"
         }
       ],
-      "verificationUrl": "https://baldessinpress.com.au/self-funded-residencies",
+      "verificationUrl": "https://baldessinpress.com.au/self-funded-residency",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "5c10bdc5b29665b978b7a8162076df585ab03c996fd6101896725a779af74f7a",
-      "contentHash": "f5d21d7215865b2ebd831108e8cc941cd388a760ec9be97ccf7eab4294e6b18c"
+      "contentHash": "23fecac1fb61b34bdbdcd090701b1c9b6cca3c05ca429223482ce2307ba581a1",
+      "supportingEvidenceUrl": "https://baldessinpress.com.au/open-access"
     },
     {
       "roundKey": "2026-27-feb",
@@ -779,8 +781,8 @@
       ],
       "verificationUrl": "https://www.bendigoregion.com.au/arts-culture-theatres/sprout-art-projects",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "45057326c77f1f5b61af6c301975f56576e1f2f5cdf0737c6dd53e8a808acf74",
       "contentHash": "3c3c30884c5c20405c0ed7b2d23bff0fd619b6440aa5908fb43ea7ddfd1e332d"
@@ -861,8 +863,8 @@
       ],
       "verificationUrl": "https://canserrat.org/artistresidencyopencalls2027-2028canserrat",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "e1f19d01f2d93a03f57bfeb55a18f4d0f7ec6547d0da859cb9fcb16c7cd0cfb7",
       "contentHash": "1298394b5c881250aea9f8bb947f08655c4bcd6cefd5bcc7875d986ff46eeed7"
@@ -1039,8 +1041,8 @@
       ],
       "verificationUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-industries-travel-and-trade-program",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "5401dce6d10c0bb962c6880e65e24b7d43c4eefba2db51647a1adef184b4b9d2",
       "contentHash": "f069f515b123fa57b28c136b05364d63426ce22e2ced25e3508665820b19de14"
@@ -1126,26 +1128,26 @@
       ],
       "verificationUrl": "https://cits.wa.gov.au/funding/creative-industries-funding/creative-projects-for-individuals-and-groups",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "48efa67ca03fbec860faad50d19d169cd9ff833e0bd219436acbc5c361b97247",
       "contentHash": "65aa72e9de20a7645564a566e531446bbe4f1f978e437fa8a9ca5d3668f4832e"
     },
     {
       "roundKey": "2027",
-      "applicationRequirements": "The 2026 round asked for a project description, one-page CV, work samples, and contracts or letters of interest from Australian publishers, presenters or galleries.",
+      "applicationRequirements": "Apply through SmartyGrants with a project description, one-page CV, samples from the proposed work, and contracts or letters of interest from Australian publishers, presenters or galleries.",
       "selectionCriteria": null,
       "restrictions": "One application per round. Overdue Cultural Fund grants must be acquitted first.",
-      "uncertainties": "The 2027 opening date, exact closing date, amount and eligibility are awaiting publication. Details here come from the 2026 round.",
-      "verificationStatus": "partially-verified",
+      "uncertainties": "The funder gives the opening as mid-December 2026 without an exact date, and the page showed no open label or application link on 25 December 2026, so the round stays forthcoming. Eligibility changed from the 2026 round, which needed three solo exhibitions.",
+      "verificationStatus": "verified",
       "title": "Create Grants · 2027 round",
       "categories": [
         "artist-grant"
       ],
       "officialUrl": "https://www.copyright.com.au/culturalfund/individual-grants/create-grants/",
       "applicationUrl": null,
-      "summary": "Grants for visual artists and writers to create new work. The funder expects the 2027 round to close in early March 2027, with the exact date to be confirmed.",
+      "summary": "$20,000 grants for visual artists who have held exactly one major solo exhibition, and writers working on a second book. The 2027 round closes at 1 pm AEDT on 8 March 2027.",
       "funding": {
         "minimum": null,
         "maximum": 20000,
@@ -1158,7 +1160,7 @@
         "accommodation": null,
         "materials": null,
         "otherCosts": null,
-        "conditions": "$20,000 per grant in the 2026 round. The funder says eligibility may change for 2027.",
+        "conditions": "$20,000 per grant; up to five grants in 2027. Projects start after 2 August 2027.",
         "fullyFunded": null
       },
       "eligibility": {
@@ -1185,18 +1187,18 @@
         "specialistCriteria": null,
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": "Visual artists needed three solo exhibitions in Australia in the 2026 round."
+        "criteria": "Visual artists who have held exactly one major solo exhibition in Australia, to create new work. Writers who have published one full-length creative work in Australia, to write their second. Applicants must submit a sample from the proposed work."
       },
       "timing": {
         "observedStatus": "forthcoming",
         "openingDate": null,
         "opensAt": null,
-        "closingDate": null,
-        "closesAt": null,
-        "deadlineTimezone": null,
+        "closingDate": "2027-03-08",
+        "closesAt": "2027-03-08T13:00:00+11:00",
+        "deadlineTimezone": "Australia/Sydney",
         "commencementDate": null,
         "duration": null,
-        "recurrence": null,
+        "recurrence": "annual",
         "rolling": false
       },
       "evidenceHash": "4125173b4d43c996d8b5d4ddb4569c359d20c248268011616857d4595ab3f34d",
@@ -1211,10 +1213,10 @@
       ],
       "verificationUrl": "https://www.copyright.com.au/culturalfund/individual-grants/create-grants/",
       "firstDiscoveredAt": "2026-12-24T21:49:56+00:00",
-      "lastCheckedAt": "2026-12-24T21:49:56+00:00",
-      "lastVerifiedAt": "2026-12-24T21:49:56+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
-      "contentHash": "abe305e885ed364d1149561299e121cb5c51a197cabc455e6052499495d030f5"
+      "contentHash": "064be5a0fc545e9614224909b1491b125d055395364691865b380089eee49128"
     },
     {
       "roundKey": "2027-round-1",
@@ -1473,8 +1475,8 @@
       ],
       "verificationUrl": "https://create.sa.gov.au/funding-and-grants/arts-and-culture-grants-program/grants-for-individuals,-groups,-organisations/professional-development",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "e4e899ec3b06345b3c72e35900bb8fa87740d0b21065a1bd517d34b4019aa8e9",
       "contentHash": "794924b89b8e7807d5ef9bedad61724ecf4dc90dbbe5a1e9ed6b965f20c4f83d"
@@ -1560,8 +1562,8 @@
       ],
       "verificationUrl": "https://create.sa.gov.au/funding-and-grants/arts-and-culture-grants-program/grants-for-individuals,-groups,-organisations/projects-independent-artists-and-groups",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "b62cd7d354d87e9385e9da854be69d35f39eaf7a1ca15b55bf6711b26fd8f941",
       "contentHash": "46cbdc0cdd8cc1438327006a32523f17244eae8b0ff504de280cb34ae44d21d2"
@@ -1893,8 +1895,8 @@
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-development-fund",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "4ac83b55390060779b65200456b8e7a06f378d58c0d9593cec74bce4e0f7c4be",
       "contentHash": "0d542a3a8cb55e0d542da0ed40af98cb25eb42d759205f946831161d549b0f98"
@@ -2153,8 +2155,8 @@
       ],
       "verificationUrl": "https://www.flyingarts.org.au/raf/quick-response-grants",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "088bc5acf237225f0b0c82cf5d4258e94840a968784a9b5106641aee200c0b98",
       "contentHash": "0252b3cca6c511b0ab0020b6cd711695cd3fff2de2009f9d8ce6de1571b64862"
@@ -2782,8 +2784,8 @@
       ],
       "verificationUrl": "https://www.kala.org/residencies/fellowship-program/application-guidelines/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "061fbc31819143a92db8463f46317d9ef9eeeb576c4c3a094ce52bad41da8b4c",
       "contentHash": "23ad9c34a0fb28571f977a784781508fb911e5de0864a3970affb39cce84e247"
@@ -2869,8 +2871,8 @@
       ],
       "verificationUrl": "https://www.macdowell.org/apply/apply-for-fellowship",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "3bb6d1cc2f8233fb357f81c73606a5460ac5bfe21aa775d98ccbaead015efed7",
       "contentHash": "35b33a7a6fdc6a2b7daf935e076fea652318c57216d8c1b8f51a8d5ebf20f370"
@@ -3026,7 +3028,7 @@
       "applicationRequirements": "Apply through Creative Australia's Application Management System; register at least two business days before closing.",
       "selectionCriteria": null,
       "restrictions": "May close early if the application limit is reached.",
-      "uncertainties": "Painting, printmaking and photography are not 2027 categories. Application fee not stated.",
+      "uncertainties": "Creative Australia says applications close at 3 pm AEDT on 2 February 2027, or earlier if an application limit is met. Applicants must register in the application system at least two business days before closing. Painting, printmaking and photography are not 2027 categories. Application fee not stated.",
       "verificationStatus": "verified",
       "id": "marten-bequest-scholarships-2027",
       "sourceId": "creative-australia-marten",
@@ -3039,11 +3041,11 @@
       ],
       "verificationUrl": "https://creative.gov.au/investment-and-development/the-marten-bequest-scholarships/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "aa134af60435ac9cc707e15e4bcc1aac231bff39a074927ce0ca81a514c2afa2",
-      "contentHash": "480d988776a48edf99301947b300b1852c4359440ecc17c3ec64a6c19fb46879"
+      "contentHash": "9a10b69025b23b2beaf9c000feb5e8eba32f27355176e7e7c095395b0b20fa83"
     },
     {
       "roundKey": "2026-27",
@@ -3127,8 +3129,8 @@
       ],
       "verificationUrl": "https://www.monash.vic.gov.au/Community/Grants-and-Funding/Quick-Response-Grant-Program",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "13a15df033a8e20ecd538fbdfa209b01c6cf1eba34a1323a3068ef2a41290ecc",
       "contentHash": "bb483fa683578e18cb00f128ba78e0880ac15a508ee021e43154106d0b2c3a27"
@@ -3391,8 +3393,8 @@
       ],
       "verificationUrl": "https://artgallery.muswellbrook.nsw.gov.au/prizes",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "f4ff8bf6dae7fae7f8d129035d4cc6c7310b65b3d5de67ee6dbb238f2c3726b3",
       "contentHash": "4f302ccb4eb855a7e784145c9cdfa86d2a37ea52a6d19023de81a8cdc639b7c2"
@@ -3741,8 +3743,8 @@
       ],
       "verificationUrl": "https://www.arts.qld.gov.au/funding-opportunities/funding/queensland-arts-project-fund",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "9a8fbc2450153b35863bb5807e1b786ef6cd873701b02163cbc2eb42325c94d8",
       "contentHash": "599a829870e20c981a98b36e42d69b7666924ab537a38c238984d7bc3988f9d5"
@@ -3828,8 +3830,8 @@
       ],
       "verificationUrl": "https://www.rantarts.com/quick-response-grants",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "a1d7b0b2f4b27fec77cc4cce45e4c343e3ae5b896043b6583d13532b7d5764df",
       "contentHash": "bbc14203bf6a44bcbdd1a0700c63cee5cf9fa0d745e60f05971d100effc5e71d"
@@ -4100,8 +4102,8 @@
       ],
       "verificationUrl": "https://regionalartsnsw.com.au/quick-response-grants/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "3bd149737a64dc18c2e9ab081a477be1d3f09c7b0bc0fa4c8f77f5ffc3d80946",
       "contentHash": "2bd304fb58bc312b3b81b227f6f280e87d4903b32e66a8957cad04c3b30b23ad"
@@ -4472,8 +4474,8 @@
       ],
       "verificationUrl": "https://rijksakademie.nl/en/residency-apply/apply",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "97d4f502dd21fa36173c063b854026d20e247d25609b71acf3d18ba9410e5c94",
       "contentHash": "f14c77f18cce6069be4b337f1aba8b9222a67af1087a541a2a76fd3291bf8eb8"
@@ -4558,8 +4560,8 @@
       ],
       "verificationUrl": "https://summer.royalacademy.org.uk/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "9b20437ef3ee2b6238555bdd4fd25d1a369f57d8e321d8a714f2c29401c4de13",
       "contentHash": "c3f01912712c89f92a93b69e24b419238e9224cf0992ffbef17da2a9338fb63a"
@@ -4643,8 +4645,8 @@
       ],
       "verificationUrl": "https://koneensaatio.fi/en/saari-residence/residency-applicants/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "d5734bd082dee39526885c06b568d5646946f02b47b7acd11b0142d080c02b82",
       "contentHash": "4e0f7575b174d96c05497978672b3fe578446d0c2f20eca2595c4633142e4f9a"
@@ -4730,8 +4732,8 @@
       ],
       "verificationUrl": "https://sheppartonartmuseum.com.au/whats-on/the-urbach/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "e89af6f902fc706942bcb4d0162255cde45a09a22119a790559370e6cfe3c8bf",
       "contentHash": "c563b119b9c5c6af4221ec84d16439adf7aad4b18d4e6b58cb73497f3840ce57"
@@ -4815,8 +4817,8 @@
       ],
       "verificationUrl": "https://www.schloss-wiepersdorf.de/en/individual-and-collaborative-fellowships.html",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "4bde3f56b47bee488c00501eb91dac38b65427eb22d5ad20e0b902ac7b955904",
       "contentHash": "1293a0d3734c33851abe43a52e000685fefe49cf0db7e38a9c6120b6b308ea5a"
@@ -5078,8 +5080,8 @@
       ],
       "verificationUrl": "https://www.surfcoast.vic.gov.au/Community/Grants/Creative-Development-Grant-program",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "31b67938f19886575ed1b18fafa5ee60d457d5a07989f52daf28f9e7b0208ce2",
       "contentHash": "a0073c3fa1a597e5a58db8b240a073a4e1a2f7f173f727ff8669d7d109d596eb"
@@ -5261,8 +5263,8 @@
       ],
       "verificationUrl": "https://www.printbiennial.com/rulesandregulations",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "d38c70d14f9be08eccb05ce91118da7ff468e27277c8a2292a8001310279b2cb",
       "contentHash": "f7e80ea88de6de4f961def0926fd72ea15e045840a3b1bfa50fcba9e59c0912e"
@@ -5527,8 +5529,8 @@
       ],
       "verificationUrl": "https://www.whittlesea.vic.gov.au/Services/Support-for-people/Community-grants/Apply-for-a-community-grant",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "c1b82eb63a7047e8cdfe6969ec767684568840a88af7a095dc5b13a2c6635457",
       "contentHash": "1e12da91069fddd4fc0c71b4ba659fc0cce807edc44b9d6af8eb3760c226505e"
@@ -5983,8 +5985,8 @@
       ],
       "verificationUrl": "https://www.artgallery.nsw.gov.au/art/prizes/wynne/enter",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-25T05:22:00+00:00",
+      "lastVerifiedAt": "2026-12-25T05:22:00+00:00",
       "staleAfterDays": 28,
       "evidenceHash": "151975b575cd527010499ac0e7d2fe7bf2963b95aa447d6cea83b7cc44d173bc",
       "contentHash": "7246fea18ab8db7ebaec991724444deabb95d1542e278d27964008db256f8d4b"
