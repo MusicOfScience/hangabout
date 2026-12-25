@@ -37,6 +37,14 @@ CATEGORIES = {
 FUNDING_TYPES = {"direct", "in-kind", "partial", "unfunded", "participant-expenditure", "paid-placement", "unknown"}
 VERIFICATION = {"verified", "partially-verified", "discovery-only", "stale", "quarantined"}
 STATUSES = {"forthcoming", "open", "closing-soon", "closed", "suspended", "unknown"}
+# Descriptive text a person can review and protect from adapter rewrites. Dates, amounts,
+# fees, links and status stay with the adapters, which check them against the source.
+REVIEWABLE_FIELDS = {
+    "title", "summary", "applicationRequirements", "selectionCriteria", "restrictions", "uncertainties",
+    *(f"funding.{field}" for field in ("coContribution", "travel", "accommodation", "materials", "otherCosts", "conditions")),
+    *(f"eligibility.{field}" for field in ("geography", "criteria", "citizenship", "residency", "age", "qualifications",
+                                           "specialistCriteria", "accessibility")),
+}
 
 
 def read_json(path):
@@ -139,6 +147,43 @@ def identity(record, aliases):
     return canonical_url(record["officialUrl"], aliases), record["roundKey"]
 
 
+def field_value(record, path):
+    value = record
+    for part in path.split("."):
+        value = value[part]
+    return value
+
+
+def with_field(record, path, value):
+    head, _, rest = path.partition(".")
+    return record | {head: with_field(record[head], rest, value) if rest else value}
+
+
+def validate_review(review):
+    check(isinstance(review, dict) and set(review) == {"reviewedOn", "fields"}, "invalid review record")
+    iso_date(review["reviewedOn"])
+    fields = review["fields"]
+    check(isinstance(fields, dict) and fields and set(fields) <= REVIEWABLE_FIELDS, "invalid reviewed fields")
+    check(all(seen is None or isinstance(seen, str) and re.fullmatch(r"[a-f0-9]{64}", seen) for seen in fields.values()),
+          "invalid reviewed field fingerprint")
+
+
+def keep_reviewed_text(record, prior, observed):
+    """Keep a person's reviewed wording and report where the source check now reads differently.
+
+    Each reviewed field stores a fingerprint of the adapter's text at the last check, so a
+    difference is reported once, when the source wording changes, not on every run.
+    """
+    review, fingerprints, to_check = prior["review"], {}, []
+    for path, seen in review["fields"].items():
+        kept, found = field_value(prior, path), field_value(observed, path)
+        record = with_field(record, path, kept)
+        fingerprints[path] = digest(found)
+        if fingerprints[path] != seen and found != kept:
+            to_check.append({"field": path, "kept": kept, "sourceCheck": found})
+    return record | {"review": {"reviewedOn": review["reviewedOn"], "fields": fingerprints}}, to_check
+
+
 def validate_record(record, sources):
     check(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", record["id"]), "invalid opportunity ID")
     check(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", record["roundKey"]), "invalid round key")
@@ -168,6 +213,8 @@ def validate_record(record, sources):
     check(type(record["staleAfterDays"]) is int and record["staleAfterDays"] > 0, "invalid freshness interval")
     check(re.fullmatch(r"[a-f0-9]{64}", record["contentHash"])
           and re.fullmatch(r"[a-f0-9]{64}", record["evidenceHash"]), "invalid content fingerprint")
+    if "review" in record:
+        validate_review(record["review"])
 
     categories = record["categories"]
     check(isinstance(categories, list) and categories and len(categories) == len(set(categories))
@@ -391,10 +438,16 @@ def merge_observations(records, observations, source, sources, aliases, now):
             verificationUrl=incoming["officialUrl"], firstDiscoveredAt=prior["firstDiscoveredAt"] if prior else checked,
             lastCheckedAt=checked, lastVerifiedAt=checked, staleAfterDays=source["staleDays"], contentHash=content_hash,
         )
+        to_check = []
+        if prior and "review" in prior:
+            record, to_check = keep_reviewed_text(record, prior, content)
         validate_record(record, sources)
         proposed[key] = record
         kind = ("new" if not prior else "verified-again" if prior["contentHash"] == content_hash else "changed")
-        changes.append({"id": record["id"], "change": kind, "url": record["officialUrl"]})
+        change = {"id": record["id"], "change": kind, "url": record["officialUrl"]}
+        if to_check:
+            change["reviewedTextToCheck"] = to_check
+        changes.append(change)
     # Reused or removed programme links must not continue to signal live applications.
     for key, record in records.items():
         if key in seen or record["sourceId"] != source["id"] or record["verificationStatus"] == "stale":
@@ -461,6 +514,31 @@ def refresh(catalogue, sources, fetch, now, last_success, always=False):
     return candidate, result
 
 
+def code_span(text):
+    # Source wording is shown literally, so page text cannot add links, markup or mentions.
+    text = " ".join(str(text).split()).replace("`", "'")
+    return f"`` {text[:400] + '…' if len(text) > 400 else text} ``"
+
+
+def pr_body(report, run_url):
+    lines = ["Review the changes against the official funder links before merging.", "",
+             f"[Source observations and data patch]({run_url})"]
+    flagged = [change for change in report["changes"] if change.get("reviewedTextToCheck")]
+    if flagged:
+        count = sum(len(change["reviewedTextToCheck"]) for change in flagged)
+        lines += ["", "## Reviewed text to check", "",
+                  f"The source wording changed for {count} reviewed field{'s' * (count != 1)}. "
+                  "This proposal keeps the reviewed text. Check each official page, and edit the listing in a "
+                  "separate change if the reviewed text is now out of date. Merging records the new source wording "
+                  "as seen, so it is not reported again.", ""]
+        for change in flagged:
+            lines.append(f"- [{change['id']}]({change['url']})")
+            for item in change["reviewedTextToCheck"]:
+                lines += [f"  - `{item['field']}`", f"    - Kept: {code_span(item['kept'])}",
+                          f"    - Source check: {code_span(item['sourceCheck'])}"]
+    return "\n".join(lines) + "\n"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--validate", action="store_true", help="validate the committed catalogue without any network access")
@@ -468,7 +546,11 @@ def main():
     parser.add_argument("--previous-report", type=Path, help="previous workflow report for source-specific scheduling")
     parser.add_argument("--apply", action="store_true", help="write validated proposals to the local catalogue")
     parser.add_argument("--report", type=Path, default=ROOT / "generated/opportunity-refresh.json")
+    parser.add_argument("--pr-body", metavar="RUN_URL", help="print the review PR body for --report and exit")
     args = parser.parse_args()
+    if args.pr_body:
+        print(pr_body(read_json(args.report), args.pr_body), end="")
+        return
     sources = validate_registry(read_json(REGISTRY))
     catalogue = read_json(CATALOGUE)
     validate_catalogue(catalogue, sources)
