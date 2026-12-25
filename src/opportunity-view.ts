@@ -1,7 +1,7 @@
 import { esc } from './html';
 import { todayInTimeZone, MELBOURNE_TZ } from './time';
 import {
-  categories, deadlineLabel, feeLabel, fundingLabel, fundingLabels, lifecycleLabels, lifecycleOf,
+  categories, deadlineLabel, feeLabel, fundingLabel, fundingLabels, kindOf, kinds, lifecycleLabels, lifecycleOf,
   matchesOpportunity, opportunities, plainDate, rankOpportunities, states, unknown, verificationLabels,
   verificationOf, type Opportunity, type OpportunityFilters,
 } from './opportunities';
@@ -38,11 +38,16 @@ export function opportunitiesPanel(): string {
       <section id="opportunityDetail" class="opportunity-detail" tabindex="-1" aria-labelledby="opportunityDetailTitle" hidden></section>
       <header class="opportunity-intro">
         <h1 id="opportunitiesTitle">Opportunities</h1>
-        <p class="lede">Funding and professional development for Australian artists.</p>
+        <p class="lede">Grants, competitions and residencies for Australian artists.</p>
       </header>
       <form id="opportunityFilters" class="opportunity-filters" aria-label="Filter artist opportunities">
+        <fieldset class="opportunity-kinds">
+          <legend>Show</legend>
+          ${Object.entries({ '': 'All', ...Object.fromEntries(Object.entries(kinds).map(([kind, { label }]) => [kind, label])) })
+            .map(([kind, label]) => `<label><input type="radio" name="kind" value="${kind}"${kind ? '' : ' checked'}><span>${esc(label)}</span></label>`).join('')}
+        </fieldset>
         <label class="opportunity-search">Search opportunities
-          <input class="search" name="query" type="search" autocomplete="off" placeholder="Grant, funder, place…">
+          <input class="search" name="query" type="search" autocomplete="off" placeholder="Grant, competition, place…">
         </label>
         <div class="opportunity-filter-grid">
           <label>Application status
@@ -73,7 +78,7 @@ export function opportunitiesPanel(): string {
             <label>Funding currency<select name="fundingCurrency">${options({ AUD: 'AUD', ...currencies })}</select></label>
           </div>
           <div class="opportunity-checkboxes">
-            <label><input name="free" type="checkbox"> Free to apply</label>
+            <label><input name="noFee" type="checkbox"> Free, or no fee mentioned</label>
             <label><input name="fullyFunded" type="checkbox"> Fully funded</label>
             <label><input name="accessible" type="checkbox"> Accessibility information or disability-specific funding</label>
           </div>
@@ -103,14 +108,15 @@ function categoryLine(record: Opportunity): string {
 }
 
 function card(record: Opportunity, now: Date): string {
+  const isPrize = kindOf(record) === 'competition';
   return `<article class="opportunity-card" aria-labelledby="opportunity-title-${esc(record.id)}">
     <p class="opportunity-badges">${badgeLabels(record, now)}</p>
     <h2 id="opportunity-title-${esc(record.id)}"><a href="#opportunity-${esc(record.id)}">${esc(record.title)}</a></h2>
     <p class="opportunity-funder">${esc(record.organisation)}</p>
     <p class="opportunity-categories">${esc(categoryLine(record))}</p>
     ${facts([
-      ['Funding', fundingLabel(record.funding)], ['Deadline', deadlineLabel(record)],
-      ['Geographic eligibility', record.eligibility.geography], ['Application fee', feeLabel(record.funding.applicationFee)],
+      [isPrize ? 'Prize' : 'Funding', fundingLabel(record.funding)], ['Deadline', deadlineLabel(record)],
+      ['Geographic eligibility', record.eligibility.geography], [isPrize ? 'Entry fee' : 'Application fee', feeLabel(record.funding.applicationFee)],
       ...(record.funding.participationFee ? [['Participation fee', feeLabel(record.funding.participationFee)] as [string, string]] : []),
     ])}
   </article>`;
@@ -124,7 +130,7 @@ function detail(record: Opportunity, now: Date): string {
   const funding = record.funding;
   const eligible = record.eligibility;
   const timing = record.timing;
-  const isPrize = record.categories.includes('prize-award');
+  const isPrize = kindOf(record) === 'competition';
   const external = (url: string, label: string, solid = false) => {
     const nswGovernment = new URL(url).hostname === 'www.nsw.gov.au';
     const newTab = nswGovernment ? ' target="_blank" rel="noopener" aria-label="' + esc(label) + ' (opens in a new tab)"' : '';
@@ -141,8 +147,8 @@ function detail(record: Opportunity, now: Date): string {
     <p class="opportunity-categories">${esc(categoryLine(record))}</p>
     <p>${esc(record.summary)}</p>
     ${facts([
-      ['Funding', fundingLabel(funding)], ['Funding type', isPrize && funding.type === 'direct' ? 'Competitive cash prize' : fundingLabels[funding.type]],
-      ['Deadline', deadlineLabel(record)], ['Application fee', feeLabel(funding.applicationFee)],
+      [isPrize ? 'Prize' : 'Funding', fundingLabel(funding)], ['Funding type', isPrize && funding.type === 'direct' ? 'Competitive cash prize' : fundingLabels[funding.type]],
+      ['Deadline', deadlineLabel(record)], [isPrize ? 'Entry fee' : 'Application fee', feeLabel(funding.applicationFee)],
       ['Participation fee', feeLabel(funding.participationFee)], ['Required contribution', funding.coContribution],
     ])}
     ${hasExpense ? '<p class="opportunity-cost-note">Applicant costs are listed here where published. Check the total cost with the funder before committing.</p>' : ''}
@@ -195,17 +201,18 @@ export function initialiseOpportunities(panel: HTMLElement) {
     const data = new FormData(form);
     const field = (name: string) => String(data.get(name) ?? '');
     const filters: OpportunityFilters = {
-      status: field('status'), region: field('region'), municipality: field('municipality'),
+      kind: field('kind'), status: field('status'), region: field('region'), municipality: field('municipality'),
       category: field('category'), discipline: field('discipline'), career: field('career'),
       fundingAmount: Number(field('fundingAmount')), fundingCurrency: field('fundingCurrency'),
-      deadline: field('deadline'), free: data.has('free'), fullyFunded: data.has('fullyFunded'),
+      deadline: field('deadline'), noFee: data.has('noFee'), fullyFunded: data.has('fullyFunded'),
       accessible: data.has('accessible'), verification: field('verification'), geoConfidence: field('geoConfidence'),
       query: field('query'),
     };
     const now = new Date();
     const matching = visibleOpportunities.filter(record => matchesOpportunity(record, filters, now));
     const ranked = rankOpportunities(matching, now, field('sort'));
-    count.textContent = `${ranked.length} ${ranked.length === 1 ? 'opportunity' : 'opportunities'}`;
+    const noun = filters.kind ? kinds[filters.kind as keyof typeof kinds] : { one: 'opportunity', many: 'opportunities' };
+    count.textContent = `${ranked.length} ${ranked.length === 1 ? noun.one : noun.many}`;
     const awaitingCheck = ranked.length || !['active', 'open'].includes(filters.status) ? 0
       : visibleOpportunities.filter(record => verificationOf(record, now) === 'stale'
         && matchesOpportunity(record, { ...filters, status: 'unknown' }, now)).length;

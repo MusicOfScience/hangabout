@@ -14,7 +14,7 @@ The first-party checks on 25 November 2026 (Melbourne time) produced eight recor
 | [Wyndham City Arts Grants](https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants) | Creative Development, Skills Development and Presentation | Caps of AUD 3,000, 3,000 and 5,000. Development applicants must live in Wyndham. Presentation projects must take place there and can be proposed by artists who live outside the area. |
 | [Pollock-Krasner Foundation Grant](https://www.pkf.org/how-to-apply/) | Rolling international application | Up to USD 50,000 for professional visual artists in the listed media. The funder welcomes worldwide applicants. |
 
-At launch, the checked pages did not establish an application or participation fee for these records. Those fields stay unknown and do not satisfy the free-application filter. Caps are advertised award amounts. Participant contributions are shown independently. The amount filter requires a matching currency, so it never compares nominal AUD and USD values. Exchange-rate conversion is deferred pending a maintained, dated first-party rates source.
+At launch, the checked pages did not establish an application or participation fee for these records. Those fields stay unknown. Since 25 December 2026 the app labels them "No fee mentioned" and the "Free, or no fee mentioned" filter includes them. Only a published zero fee is labelled "Free". Caps are advertised award amounts. Participant contributions are shown independently. The amount filter requires a matching currency, so it never compares nominal AUD and USD values. Exchange-rate conversion is deferred pending a maintained, dated first-party rates source.
 
 The launch registry had 40 entries, including the 38 requested organisations and directories, Wyndham City and Music Australia. The Australian Cultural Fund remains a reference-only fundraising platform.
 
@@ -118,6 +118,14 @@ These 40 records still depend on a manual recheck.
 | Entry fee is missing from the prize page, so a check would drop it | Muswellbrook Art Prize |
 | Closes by 21 January 2027, so a check adds little this round | Adelaide Perry, Arts House Warehouse, Cité internationale des arts, Kraków, Maja Arte Contemporanea, Nillumbik, Ottawa, Royal Academy, Sony World Photography Awards (2 records), Vida Lahey |
 | One record each and not yet reviewed for automatic access | Arts NT, Baldessin Press, Bendigo Sprout, Can Serrat, Flying Arts, Kala, MacDowell, Monash, RANT Arts, Regional Arts NSW, Regional Arts Victoria, Rijksakademie, Saari, Schloss Wiepersdorf, Surf Coast, The Urbach, Varna, Whittlesea |
+
+## Grants, competitions and residencies, 25 December 2026
+
+The view has a Show control for grants and funding, competitions, and residencies. `kindOf` in `src/opportunities.ts` gives each listing one kind from its categories: any `prize-award` is a competition, a `residency` that is not also an artist grant or professional development programme is a residency, and everything else is grants and funding.
+
+Three listings were added from the organisers' own pages, all manual: the Walyalup Fremantle Arts Centre Print Award 2027, the AIATSIS International Women's Day 2027 poster call, and the Copyright Agency's 2027 Create Grants. The Create Grants dates are not final, so that record is partially verified and its amount and eligibility come from the 2026 round. They pass their 28-day freshness limit on 21 January 2027.
+
+Five grant pages (Pollock-Krasner, Gottlieb, Ian Potter, artsACT and the Queensland Arts Project Fund) were reread for application fees. None mentions one, so their fees stay unknown.
 
 ## Source activation and changes
 

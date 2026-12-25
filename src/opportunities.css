@@ -21,6 +21,16 @@
   border: 1px solid var(--line); border-radius: 0; background: var(--panel);
   font-size: 1rem; text-transform: none; letter-spacing: normal;
 }
+.opportunity-kinds { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.opportunity-kinds legend { padding: 0 0 .4rem; font-size: .77rem; font-weight: 750; }
+.opportunity-kinds label { position: relative; display: block; text-transform: none; letter-spacing: normal; }
+.opportunity-kinds input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opportunity-kinds span {
+  display: flex; align-items: center; min-height: 2.75rem; padding: 0 .95rem;
+  border: 1px solid var(--ink); border-radius: 999px; font-size: .95rem; font-weight: 700;
+}
+.opportunity-kinds input:checked + span { background: var(--ink); color: var(--paper); }
+.opportunity-kinds input:focus-visible + span { outline: 3px solid var(--opportunity-accent); outline-offset: 3px; }
 .opportunity-search .search { padding: .35rem 0 .55rem; font-size: clamp(1.2rem, 3vw, 1.65rem); }
 .opportunity-search .search::placeholder { color: var(--muted); }
 .opportunity-more-filters > :not(summary) { margin: .75rem 0; }

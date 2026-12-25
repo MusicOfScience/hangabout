@@ -84,7 +84,9 @@
       "url": "https://www.copyright.com.au/culturalfund/",
       "group": "australia",
       "role": "funder",
-      "state": "seed"
+      "state": "seed",
+      "reviewedOn": "2026-12-25",
+      "reviewNote": "Manual only. Read on the official page on 25 December 2026; not yet reviewed for automatic access."
     },
     {
       "id": "australian-cultural-fund",
@@ -921,6 +923,26 @@
       "state": "seed",
       "reviewedOn": "2026-12-21",
       "reviewNote": "Manually reviewed first-party opportunity. Not approved for scheduled fetching."
+    },
+    {
+      "id": "wfac-print-award",
+      "name": "Walyalup Fremantle Arts Centre",
+      "url": "https://wfac.org.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-25",
+      "reviewNote": "Manual only. Read on the official page on 25 December 2026; not yet reviewed for automatic access."
+    },
+    {
+      "id": "aiatsis",
+      "name": "Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS)",
+      "url": "https://aiatsis.gov.au/",
+      "group": "australia",
+      "role": "funder",
+      "state": "seed",
+      "reviewedOn": "2026-12-25",
+      "reviewNote": "Manual only. Read on the official page on 25 December 2026; not yet reviewed for automatic access."
     }
   ]
 }
