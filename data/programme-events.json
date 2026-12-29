@@ -454,7 +454,7 @@
     "sourceName": "ACCA",
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-3/",
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-30",
     "endDate": "2027-01-13",
     "endTime": "12:00",
     "audienceNote": "Reduced-stimulus gallery viewing; earmuffs on request."
@@ -476,7 +476,7 @@
     "sourceName": "ACCA",
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/werk-serve/",
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-30",
     "endDate": "2027-01-29",
     "endTime": "22:00"
   },
@@ -569,7 +569,7 @@
     "sourceUrl": "https://beinart.org/pages/current-upcoming",
     "sourceTitle": "Antipodes 2027",
     "sourceDateText": "2027 ... Opening reception: Jan 16th, 5 - 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "beinart-gallery-opening-reception-february-2027-exhibitions-richar-2027-02-06",
@@ -587,7 +587,7 @@
     "sourceUrl": "https://beinart.org/pages/current-upcoming",
     "sourceTitle": "Richard Ahnert",
     "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "beinart-gallery-opening-reception-march-2027-exhibitions-stephanie-2027-03-06",
@@ -605,7 +605,7 @@
     "sourceUrl": "https://beinart.org/pages/current-upcoming",
     "sourceTitle": "Stéphanie Kilgast",
     "sourceDateText": "2027 ... Opening reception: Mar 6th, 5 - 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mars-gallery-opening-event-miranda-hine-walled-idylls-2027-02-06",
@@ -666,7 +666,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/pina-coladas-puppets/",
     "sourceDateText": "6.30-8.00pm Thu 14 Jan 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-neuromancer-free-preview-screening-2027-01-19",
@@ -683,7 +683,7 @@
     "sourceUrl": "https://www.acmi.net.au/whats-on/neuromancer/",
     "sourceTitle": "Neuromancer",
     "sourceDateText": "7pm Tue 19 Jan 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-acmi-relaxed-visits-2027-01-30",
@@ -703,7 +703,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-relaxed-visits/",
     "sourceDateText": "9–10.30am 30 Jan & 27 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-acmi-relaxed-visits-2027-02-27",
@@ -723,7 +723,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-relaxed-visits/",
     "sourceDateText": "9–10.30am 30 Jan & 27 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-lifelike-exhibition-relaxed-visit-2027-02-27",
@@ -741,7 +741,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/lifelike/lifelike-exhibition-relaxed-visit/",
     "sourceDateText": "9-10.30am Sat 27 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-lifelike-exhibition-auslan-tour-2027-02-27",
@@ -759,7 +759,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/lifelike/lifelike-exhibition-auslan-tour/",
     "sourceDateText": "10.30-11.30am Sat 27 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-acmi-x-screen-industry-works-in-progress-night-2027-02-10",
@@ -775,7 +775,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-x-screen-industry-works-in-progress-night/",
     "sourceDateText": "6pm Wed 10 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-picnic-at-hanging-rock-35mm-print-2027-02-14",
@@ -792,7 +792,7 @@
     "sourceUrl": "https://www.acmi.net.au/whats-on/picnic-hanging-rock/",
     "sourceTitle": "Picnic at Hanging Rock",
     "sourceDateText": "2.30pm Sun 14 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-fact-2027-in-conversation-2027-02-16",
@@ -818,7 +818,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/fact-2027-in-conversation/",
     "sourceDateText": "6:30pm Tue 16 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-fact-2027-making-it-work-2027-02-17",
@@ -835,7 +835,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/fact-2027-making-it-work/",
     "sourceDateText": "10am-4pm Wed 17 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acmi-acmi-experimental-forum-2027-02-17",
@@ -852,7 +852,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.acmi.net.au/whats-on/acmi-experimental-forum/",
     "sourceDateText": "6-7.30pm Wed 17 Feb 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mcclelland-sculpture-park-gallery-floor-talk-rick-amor-2027-01-16",
@@ -878,7 +878,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mcclelland.org.au/events/floor-talk-rick-amor",
     "sourceDateText": "Saturday 16 January | 11am",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mcclelland-sculpture-park-gallery-ngv-kids-on-tour-at-mcclelland-2027-01-21",
@@ -898,7 +898,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mcclelland.org.au/events/ngv-kids-on-tour-5",
     "sourceDateText": "Thursday 21 January 2027 and Friday 22 January 2027, 10:30am – 1pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mcclelland-sculpture-park-gallery-music-at-mcclelland-2027-melba-opera-trust-2027-02-21",
@@ -922,7 +922,7 @@
     "sourceUrl": "https://mcclelland.org.au/events/music-at-mcclelland-2027",
     "sourceTitle": "Melba Opera Trust",
     "sourceDateText": "SUNDAY 21 FEBRUARY 2:30pm — 4pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mcclelland-sculpture-park-gallery-music-at-mcclelland-2027-mindy-meng-wang-2027-03-21",
@@ -946,7 +946,7 @@
     "sourceUrl": "https://mcclelland.org.au/events/music-at-mcclelland-2027",
     "sourceTitle": "Mindy Meng Wang",
     "sourceDateText": "SUNDAY 21 MARCH 2:30pm — 4pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-curators-floor-talk-gareth-sansom-the-summer-shows-2027-01-16",
@@ -973,7 +973,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Curators-floor-talk-Gareth-Sansom-the-Summer-shows",
     "sourceDateText": "Saturday, 16 January 2027 | 11:30 AM to 12:30 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18",
@@ -1002,7 +1002,7 @@
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
     "sourceTitle": "School Holiday Workshop: Print layer and paint, with Brendan Huntley",
     "sourceDateText": "Monday, 18 January 2027 | 10:00 AM - 12:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-school-holiday-workshop-print-layer-and-paint-with-2027-01-18-b",
@@ -1031,7 +1031,7 @@
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/School-Holiday-Workshop-Print-layer-and-paint-with-Brendan-Huntley",
     "sourceTitle": "School Holiday Workshop: Print layer and paint, with Brendan Huntley",
     "sourceDateText": "Monday, 18 January 2027 | 01:00 PM - 03:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-01-22",
@@ -1052,7 +1052,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
     "sourceDateText": "Friday, 22 January 2027 06:00 PM to 09:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-01-29",
@@ -1073,7 +1073,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
     "sourceDateText": "Friday, 29 January 2027 06:00 PM to 09:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-02-05",
@@ -1094,7 +1094,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
     "sourceDateText": "Friday, 05 February 2027 06:00 PM to 09:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-mprg-open-late-summer-music-sessions-2027-02-12",
@@ -1115,7 +1115,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/MPRG-Open-Late-Summer-Music-Sessions",
     "sourceDateText": "Friday, 12 February 2027 06:00 PM to 09:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-i-m-still-here-gareth-sansom-in-conversation-with-2027-02-06",
@@ -1147,7 +1147,7 @@
     "sourceType": "official",
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Im-Still-Here-Gareth-Sansom-in-conversation-with-Max-Delany",
     "sourceDateText": "Saturday, 06 February 2027 06:00 PM to 09:00 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "mornington-peninsula-regional-gallery-colour-abstraction-workshop-with-samara-adamson-pi-2027-02-08",
@@ -1179,7 +1179,7 @@
     "sourceUrl": "https://mprg.mornpen.vic.gov.au/Events/Colour-Abstraction-Workshop-with-Samara-Adamson-Pinczewskis",
     "sourceTitle": "Colour & Abstraction Workshop with Samara Adamson-Pinczewskis",
     "sourceDateText": "Monday, 08 February 2027 10:00 AM to 02:30 PM",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "tarrawarra-museum-of-art-birrarung-film-screening-2027-01-02",
@@ -1199,7 +1199,7 @@
     "sourceUrl": "https://www.twma.com.au/events/birrarung/",
     "sourceTitle": "Birrarung",
     "sourceDateText": "Saturday 2 January 2027 - Saturday 20 February 2027, every Saturday at 2pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "tarrawarra-museum-of-art-analog-art-club-2027-dynamic-drawing-with-mel-hart-2027-02-05",
@@ -1226,7 +1226,7 @@
     "sourceUrl": "https://www.twma.com.au/events/analog-art-club/",
     "sourceTitle": "Dynamic Drawing with Mel Hartigan",
     "sourceDateText": "Friday 5 February 2027 ... First Friday of the month at 2–4 pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "tarrawarra-museum-of-art-light-weight-artists-talks-2027-02-13",
@@ -1274,7 +1274,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.twma.com.au/events/light-weight-artist-talks/",
     "sourceDateText": "Saturday 13 February 2027 2pm - 4pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "tarrawarra-museum-of-art-the-tarrawarra-festival-australian-chamber-orchest-2027-02-27",
@@ -1289,7 +1289,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.twma.com.au/events/the-tarrawarra-festival-australian-chamber-orchestra-2027/",
     "sourceDateText": "27 February 2027 - 28 February 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "montsalvat-opening-c-est-la-vie-simon-beuve-2027-01-15",
@@ -1308,7 +1308,7 @@
     "sourceUrl": "https://montsalvat.com.au/exhibitions/cest-la-vie-simon-beuve/",
     "sourceTitle": "C'est la vie",
     "sourceDateText": "Friday 15 January 6pm – 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "montsalvat-opening-crossing-landscapes-maja-gajic-2027-01-15",
@@ -1327,7 +1327,7 @@
     "sourceUrl": "https://montsalvat.com.au/exhibitions/crossing-landscapes-maja-gajic/",
     "sourceTitle": "Crossing Landscapes",
     "sourceDateText": "Friday 15 January 6pm – 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "montsalvat-opening-she-s-evolving-amelie-thompson-2027-01-15",
@@ -1346,7 +1346,7 @@
     "sourceUrl": "https://montsalvat.com.au/exhibitions/shes-evolving-amelie-thompson/",
     "sourceTitle": "She's evolving",
     "sourceDateText": "Friday 15 January – 6pm – 8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "central-goldfields-art-gallery-an-in-depth-conversation-with-artist-jayne-newgree-2027-01-17",
@@ -1386,7 +1386,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/free-form-create-your-own-ceramic-installation/",
     "sourceDateText": "Wednesday 30 December 2026, 11am to 12 noon",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "latrobe-regional-gallery-ngv-kids-turn-the-ordinary-into-the-extraordinary-2027-01-07",
@@ -1403,7 +1403,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/ngv-kids-turn-the-ordinary-into-the-extraordinary/",
     "sourceDateText": "Thursday 7 January 2027, 10am to 12 noon",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "latrobe-regional-gallery-make-a-clay-dog-with-ann-maree-gentile-2027-01-14",
@@ -1427,7 +1427,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/make-a-clay-dog-with-ann-maree-gentile/",
     "sourceDateText": "Thursday 14 January 2027, 10.30am to 12 noon",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "latrobe-regional-gallery-meet-the-artists-in-the-company-of-dogs-2027-01-16",
@@ -1459,7 +1459,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/meet-the-artists-in-the-company-of-dogs/",
     "sourceDateText": "Saturday 16 January 2027 / 11am to 12pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "latrobe-regional-gallery-ngv-teens-precious-paper-2027-01-20",
@@ -1476,7 +1476,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/ngv-teens-precious-paper/",
     "sourceDateText": "Wednesday 20 January 2027, 1.30pm to 3.30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "latrobe-regional-gallery-colour-in-contrast-a-painting-masterclass-with-rod-2027-02-13",
@@ -1503,7 +1503,7 @@
     "sourceType": "official",
     "sourceUrl": "https://latroberegionalgallery.com/colour-in-contrast-a-painting-masterclass-with-rodney-forbes/",
     "sourceDateText": "Saturday 13 February 2027 / 10am to 3pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "platform-arts-learning-through-practice-opening-2027-02-19",
@@ -1522,7 +1522,7 @@
     "sourceUrl": "https://platformarts.org.au/",
     "sourceTitle": "Learning through practice",
     "sourceDateText": "Learning through practice opens Friday 19 February, 5.00pm to 7.00pm.",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-friday-nights-triennial-2027-01-08",
@@ -1551,7 +1551,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
     "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 8 Jan: Jose Dávila talk (7–7.30pm)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-friday-nights-triennial-2027-01-15",
@@ -1576,7 +1576,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
     "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 15 Jan: Juan Ford talk (7–7.30pm)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-friday-nights-triennial-2027-01-22",
@@ -1605,7 +1605,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/friday-nights-triennial/",
     "sourceDateText": "6–10PM, EVERY FRIDAY NIGHT FROM 8–29 JAN; 22 Jan: Lisa Waup talk (7–7.30pm)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-ngv-teens-art-making-for-neurodivergent-teens-cyan-2027-01-12",
@@ -1631,7 +1631,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-teens-art-making-for-neurodivergent-teens-3/",
     "sourceDateText": "Tue 12 Jan, 1–3pm, Learn Studios, Ground Level",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-ngv-teens-art-making-for-neurodivergent-teens-cyan-2027-01-14",
@@ -1657,7 +1657,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-teens-art-making-for-neurodivergent-teens-3/",
     "sourceDateText": "Thu 14 Jan, 1–3pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-telstra-into-art-series-drop-by-drawing-2027-01-02",
@@ -1674,7 +1674,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
     "sourceDateText": "2–4pm, 2 Jan, free (4 more times)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-triennial-2026-vce-art-summer-studio-2027-01-18",
@@ -1692,7 +1692,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
     "sourceDateText": "For students of VCE Art subjects 10am–4pm, 18 Jan, ticketed",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-ngv-kids-summer-festival-2027-2027-01-11",
@@ -1707,7 +1707,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/kids-summer-festival/",
     "sourceDateText": "11–17 Jan, free entry (listed at NGV International and NGV Australia)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-ngv-triennial-x-midsumma-queer-reflections-2027-02-06",
@@ -1728,7 +1728,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/ngv-triennial-x-midsumma-queer-reflections/",
     "sourceDateText": "Sat 6 Feb 27, 12pm–1pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-ben-quilty-the-trouble-with-paradise-in-conversati-2027-02-25",
@@ -1759,7 +1759,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/ben-quilty/",
     "sourceDateText": "Thu 25 Feb 27, 7.30pm–8.30pm, Clemenger BBDO Auditorium (Booked out – Join the waitlist)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-bianca-spender-in-conversation-ngv-italia-2027-02-27",
@@ -1791,7 +1791,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/bianca-spender-in-conversation/",
     "sourceDateText": "Sat 27 Feb 27, 1pm–2pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-international-auslan-tour-ngv-triennial-2026-2027-03-12",
@@ -1812,7 +1812,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/program/auslan-tour/",
     "sourceDateText": "5.30–7.30pm, 12 Mar, free, booking required",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-australia-margaret-preston-exhibition-tour-2026-12-20",
@@ -1879,7 +1879,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
     "sourceDateText": "12pm, 8 Jan, ticketed (11 more times)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-australia-art-activity-trail-for-kids-2027-01-11",
@@ -1895,7 +1895,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
     "sourceDateText": "10am, 11 Jan, free",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-australia-ngv-kids-summer-festival-2027-2027-01-11",
@@ -1910,7 +1910,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/kids-summer-festival/",
     "sourceDateText": "11–17 Jan, free entry (listed at NGV International and NGV Australia)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "ngv-australia-connect-and-create-dementia-friendly-art-chat-and-2027-01-19",
@@ -1947,7 +1947,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.ngv.vic.gov.au/whats-on/programs-events/",
     "sourceDateText": "11am–12pm, 3 Feb, free, booking required (10 more times)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acca-quiet-session-kent-monkman-miss-chief-s-picture-sh-2027-01-30",
@@ -1964,7 +1964,7 @@
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-2/",
     "sourceDateText": "Sat 30 Jan 2027 3pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acca-art-club-2027-exhibition-tour-with-curator-myles-r-2027-02-11",
@@ -1993,7 +1993,7 @@
     "sourceUrl": "https://acca.melbourne/program/art-club-2027/",
     "sourceTitle": "exhibition tour with curator Myles Russell-Cook",
     "sourceDateText": "Thursday 11 February 2027, 6–8pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acca-quiet-session-kent-monkman-miss-chief-s-picture-sh-2027-02-17",
@@ -2010,7 +2010,7 @@
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/quiet-session-kent-monkman-miss-chiefs-picture-show-4/",
     "sourceDateText": "Wed 17 Feb 2027 3pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "acca-drawing-club-fabulous-life-drawing-with-matto-luca-2027-02-17",
@@ -2041,7 +2041,7 @@
     "sourceType": "official",
     "sourceUrl": "https://acca.melbourne/program/drawing-club-fabulous-life-drawing-with-matto-lucas/",
     "sourceDateText": "Wed 17 Feb 2027, 5:30-8:30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "heide-museum-modern-art-the-muck-of-language-with-panda-wong-2027-02-28",
@@ -2063,7 +2063,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.heide.com.au/events/",
     "sourceDateText": "Sunday 28 February, 2pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "muma-opening-karla-dickens-you-re-not-the-centre-of-the-2027-02-20",
@@ -2144,7 +2144,7 @@
     "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/stone-lithography",
     "sourceTitle": "Stone Lithography",
     "sourceDateText": "Tuesday 5 January 2027 and Wednesday 6 January 2027, 10am - 4pm each day",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "australian-print-workshop-summer-festival-of-printmaking-etching-1-hard-grou-2027-01-12",
@@ -2172,7 +2172,7 @@
     "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/etching-1-hard-ground-soft-ground",
     "sourceTitle": "Etching #1: Hard-ground and Soft-ground",
     "sourceDateText": "Tuesday 12 January 2027 and Wednesday 13 January 2027, 10am - 4pm each day",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "australian-print-workshop-summer-festival-of-printmaking-linocut-2027-02-04",
@@ -2200,7 +2200,7 @@
     "sourceUrl": "https://www.australianprintworkshop.com/learn/summer-festival-printmaking/linocut",
     "sourceTitle": "Linocut",
     "sourceDateText": "Thursday 4 February 2027 and Friday 5 February 2027, 10am - 4pm each day",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "firestation-print-studio-opening-michele-fountain-extranatural-2027-01-30",
@@ -2268,7 +2268,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/the-farmers-wife-and-her-fancy-hats-author-reading-and-workshop/",
     "sourceDateText": "Wednesday 13 January 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-geelong-gallery-watercolour-workshopinspired-by-eric-thake-2027-01-23",
@@ -2296,7 +2296,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/watercolour-workshop-inspired-by-eric-thake/",
     "sourceDateText": "Saturday 23 January 2027, 11.00am to 2.30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-geelong-gallery-drop-by-drawing-with-alisha-lyon-2027-01-26",
@@ -2322,7 +2322,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/drop-by-drawing-with-alisha-lyon/",
     "sourceDateText": "Tuesday 26 January 2027, 1.00 to 2.00pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-geelong-gallery-floortalk-eric-thake-s-connection-to-geelong-with-2027-02-03",
@@ -2350,7 +2350,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/floortalk-eric-thakes-connection-to-geelong-with-lisa-sullivan/",
     "sourceDateText": "Wednesday 3 February 2027, 1.00 to 1.45pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-geelong-gallery-printmaking-workshopinspired-by-eric-thake-2027-02-06",
@@ -2372,7 +2372,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/printmaking-workshop-inspired-by-eric-thake/",
     "sourceDateText": "Saturday 6 February 2027, 11.00am to 3.30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-geelong-gallery-life-drawing-with-peter-leigh-2027-02-11",
@@ -2399,7 +2399,7 @@
     "sourceType": "official",
     "sourceUrl": "https://geelonggallery.org.au/events/life-drawing-with-peter-leigh/",
     "sourceDateText": "Thursday 11 February 2027, 5.00 to 6.30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-bendigo-art-gallery-summer-holiday-emerging-art-leaders-ages-8-12-2027-01-13",
@@ -2417,7 +2417,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-emerging-art-leaders-ages-8-12",
     "sourceDateText": "13 Jan 2027 - 24 Jan 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-bendigo-art-gallery-summer-holiday-creative-beginnings-ages-4-7-2027-01-13",
@@ -2435,7 +2435,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-creative-beginnings-ages-4-7",
     "sourceDateText": "13 Jan 2027 - 24 Jan 2027",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "pgav-bendigo-art-gallery-summer-holiday-stories-scribbles-ngv-kids-on-tour-2027-01-21",
@@ -2453,7 +2453,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bendigoregion.com.au/bendigo-art-gallery/bag-events/summer-holiday-stories-scribbles-ngv-kids-on-tour-ages-0-5",
     "sourceDateText": "21 Jan 2027 - 22 Jan 2027 (Dudley House)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "gertrude-contemporary-gertrude-open-day-2027-2027-02-06",
@@ -2491,7 +2491,7 @@
     "sourceType": "official",
     "sourceUrl": "https://gertrude.org.au/public-program/gertrude-open-day-2027",
     "sourceDateText": "Saturday 6 February 2027, 12pm – 4pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "gertrude-contemporary-gertrude-open-day-2027-artist-talk-sancintya-mohin-2027-02-06",
@@ -2573,7 +2573,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Monday 18–Thursday 21 January",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "glen-eira-gallery-traditional-weaving-workshop-2027-02-14",
@@ -2600,7 +2600,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Sunday 14 February, 10am–12pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "glen-eira-gallery-live-sunday-sessions-with-tiana-and-james-2027-02-14",
@@ -2620,7 +2620,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Sunday 14 February, 2pm–3pm (two 45-minute sessions)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "glen-eira-gallery-air-dry-clay-workshop-2027-03-14",
@@ -2647,7 +2647,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Sunday 14 March, 10am–12pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "glen-eira-gallery-live-sunday-sessions-with-stephen-coutts-2027-03-14",
@@ -2667,7 +2667,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Sunday 14 March, 2pm–3pm (two 45-minute sessions)",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "glen-eira-gallery-floor-talk-with-artist-michelle-zuccolo-2027-03-20",
@@ -2693,7 +2693,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.gleneira.vic.gov.au/our-city/arts-and-culture/galleries-and-visual-art/gallery-public-programs",
     "sourceDateText": "Saturday 20 March, 2.30pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "whitehorse-art-gallery-jo-reitze-the-persistence-of-beauty-exhibition-ope-2027-01-30",
@@ -2721,7 +2721,7 @@
     "sourceUrl": "https://www.creativewhitehorse.vic.gov.au/whats-on/jo-reitze-persistence-beauty",
     "sourceTitle": "Jo Reitze: The Persistence of Beauty",
     "sourceDateText": "Exhibition opening event 30 January 1pm to 3pm",
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-30"
   },
   {
     "id": "the-substation-public-relations-opening-night-2027-03-05",
