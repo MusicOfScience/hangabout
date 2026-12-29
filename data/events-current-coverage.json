@@ -191,14 +191,14 @@
       "Ira Gold"
     ],
     "startDate": "2026-12-04",
-    "endDate": "2027-01-30",
+    "endDate": "2027-02-13",
     "eventType": "exhibition",
     "admission": "unknown",
     "sourceName": "Goulburn Regional Art Gallery",
     "sourceType": "official",
     "sourceUrl": "https://goulburnregionalartgallery.com.au/exhibitions/ira-gold",
-    "sourceDateText": "4 dec. 2026 — 30 jan. 2027",
-    "lastVerified": "2026-12-13"
+    "sourceDateText": "4 dec. 2026 — 13 feb. 2027",
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "goulburn-open-road-2026",
@@ -206,14 +206,14 @@
     "title": "Open Road",
     "artists": [],
     "startDate": "2026-12-04",
-    "endDate": "2027-01-30",
+    "endDate": "2027-02-13",
     "eventType": "exhibition",
     "admission": "unknown",
     "sourceName": "Goulburn Regional Art Gallery",
     "sourceType": "official",
     "sourceUrl": "https://goulburnregionalartgallery.com.au/exhibitions/open-road",
-    "sourceDateText": "4 dec. 2026 — 30 jan. 2027",
-    "lastVerified": "2026-12-13"
+    "sourceDateText": "4 dec. 2026 — 13 feb. 2027",
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "neram-what-are-you-looking-at-2026",
@@ -422,7 +422,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/395-sunroom-a-summer-exhibition/",
     "sourceDateText": "11 December 2026 - 30 January 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "grainger-miranda-joy-summers-mist-2026",
@@ -575,15 +575,15 @@
     "title": "Out of the Vault",
     "artists": [],
     "startDate": "2026-06-13",
-    "endDate": "2027-01-10",
+    "endDate": "2027-02-07",
     "eventType": "collection exhibition",
     "tags": [],
     "admission": "free",
     "sourceName": "QVMAG — Art Gallery at Royal Park",
     "sourceType": "official",
     "sourceUrl": "https://www.qvmag.tas.gov.au/Whats-on/Art-Gallery-at-Royal-Park/Out-of-the-Vault",
-    "sourceDateText": "13 June 2026 – 10 January 2027",
-    "lastVerified": "2026-12-06"
+    "sourceDateText": "13 June 2026 – 7 February 2027",
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "qvmag-art-in-conflict-2026",
@@ -924,7 +924,7 @@
     "sourceType": "official",
     "sourceUrl": "https://cooroybutterfactory.com.au/exhibitions/",
     "sourceDateText": "19 November to 3 January",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "hota-juwspa-2026",
@@ -972,7 +972,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.belcoarts.com.au/heartscapes/",
     "sourceDateText": "4 December 2026 – 31 January 2027",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "hota-collects-alchemy-2026",
@@ -1051,7 +1051,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/396-britt-fazey-distill/",
     "sourceDateText": "5 - 27 February 2027",
-    "lastVerified": "2026-12-28"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "bett-patrick-grieve-home-2027",
@@ -1068,7 +1068,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/397-patrick-grieve-home/",
     "sourceDateText": "5 - 27 February 2027",
-    "lastVerified": "2026-12-28"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "bett-tim-georgeson-nocturne-2027",
@@ -1085,7 +1085,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/398-tim-georgeson-nocturne/",
     "sourceDateText": "5 - 27 March 2027",
-    "lastVerified": "2026-12-28"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "bett-neil-haddon-2027",
@@ -1102,7 +1102,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bettgallery.com.au/exhibitions/399-neil-haddon/",
     "sourceDateText": "5 - 27 March 2027",
-    "lastVerified": "2026-12-28"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "fortyfivedownstairs-small-2026",
@@ -1189,7 +1189,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.magnt.net.au/exitart",
     "sourceDateText": "Exhibition opens: Thursday 18 February 2027 Exhibition closes: Sunday 30 May 2027",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "flinders-lane-gallery-the-whole-shebang-2027",
@@ -2098,7 +2098,7 @@
     "sourceType": "official",
     "sourceUrl": "https://cb-onegallery.com/exhibitions/63-genuine-assets-artists-working-at-chapman-bailey/",
     "sourceDateText": "18 December 2026 - 30 January 2027",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "gallery-unbound-you-2027",
@@ -2113,7 +2113,7 @@
     "sourceType": "official",
     "sourceUrl": "https://galleryunbound.com.au/exhibitions-coming-soon/",
     "sourceDateText": "06/01/2027 - 24/01/2027",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "gallery-unbound-barely-contained-2027",
@@ -2128,7 +2128,7 @@
     "sourceType": "official",
     "sourceUrl": "https://galleryunbound.com.au/show/barely-contained/callout/",
     "sourceDateText": "27 January to 14 February 2027",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "the-substation-bubups-children-wurneet-creek-2026",
@@ -2226,7 +2226,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.kingstonarts.com.au/whats-on/memory-birds-and-cuckoo-trees",
     "sourceDateText": "Friday 06 November 2026 – Saturday 09 January 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "kingston-arts-centre-salvage-2026",
@@ -2243,7 +2243,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.kingstonarts.com.au/whats-on/salvage-by-josh-deane",
     "sourceDateText": "Friday 06 November 2026 – Saturday 09 January 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "kingston-arts-centre-seven-levels-of-invisibility-2026",
@@ -2260,7 +2260,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.kingstonarts.com.au/whats-on/seven-levels-of-invisibility",
     "sourceDateText": "Friday 06 November 2026 – Saturday 09 January 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "ladder-art-space-small-joys-2027",
@@ -2345,7 +2345,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.maroondah.vic.gov.au/Explore/ArtsInMaroondah/Arts-grants-prizes-commissions/The-R-M-McGivern-Prize/The-R-M-McGivern-Prize-202526-exhibition",
     "sourceDateText": "Monday, 16 November 2026 | 09:00 AM - Sunday, 24 January 2027 | 05:00 PM",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "artspace-at-realm-listening-to-antarctica-2027",
@@ -2365,7 +2365,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.maroondah.vic.gov.au/Explore/ArtsInMaroondah/Arts-venues-and-spaces/ArtSpace-at-Realm/Listening-to-Antarctica",
     "sourceDateText": "Monday, 01 February 2027 | 09:00 AM to Sunday, 14 March 2027 | 05:00 PM",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "muma-karla-dickens-you-re-not-the-centre-of-the-unive-2027",
@@ -2382,7 +2382,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.monash.edu/muma",
     "sourceDateText": "20 February – 8 May 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "castlemaine-art-museum-len-fox-painting-award-2026-2026",
@@ -2397,7 +2397,7 @@
     "sourceType": "official",
     "sourceUrl": "https://castlemaineartmuseum.org.au/exhibitions/len-fox-painting-award-2026",
     "sourceDateText": "Exhibition Dates: 11 December 2026 – 14 March 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "castlemaine-art-museum-my-brilliant-career-2026",
@@ -2412,7 +2412,7 @@
     "sourceType": "official",
     "sourceUrl": "https://castlemaineartmuseum.org.au/exhibitions/my-brilliant-career",
     "sourceDateText": "August 29, 2026 – March 14, 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "castlemaine-art-museum-moon-obscure-2026",
@@ -2429,7 +2429,7 @@
     "sourceType": "official",
     "sourceUrl": "https://castlemaineartmuseum.org.au/",
     "sourceDateText": "November 14 – January 31 (opening event Saturday, November 14, 2026)",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "incinerator-gallery-fireworks-2026-2026",
@@ -2444,7 +2444,7 @@
     "sourceType": "official",
     "sourceUrl": "https://incineratorgallery.com.au/exhibition/fireworks-2026/",
     "sourceDateText": "14 November 2026 - 16 January 2027",
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "incinerator-gallery-bright-sparks-2026-2026",
@@ -3101,7 +3101,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.thewag.com.au/exhibition/dreaming-myself-future-was-worth-living",
     "sourceDateText": "14 Nov 2026 - 18 Apr 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "warrnambool-art-gallery-weereentya-resist-2026",
@@ -3118,7 +3118,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.thewag.com.au/exhibition/weereentya-resist",
     "sourceDateText": "14 Nov 2026 - 31 Oct 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "wama-foundation-wama-wild-2026",
@@ -3202,7 +3202,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bunjilplace.com.au/events/fifteen-views-by-japanese-women-photographers",
     "sourceDateText": "Sat 28 Nov 2026 - Mon 8 Mar 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "bunjil-place-gallery-emergent-2026-graduate-exhibition-2027",
@@ -3217,7 +3217,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.bunjilplace.com.au/events/emergent-2026-graduate-exhibition",
     "sourceDateText": "Thu 11 Feb 2027 - Sun 28 Feb 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "burrinja-gallery-billy-missi-n-wakain-thamai-2026",
@@ -3264,7 +3264,8 @@
     "sourceType": "official",
     "sourceUrl": "https://www.basscoastculturalvenues.com/art-exhibitions/pices-2026-2027-summer-exhibitions",
     "sourceDateText": "Contempora 1: 31 December 2026 – 14 January 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29",
+    "sourceTitle": "Contempora 1"
   },
   {
     "id": "berninneit-art-gallery-pices-summer-exhibitions-contempora-2-2027",
@@ -3279,7 +3280,8 @@
     "sourceType": "official",
     "sourceUrl": "https://www.basscoastculturalvenues.com/art-exhibitions/pices-2026-2027-summer-exhibitions",
     "sourceDateText": "Contempora 2: 16 – 31 January 2027",
-    "lastVerified": "2026-12-19"
+    "lastVerified": "2026-12-29",
+    "sourceTitle": "Contempora 2"
   },
   {
     "id": "art-gallery-ballarat-next-gen-2027-vce-art-design-2027",
@@ -3312,7 +3314,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.alcastongallery.com.au/melbourne-gallery/upcoming/2460-gulf-country-in-mind-all-about-art-annual-collectors-exhibition",
     "sourceDateText": "03-Feb-2027 - 05-Mar-2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "arc-one-gallery-the-sacred-petrichor-featuring-loren-marks-2027",
@@ -3403,15 +3405,15 @@
     "artists": [
       "Lori Pensini"
     ],
-    "startDate": "2027-02-25",
-    "endDate": "2027-03-20",
+    "startDate": "2027-03-25",
+    "endDate": "2027-04-17",
     "eventType": "solo exhibition",
     "admission": "free",
     "sourceName": "Gallerysmith",
     "sourceType": "official",
     "sourceUrl": "https://gallerysmith.com.au/exhibitions",
-    "sourceDateText": "MARCH | APRIL | MAY 2027 ... Gallerysmith, February 25 - March 20",
-    "lastVerified": "2026-12-20"
+    "sourceDateText": "MARCH | APRIL | MAY 2027 ... Gallerysmith, March 25 - April 17",
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "gallerysmith-penelope-davis-2027",
@@ -3598,7 +3600,7 @@
     "sourceType": "official",
     "sourceUrl": "https://lennoxst.gallery/",
     "sourceDateText": "13 - 30 January 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "lennox-st-gallery-tender-ground-2027",
@@ -3621,7 +3623,7 @@
     "sourceType": "official",
     "sourceUrl": "https://lennoxst.gallery/",
     "sourceDateText": "13 - 30 January 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "beinart-gallery-hometown-2026",
@@ -3752,28 +3754,6 @@
     "sourceUrl": "https://beinart.org/pages/current-upcoming",
     "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
     "lastVerified": "2026-12-27"
-  },
-  {
-    "id": "beinart-gallery-wrenn-solo-exhibition-2027",
-    "venueId": "beinart-gallery",
-    "title": "Wrenn — Solo Exhibition",
-    "artists": [
-      "Wrenn"
-    ],
-    "startDate": "2027-02-07",
-    "endDate": "2027-02-28",
-    "eventType": "solo exhibition",
-    "admission": "unknown",
-    "opening": {
-      "date": "2027-02-06",
-      "start": "17:00",
-      "end": "20:00"
-    },
-    "sourceName": "Beinart Gallery",
-    "sourceType": "official",
-    "sourceUrl": "https://beinart.org/pages/current-upcoming",
-    "sourceDateText": "2027 ... Opening reception: Feb 6th, 5 - 8pm On view: Feb 7th - Feb 28th",
-    "lastVerified": "2026-12-20"
   },
   {
     "id": "beinart-gallery-guardians-2027",
@@ -4279,7 +4259,7 @@
     "sourceType": "official",
     "sourceUrl": "https://marsgallery.com.au/exhibitions/",
     "sourceDateText": "6 Feb - 6 Mar 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "magnet-galleries-melbourne-magnet-summer-salon-2026",
@@ -4297,7 +4277,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.magnet.org.au/exhibitions",
     "sourceDateText": "2 December 2026 to 17 January 2027",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "seventh-gallery-lowanna-2026",
@@ -4465,7 +4445,7 @@
     "sourceType": "official",
     "sourceUrl": "https://kht.org.au/whats-on/exhibitions/koorie-art-show-14/",
     "sourceDateText": "5 December 2026 – 11 July 2027",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "koorie-heritage-trust-koorie-art-show-young-mob-9-2026",
@@ -4480,7 +4460,7 @@
     "sourceType": "official",
     "sourceUrl": "https://kht.org.au/whats-on/exhibitions/young-mob-9/",
     "sourceDateText": "5 December 2026 – 11 July 2027",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "koorie-heritage-trust-koorie-culture-map-2026",
@@ -4495,7 +4475,7 @@
     "sourceType": "official",
     "sourceUrl": "https://kht.org.au/whats-on/exhibitions/koorie-culture-map/",
     "sourceDateText": "10 June 2026 - 11 June 2028",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "acmi-feng-mengbo-long-march-restart-2026",
@@ -4809,7 +4789,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.hume.vic.gov.au/Things-to-do/Arts-and-Culture/Galleries/Together",
     "sourceDateText": "Wednesday, 09 December 2026 | 11:00 AM - 03:00 PM ... Friday, 28 May 2027 | 11:00 AM - 03:00 PM",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "frankston-arts-centre-alfonso-folle-2026",
@@ -5459,7 +5439,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.latrobe.edu.au/art-institute/exhibitions/beyond-the-horizon",
     "sourceDateText": "19 November 2026 to 21 February 2027",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "federation-university-post-office-gallery-scope27-arts-academy-visual-arts-lecturers-2027",
@@ -5810,7 +5790,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "30th January - 13th February 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-firestation-print-studio-arts-national-young-printmakers-pri-2027",
@@ -5836,7 +5816,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "17th February - 6th March 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-fragile-paradise-2027",
@@ -5856,7 +5836,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "10th March - 3rd April 2027",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-passed-down-2027",
@@ -5881,7 +5861,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "7th - 24th April (under '2027 Exhibitions')",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-australian-biennial-monoprint-prize-2027",
@@ -5905,7 +5885,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "30th April 2027 Exhibition opens 13th May 2027 6-8pm Official opening and announcements 29th May 2027 Exhibition closes",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-print-club-s-making-an-impression-2027",
@@ -5932,7 +5912,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "2nd June - 19th June (under '2027 Exhibitions')",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "firestation-print-studio-travelling-light-2027",
@@ -5958,7 +5938,7 @@
     "sourceType": "official",
     "sourceUrl": "https://www.fps.org.au/fps-gallery-1",
     "sourceDateText": "23rd June - 10th July (under '2027 Exhibitions')",
-    "lastVerified": "2026-12-27"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "west-space-daisy-that-time-i-was-taking-the-washing-off-the-line-with-a-2026",
@@ -5981,7 +5961,7 @@
     "sourceType": "official",
     "sourceUrl": "https://westspace.org.au/program/daisy",
     "sourceDateText": "7 Nov → 30 Jan 2027",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "west-space-pide-tiempo-ask-for-time-2027",
@@ -6019,23 +5999,6 @@
     "lastVerified": "2026-12-27"
   },
   {
-    "id": "pgav-castlemaine-art-museum-judith-van-heeren-moon-obscure-2026",
-    "venueId": "pgav-castlemaine-art-museum",
-    "title": "Judith Van Heeren | Moon Obscure",
-    "artists": [
-      "Judith Van Heeren"
-    ],
-    "startDate": "2026-11-14",
-    "endDate": "2027-01-31",
-    "eventType": "solo exhibition",
-    "admission": "free",
-    "sourceName": "Castlemaine Art Museum",
-    "sourceType": "official",
-    "sourceUrl": "https://castlemaineartmuseum.org.au/",
-    "sourceDateText": "November 14 — January 31",
-    "lastVerified": "2026-12-20"
-  },
-  {
     "id": "pgav-castlemaine-art-museum-soft-2026",
     "venueId": "pgav-castlemaine-art-museum",
     "title": "Soft",
@@ -6048,7 +6011,7 @@
     "sourceType": "official",
     "sourceUrl": "https://castlemaineartmuseum.org.au/",
     "sourceDateText": "December 9 — February 7",
-    "lastVerified": "2026-12-20"
+    "lastVerified": "2026-12-29"
   },
   {
     "id": "glen-eira-gallery-interactive-children-s-fashion-installation-2026",

@@ -2,6 +2,15 @@
 
 Verified 2026-09-23. Treat this as dated evidence and recheck Git, PRs and workflows when resuming.
 
+## Hand check of unconfirmed shows and talks, 29 December 2026
+
+- The 29 December daily run could not confirm 69 listings: 57 shows and 12 talks. Each was read by eye on the venue's own page, through a fetch or a browser, because the checker's requests are refused or the page needs scripts.
+- 58 are unchanged and now carry `lastVerified` 2026-12-29. Shows stay listed to 26 January 2027 and talks to 12 January 2027. Most of these sites still refuse the checker, so they need another hand check before then.
+- 4 changed dates. Goulburn's *The Blue Highway* and *Open Road* now close 13 February 2027, and QVMAG's *Out of the Vault* closes 7 February 2027. Gallerysmith's *River Ballads* moved to 25 March to 17 April 2027.
+- 2 removed. Beinart's Wrenn solo show is no longer on the gallery's programme, and its 7 to 28 February slot now lists four other shows. `pgav-castlemaine-art-museum-judith-van-heeren-moon-obscure-2026` duplicated `castlemaine-art-museum-moon-obscure-2026`.
+- Bass Coast's Contempora 1 and 2 now have `sourceTitle`, so the checker can find them on the page.
+- 5 not confirmed and left as they were. APW's *IMPRESSIONS* page gives only "From Friday 6 November 2026", so the February close can't be checked. Central Goldfields still prints the Jayne Newgreen talk as "Saturday 17 January 2027", which is a Sunday. Ararat (robots denial) and two Bunbury shows (city terms) were not opened, as `source-policy.json` rules out automated access.
+
 ## Shows recheck, 23 December 2026
 
 - Shows leave the site 28 days after `lastVerified`. The recheck only accepted the saved `sourceDateText` word for word, so notes such as "(under '2027 Exhibitions')" or a gallery adding a weekday made it fail. It now also accepts the same start and end dates in any common format beside the title. For a show already open, "until" or "closes" with the right last day is enough. Changed dates and cancellations still preserve the record.
