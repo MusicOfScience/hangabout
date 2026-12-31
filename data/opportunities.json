@@ -1387,8 +1387,8 @@
       ],
       "verificationUrl": "https://www.nsw.gov.au/grants-and-funding/2026-27-createability-internship",
       "firstDiscoveredAt": "2026-11-24T14:26:46+00:00",
-      "lastCheckedAt": "2026-12-22T23:34:29+00:00",
-      "lastVerifiedAt": "2026-12-22T23:34:29+00:00",
+      "lastCheckedAt": "2026-12-31T23:54:38+00:00",
+      "lastVerifiedAt": "2026-12-31T23:54:38+00:00",
       "staleAfterDays": 14,
       "contentHash": "09fd31ea424e0d8d0f5384340bfd9fe7a56f8fd20be85c89d4ad77cf0b2144ef"
     },
@@ -2322,7 +2322,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "The funder describes previous award amounts. The amount for this cycle is unpublished.",
-      "evidenceHash": "4013931fead10aba2eade004c71fc669b1a4384a09ad349de053d5b4ade2b634",
+      "evidenceHash": "bfe37bee479e4abbcf99551779fc02522d9e62d9c26b688bd2a75b95f97b69c0",
       "supportingEvidenceUrl": "https://www.gottliebfoundation.org/isgrantfaq",
       "verificationStatus": "verified",
       "id": "gottlieb-individual-2027",
@@ -2336,10 +2336,10 @@
       ],
       "verificationUrl": "https://www.gottliebfoundation.org/individual-support-grant-1",
       "firstDiscoveredAt": "2026-11-24T14:10:26+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-31T23:54:38+00:00",
+      "lastVerifiedAt": "2026-12-31T23:54:38+00:00",
       "staleAfterDays": 28,
-      "contentHash": "cfa8e6fcd53e3200edbc2923ec8d31cdf018b6562189ee84036a5ea39d79e469"
+      "contentHash": "7b311dec84825b5b1bdb78cf5aba644c4233d40c15e2cc9cbcfc8b48ac7fc9eb"
     },
     {
       "roundKey": "rolling",
@@ -2587,7 +2587,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Check the funder’s guidelines for eligible expenses and the contribution expected for your project.",
-      "evidenceHash": "727c88d5be973c565430a53d152487bf245da7607b2ddc0422584bdc4a3da1e9",
+      "evidenceHash": "7e94f5d5e9f35431f3846283163e690a80207541b47ca60fc6370cc45505b4b5",
       "verificationStatus": "verified",
       "id": "ian-potter-cultural-trust-2027-round-1",
       "sourceId": "ian-potter-cultural-trust",
@@ -2600,10 +2600,10 @@
       ],
       "verificationUrl": "https://www.ianpotterculturaltrust.org.au/opportunities/emerging-artist-grants/how-to-apply/",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-22T23:34:29+00:00",
-      "lastVerifiedAt": "2026-12-22T23:34:29+00:00",
+      "lastCheckedAt": "2026-12-31T23:54:38+00:00",
+      "lastVerifiedAt": "2026-12-31T23:54:38+00:00",
       "staleAfterDays": 14,
-      "contentHash": "cee751b1b932c385511900200c8cf59d3cbb0866fea3f1cb2ae993fec574e169"
+      "contentHash": "fddeab6a2392f01d2bc14bbad701649e1b03c91c12e5c30d9e01830ecafff390"
     },
     {
       "roundKey": "2027",
@@ -3306,8 +3306,8 @@
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/music-australia-export-development-fund-international-professional-and-artistic-development",
       "firstDiscoveredAt": "2026-11-24T13:45:11+00:00",
-      "lastCheckedAt": "2026-12-22T23:34:29+00:00",
-      "lastVerifiedAt": "2026-12-22T23:34:29+00:00",
+      "lastCheckedAt": "2026-12-31T23:54:38+00:00",
+      "lastVerifiedAt": "2026-12-31T23:54:38+00:00",
       "staleAfterDays": 14,
       "contentHash": "e7273b194dea2c92091e1e079ad09af75031be8307f9ef60ccc38aefb4a66211"
     },
@@ -3645,7 +3645,7 @@
       "selectionCriteria": "The panel considers professional exhibition and award history and places weight on the submitted images.",
       "restrictions": "Primary media are painting, sculpture and works on paper. Review the funder’s excluded practices and student rules.",
       "uncertainties": null,
-      "evidenceHash": "652597c289339dae2ad9f1ae4f2a7e289fce176d2805807a8683475513a28dda",
+      "evidenceHash": "a645d5b6940b08fc5379ae9464b40841fae147eb85e7a71e534a08359ad18c3d",
       "verificationStatus": "verified",
       "id": "pollock-krasner-rolling",
       "sourceId": "pollock-krasner",
@@ -3658,10 +3658,10 @@
       ],
       "verificationUrl": "https://www.pkf.org/how-to-apply/",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2026-12-31T23:54:38+00:00",
+      "lastVerifiedAt": "2026-12-31T23:54:38+00:00",
       "staleAfterDays": 35,
-      "contentHash": "dc0d1d68f8dc814abdf754800a452b97a0c9ecad728982b43d262bd9bf4d904c"
+      "contentHash": "1cc9521e3f2cff336ca9367f47906a85a1c6ef976dc876d03b9f6ab5dd072d05"
     },
     {
       "roundKey": "2027-round-4",
