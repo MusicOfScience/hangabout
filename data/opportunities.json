@@ -1222,7 +1222,7 @@
       "roundKey": "2027-round-1",
       "title": "Regional Arts Fund Project Grants · South Australia · Round 1, 2027",
       "officialUrl": "https://www.countryarts.org.au/available-grants/project-grants/",
-      "applicationUrl": "https://regionalarts.smartygrants.com.au/",
+      "applicationUrl": null,
       "categories": [
         "artist-grant",
         "professional-development"
@@ -1286,8 +1286,8 @@
       "applicationRequirements": "Read the guidelines, discuss the project with Country Arts SA and apply through its Regional Arts Fund portal.",
       "selectionCriteria": "Applications are assessed competitively. Country Arts SA asks for realistic budgets and value for money.",
       "restrictions": null,
-      "uncertainties": "Country Arts SA describes the dates as indicative. The cutoff time and fees are not published, and the application link is the general Regional Arts portal rather than a round-specific form.",
-      "evidenceHash": "8747f0c6f7217500e2ec44bfa9f3c70f7102c7899f3cf173115e507af1e9c6f8",
+      "uncertainties": "The cutoff time, round-specific application link and fees remain unconfirmed.",
+      "evidenceHash": "1115b23bd0106b8ebf544d493a73da978c9730438f9248f520f7f7a176ae58d4",
       "verificationStatus": "verified",
       "id": "country-arts-sa-project-2027-round-1",
       "sourceId": "country-arts-sa-project",
@@ -1300,10 +1300,10 @@
       ],
       "verificationUrl": "https://www.countryarts.org.au/available-grants/project-grants/",
       "firstDiscoveredAt": "2026-11-24T20:59:38+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 14,
-      "contentHash": "0979e5536066043ac87e8079f74a2b39f950c979a92fc91d5a9b9b69de2c8da4"
+      "contentHash": "f559a68f5f0f90075cf12194512b339cde714808cd6c0175ced58f1758708d08"
     },
     {
       "roundKey": "2026-27",
@@ -1731,8 +1731,8 @@
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
-      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 21,
       "contentHash": "8026881a72c81a843d5c37986148a5ed448e065b09c70c2f5e48c2478534ad1f"
     },
@@ -1810,8 +1810,8 @@
       ],
       "verificationUrl": "https://creative.gov.au/investments-opportunities/arts-projects-individuals-and-groups",
       "firstDiscoveredAt": "2026-12-22T01:01:48+00:00",
-      "lastCheckedAt": "2026-12-22T01:01:48+00:00",
-      "lastVerifiedAt": "2026-12-22T01:01:48+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 21,
       "contentHash": "5482b45ebada6868ebc1376577166bb6c3e4db23df98f57ff14cd8ffc96913d5"
     },
@@ -2051,7 +2051,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "The programme does not publish application or participation fees or detailed accessibility provisions.",
-      "evidenceHash": "425c0e7a9d68a5de56a43e8135cce86537398b601e7c6157f5003d20ce288bfa",
+      "evidenceHash": "82c7437844a640b7d3779e8be4ec8c1f4d6deee5f28cd4d8d7d13755c98357e6",
       "supportingEvidenceUrl": "https://www.ecartistresidency.com/apply",
       "verificationStatus": "verified",
       "id": "emmanuel-college-2027",
@@ -2069,10 +2069,10 @@
       ],
       "verificationUrl": "https://www.ecartistresidency.com/",
       "firstDiscoveredAt": "2026-11-24T16:42:01+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 14,
-      "contentHash": "5432c8c40a8909011c2e164af780352d39aa2f066e11623444da76e3b34b4725"
+      "contentHash": "04723b9f772efbff41a2aa730be322495777009433187bd105398be36181bee6"
     },
     {
       "roundKey": "2027-02",
@@ -2227,6 +2227,7 @@
       "selectionCriteria": "Finalists announced by 5 February 2027; winner announced 5 March 2027.",
       "restrictions": "Late or incomplete entries not accepted.",
       "uncertainties": null,
+      "evidenceHash": "9445a5ad4c7d11639fce74deaffb4c2bc515cdb8014cbb99c341444879fb3e53",
       "verificationStatus": "verified",
       "id": "glover-prize-2027",
       "sourceId": "glover-prize",
@@ -2235,15 +2236,18 @@
         {
           "sourceId": "glover-prize",
           "url": "https://www.johnglover.com.au/"
+        },
+        {
+          "sourceId": "glover-prize",
+          "url": "https://www.johnglover.com.au/conditions-of-entry/"
         }
       ],
       "verificationUrl": "https://www.johnglover.com.au/conditions-of-entry/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "34c8c1604587a84909e77a0a4de1a0e448d714913f1a00fedc41140235c07c16",
-      "contentHash": "90256881d868a5298588c0034e3e152fcd47ae3ee4f8b91ace965898a082cb47",
+      "contentHash": "0d1de9e8fdae1b8fdc90bcf00804c7dfc062026826214537b61475f5ca7555ad",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -2409,7 +2413,7 @@
       "selectionCriteria": null,
       "restrictions": "The grant excludes chronic issues, projects, general debt and loss of employment.",
       "uncertainties": null,
-      "evidenceHash": "b2aff524cd124d6a005b23b14f830488634c975d820a4d83d230ae640d125b33",
+      "evidenceHash": "17d0a526f1a646180a16e93387e485630f1234b0984c23d566d27adb2064a75c",
       "supportingEvidenceUrl": "https://www.gottliebfoundation.org/isgrantfaq",
       "verificationStatus": "verified",
       "id": "gottlieb-rolling",
@@ -2423,10 +2427,10 @@
       ],
       "verificationUrl": "https://www.gottliebfoundation.org/emergency-grant",
       "firstDiscoveredAt": "2026-11-24T14:10:26+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 14,
-      "contentHash": "3caefd46af629bfdb0119b9d37bd5fcffac15e4aabace7485b8f46364422cae8"
+      "contentHash": "3c1b28debf7b845d000f412862cf106a4d633c33cdf9295d225175aba808142d"
     },
     {
       "roundKey": "2027",
@@ -2609,7 +2613,7 @@
       "roundKey": "2027",
       "title": "Jackson's Art Prize 2027",
       "officialUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
-      "applicationUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
+      "applicationUrl": "https://jacksonsart.awardsplatform.com/",
       "categories": [
         "prize-award"
       ],
@@ -2677,6 +2681,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Most prizes are art-materials vouchers rather than cash; shipping of finalist works from Australia not checked.",
+      "evidenceHash": "6768bc32bced48ada7bc99080cae3615c8f0fd48b45d917cac479388936f15a2",
       "verificationStatus": "verified",
       "id": "jacksons-art-prize-2027",
       "sourceId": "jacksons-art-prize",
@@ -2685,15 +2690,18 @@
         {
           "sourceId": "jacksons-art-prize",
           "url": "https://www.jacksonsart.com/"
+        },
+        {
+          "sourceId": "jacksons-art-prize",
+          "url": "https://www.jacksonsart.com/artprize/enter-2027/"
         }
       ],
       "verificationUrl": "https://www.jacksonsart.com/artprize/enter-2027/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "7ed75a088a0e8379e9bd90da61f0fd930b34a82d2e3b04be8f1f4e988d5e96c7",
-      "contentHash": "6db21d3b0737165b8c6e5ea52d760a240305e8e5693773cae9d1010160d7a524",
+      "contentHash": "a9e8c16c76357a92537bcf912ba2b9481e12ad6f7c166ca1b55b1a76f88af33a",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -3994,6 +4002,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Full terms PDF could not be read; eligibility taken from the entry details page.",
+      "evidenceHash": "a6d0673a1968bbc855012624e49f28c769d0f0cf1b74662595dad68df639140f",
       "verificationStatus": "verified",
       "id": "ravenswood-australian-womens-art-prize-2027",
       "sourceId": "ravenswood-australian-womens-art-prize",
@@ -4002,15 +4011,18 @@
         {
           "sourceId": "ravenswood-australian-womens-art-prize",
           "url": "https://www.ravenswoodartprize.com.au/"
+        },
+        {
+          "sourceId": "ravenswood-australian-womens-art-prize",
+          "url": "https://www.ravenswoodartprize.com.au/entry-details/"
         }
       ],
       "verificationUrl": "https://www.ravenswoodartprize.com.au/entry-details/",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "6fa49f14ea00efad9ec6fd11cc4c7505a073ee19993380f9d8b88f1d9d8a4344",
-      "contentHash": "829d63bdf55a1565dc5c01bfd547c126dad4885bb34412076354cc5f1395425a",
+      "contentHash": "836786bb839beef47112cb9e4341a5fd30159ce4afc8a23eaaca777530136c6e",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -4160,7 +4172,7 @@
         "specialistCriteria": "ABN registered in regional WA. Groups of 1-3 collaborators.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": null
+        "criteria": "For regionally based young artists and arts workers."
       },
       "timing": {
         "observedStatus": "forthcoming",
@@ -4179,6 +4191,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "No opening or closing times published.",
+      "evidenceHash": "f8ad60afe0cc74c241c213291acdd40ee9bac21fedcfc31e61afaa73d81a51e8",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-next-level-fellowships-2027",
       "sourceId": "regional-arts-wa",
@@ -4187,15 +4200,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/nlg/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "4ba12a026f2b8d22b736b82b6ce1829a7a8d3eb648f683fb3f2964e7099ac31c",
-      "contentHash": "47705a93abd358433653099ca4acaecf85d9962d2d2bd9d00505474fce7ca3dd",
+      "contentHash": "7ea1e3533770ce05a2c6001cf69a1bc34a0348a6a8ed183c3fcec4fcb44a49bd",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -4272,6 +4288,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Closing time not published.",
+      "evidenceHash": "c1bb2544daf7331445fe92901861539ffca33728a1bf545fa645e54cdf3d2aa4",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-raf-project-grants-2027",
       "sourceId": "regional-arts-wa",
@@ -4280,15 +4297,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/raf-project-grants/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "35aac2c312790b7acb4f166756ba1031dab188a2cb7b102800bb1bedc55dbb0b",
-      "contentHash": "2775dbdd30fd28b0134fe6f1bd8560278e88e416b4b9bba90942dd5fc5045d09",
+      "contentHash": "24fa91469c0ef604bc1e34359ce8ef227fd4193ea9addd4aa9735e6922933a73",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -4348,7 +4368,7 @@
         "specialistCriteria": "Active ABN registered to your name and location.",
         "accessibility": null,
         "disabilitySpecific": null,
-        "criteria": null
+        "criteria": "For regional WA artists, groups, incorporated not-for-profits and local governments."
       },
       "timing": {
         "observedStatus": "forthcoming",
@@ -4367,6 +4387,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "Only the February 2027 round dates are published; later 2027 months and exact times not yet listed.",
+      "evidenceHash": "d7fcba834b04f28fae9ec54daa5987a8791e1495d719424eef95ee198b552667",
       "verificationStatus": "verified",
       "id": "regional-arts-wa-raf-quick-response-2027-02",
       "sourceId": "regional-arts-wa",
@@ -4375,15 +4396,18 @@
         {
           "sourceId": "regional-arts-wa",
           "url": "https://regionalartswa.org.au/"
+        },
+        {
+          "sourceId": "regional-arts-wa",
+          "url": "https://regionalartswa.org.au/funding/"
         }
       ],
       "verificationUrl": "https://regionalartswa.org.au/funding/quick-response-grant/",
       "firstDiscoveredAt": "2026-12-21T05:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T05:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T05:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "4676bd0e93d1bad0174ecbfa5a86e597619fd830720cd76626ae1f62359550d4",
-      "contentHash": "cfcdb76b824323caa8bf0cbd2f0baa3ea1e6c6b12795cc419ca55b6911e59846",
+      "contentHash": "81af9039cac3383087850bc97dd3ff00836cfec44daf1efd1c7d2e7cdf026bd7",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -5089,7 +5113,7 @@
     {
       "roundKey": "2027",
       "title": "Telstra National Aboriginal and Torres Strait Islander Art Awards 2027",
-      "officialUrl": "https://www.magnt.net.au/natsiaa",
+      "officialUrl": "https://www.magnt.net.au/telstra-natsiaa-entries",
       "applicationUrl": "https://magnt.smartygrants.com.au/2027TelstraNATSIAA",
       "categories": [
         "prize-award"
@@ -5133,7 +5157,8 @@
         "residency": null,
         "age": null,
         "applicantTypes": [
-          "individual"
+          "individual",
+          "group"
         ],
         "qualifications": null,
         "specialistCriteria": "Aboriginal and/or Torres Strait Islander artists only, individuals or collectives.",
@@ -5143,7 +5168,7 @@
       },
       "timing": {
         "observedStatus": "open",
-        "openingDate": "2026-08-10",
+        "openingDate": null,
         "opensAt": null,
         "closingDate": "2027-02-22",
         "closesAt": null,
@@ -5158,6 +5183,7 @@
       "selectionCriteria": null,
       "restrictions": "Panel members and Telstra and MAGNT staff and their relatives cannot enter.",
       "uncertainties": "Page gives midnight ACST 22 February 2027 in one place and 23 February in another, so no exact cutoff is set here.",
+      "evidenceHash": "3f78e47ee9ce94319f338756898624f2007929a3d569e89652fb2a1f7fc3fe34",
       "verificationStatus": "verified",
       "id": "telstra-natsiaa-2027",
       "sourceId": "telstra-natsiaa",
@@ -5166,15 +5192,18 @@
         {
           "sourceId": "telstra-natsiaa",
           "url": "https://www.magnt.net.au/"
+        },
+        {
+          "sourceId": "telstra-natsiaa",
+          "url": "https://www.magnt.net.au/telstra-natsiaa-entries"
         }
       ],
-      "verificationUrl": "https://www.magnt.net.au/natsiaa",
+      "verificationUrl": "https://www.magnt.net.au/telstra-natsiaa-entries",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "50cc68e9fd8f9e4badfe47757e66e0819844c64d2b2d400539fbbaf7e06ef6c4",
-      "contentHash": "812e28ec5f2e84375d3c2754172cf5abeae1795303aa5d11ebd647277acbad98",
+      "contentHash": "354d447d9e741ccd3556fa655959f3b5fd225dea313c6ce963ea482d216dfa70",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
@@ -5606,7 +5635,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "f41567bbb016b8d11b1c989db8885ef457fbb6a2337aa069b04b40e3b0c9f6b8",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-creative-development",
       "sourceId": "wyndham",
@@ -5619,10 +5648,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 10,
-      "contentHash": "7355b6686e7ea297f6a8d5f1fc52f8aad8a2aac0815c3498013bbb7102d760a4"
+      "contentHash": "4bf498b77680b8e5b5a709f26f9950115606c38fcc6e1cfd23462757910c95e2"
     },
     {
       "roundKey": "2027-presentation",
@@ -5695,7 +5724,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "4dcd0b8c4c11f6ae5076a7f5610916389f43537011c0aee9f5dccf7a13c18b13",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-presentation",
       "sourceId": "wyndham",
@@ -5708,10 +5737,10 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 10,
-      "contentHash": "9d8cfeb487423f950026b8bde528340ab1e7a3212096fbcd12b0108f23e53313"
+      "contentHash": "a7f8dde2edcc40bd8116a35e7ee6957f392bd15786bd2e2f7fb21cbd59c16dc8"
     },
     {
       "roundKey": "2027-skills-development",
@@ -5784,7 +5813,7 @@
       "selectionCriteria": null,
       "restrictions": null,
       "uncertainties": "See the council guidelines for stream rules, eligible costs and the application checklist.",
-      "evidenceHash": "50cdc4d0e60da18b14622e66d2566c65e8b399408089eb4d7f1fd1ddd0b94a7e",
+      "evidenceHash": "9f236b510183eae53246aff44f424cf46c0b150daf90f569982f39f0cc4b4716",
       "verificationStatus": "verified",
       "id": "wyndham-2027-skills-development",
       "sourceId": "wyndham",
@@ -5797,15 +5826,15 @@
       ],
       "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/residencies-commissions-grants/2027-wyndham-arts-grants",
       "firstDiscoveredAt": "2026-11-24T13:37:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 10,
-      "contentHash": "5f2680b37baceaa86e030fdb3b3aec6b8aa1e0a249a2c9f2d88b9e5ffeeb9b97"
+      "contentHash": "05598f404091400af14e0a8044ba3a3ba3ea9fa828eada6852d024feb32d252b"
     },
     {
       "roundKey": "2027",
       "title": "Wyndham Art Prize 2027",
-      "officialUrl": "https://www.wyndham.vic.gov.au/node/16800",
+      "officialUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
       "applicationUrl": "https://events.humanitix.com/2027-wyndham-art-prize-entry",
       "categories": [
         "prize-award",
@@ -5876,6 +5905,7 @@
       "selectionCriteria": "Judged; People's Choice decided by public vote.",
       "restrictions": "Council staff, Councillors, judges and their families cannot enter.",
       "uncertainties": "Humanitix listing shows a conflicting midnight time; the council page says 4pm.",
+      "evidenceHash": "231390e16df99464bebd511935f39691c07b79be8db6ebb9aa690c0fac617ad3",
       "verificationStatus": "verified",
       "id": "wyndham-art-prize-2027",
       "sourceId": "wyndham-art-prize",
@@ -5884,15 +5914,18 @@
         {
           "sourceId": "wyndham-art-prize",
           "url": "https://www.wyndham.vic.gov.au/"
+        },
+        {
+          "sourceId": "wyndham-art-prize",
+          "url": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize"
         }
       ],
-      "verificationUrl": "https://www.wyndham.vic.gov.au/node/16800",
+      "verificationUrl": "https://www.wyndham.vic.gov.au/services/arts-culture/wyndham-art-gallery/wyndham-art-prize",
       "firstDiscoveredAt": "2026-12-21T02:00:00+00:00",
-      "lastCheckedAt": "2026-12-21T02:00:00+00:00",
-      "lastVerifiedAt": "2026-12-21T02:00:00+00:00",
+      "lastCheckedAt": "2027-01-02T00:13:36+00:00",
+      "lastVerifiedAt": "2027-01-02T00:13:36+00:00",
       "staleAfterDays": 28,
-      "evidenceHash": "7a5ee3330ea9c47373a24e2455a45b01d90d8334792e92706b13de4e6d9ee06c",
-      "contentHash": "0d72de5e4519388fca3a44d681b74a4189c199e932976265f62de901f2a7886e",
+      "contentHash": "c96a2de4e93e2d86ea50465702b2c3690b12382fc59903e54bc37b087d3202f0",
       "review": {
         "reviewedOn": "2026-12-21",
         "fields": {
